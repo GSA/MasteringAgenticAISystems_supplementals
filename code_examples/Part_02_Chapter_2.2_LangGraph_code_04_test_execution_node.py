@@ -1,5 +1,6 @@
 import subprocess
 import tempfile
+import textwrap
 import os
 from pathlib import Path
 
@@ -27,7 +28,8 @@ def run_tests_node(state: DebugAgentState) -> DebugAgentState:
             "from solution import *\n"
             "\n"
             "# Test cases derived from requirements\n"
-            f"{state.get('test_suite', '# No tests provided')}\n"
+            # The suite may be written indented (as in the workflow example), so dedent it
+            f"{textwrap.dedent(state.get('test_suite', '# No tests provided'))}\n"
         )
         test_file.write_text(test_content)
 
