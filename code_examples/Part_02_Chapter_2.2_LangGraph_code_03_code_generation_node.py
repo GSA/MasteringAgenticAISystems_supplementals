@@ -24,10 +24,10 @@ Return ONLY the Python code, no explanations. Include necessary imports."""
         # Refinement attempt: include error feedback
         prompt = f"""The previous code failed tests with these errors:
 
-                {state[`error_analysis`]}
+                {state["error_analysis"]}
 
                 Requirements:
-                {state[`requirements`]}
+                {state["requirements"]}
 
                 Previous attempt:
                 {state["generated_code"]}
@@ -48,9 +48,10 @@ Return ONLY the Python code, no explanations. Include necessary imports."""
     elif new_code.startswith("```"):
         new_code = new_code.split("```")[1].split("```")[0].strip()
 
-    # Update state with new code
+    # Update state with new code. Counting the attempt here is what lets the
+    # next call use the refinement prompt and lets routing stop at max_iterations.
     return {
         "generated_code": new_code,
         "code_history": state["code_history"] + [new_code],
-        "iteration": state["iteration"]
+        "iteration": state["iteration"] + 1
     }
