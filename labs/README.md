@@ -60,7 +60,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | Chapter ID | Existing example file(s) | Current maturity | Notes |
 |---|---|---|---|
 | 1.1A | Part_01_Chapter_1.1_Labs.md | **draft** | Layered response renderer for an agent's answers, errors, and confidence, see [`labs/1.1A_layered_response_renderer/lab.md`](1.1A_layered_response_renderer/lab.md). Covers 1.1A; 1.1B is planned separately. Built from scratch (the legacy file supplied only the "expand the problematic step" idea). Uses `labs/_kit`; its live Layer 2 has not yet been run in Colab. |
-| 1.1B | Part_01_Chapter_1.1_Labs.md | not started | Ambiguous — same file as 1.1A; never specifies which. |
+| 1.1B | Part_01_Chapter_1.1_Labs.md | **draft** | Route agent actions to human control, shrink the review queue safely, and write WCAG checks for agent-written approval cards, see [`labs/1.1B_approval_router_audit/lab.md`](1.1B_approval_router_audit/lab.md). Live and Colab runs pending. |
 | 1.2 | none | not started | |
 | 1.3 | none | not started | |
 | 1.4 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 91 are `not started`. 3 chapters are at `draft`: **8.2B**, backed by the reference lab at `labs/8.2B_circuit_breaker/lab.md`; **3.2**, backed by `labs/3.2_repeated_trial_reliability/lab.md`; and **1.1A**, backed by `labs/1.1A_layered_response_renderer/lab.md`. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 90 are `not started`. 4 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
