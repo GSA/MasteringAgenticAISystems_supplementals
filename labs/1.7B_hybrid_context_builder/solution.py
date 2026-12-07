@@ -1,15 +1,11 @@
 """
 Chapter 1.7B Lab: Hybrid RAG+KG Context Builder (reference solution)
 
-The ethics office of the fictional Tri-County Innovation Fund keeps its rules in
-documents and its relationships in a knowledge graph. This module links names in
-text to graph nodes and builds a text-only, graph-only, or hybrid context.
-
-`python3 solution.py` runs offline: the We Do demos and the context matrix.
+Links names in text to graph nodes and builds a text-only, graph-only, or hybrid
+context. `python3 solution.py` runs offline: the demos and the context matrix.
 """
 
-# The default arguments are shared, read-only lab data; some imports and
-# arguments are used only once the TODOs are written.
+# Default arguments are shared, read-only lab data; some names serve only the TODOs.
 # pylint: disable=dangerous-default-value,unused-argument,unused-import
 # pylint: disable=too-many-arguments,too-many-positional-arguments,too-many-locals
 
@@ -22,15 +18,14 @@ from typing import Any, Optional
 from grants_kg import (  # noqa: F401  (some are only for the TODOs)
     COMPLIANCE_RELS,
     DOCS,
-    GOLD,
     KG,
     MODES,
     QUESTIONS,
     SEED_TYPES,
     Doc,
     Graph,
-    check_answer,
-    evidence_recall,
+    answer_table,
+    context_table,
     expand,
     expand_demo,
     format_doc,
@@ -107,7 +102,6 @@ def build_context(
     if mode not in MODES:
         raise ValueError(f"mode must be one of text, graph, hybrid; got '{mode}'")
     hits = [] if mode == "graph" else [doc for doc, _ in retrieve(question, docs, k)]
-
     seeds: list[str] = []
     if mode != "text":
         mentioned = link_entities(question, kg)
@@ -117,7 +111,6 @@ def build_context(
         seeds = list(dict.fromkeys(mentioned))
     facts, depth = expand(kg, seeds, max_hops, rel_types) if seeds else ([], {})
     facts = facts[:max_facts]
-
     blocks = []
     if mode != "graph":
         lines = [format_doc(doc) for doc in hits] or ["(none)"]
@@ -144,40 +137,25 @@ def answer(llm: Any, question: str, ctx: HybridContext) -> str:
     return llm.generate(ANSWER_PROMPT.format(context=ctx.text, question=question))
 
 
-def compare_contexts(
-    qids: tuple[str, ...] = ("Q1", "Q2", "Q3"), modes: tuple[str, ...] = MODES
-) -> list[dict]:
-    """Offline: evidence recall and context size for each question and mode."""
+def _contexts(qids: tuple[str, ...], modes: tuple[str, ...]) -> list:
+    """(question id, context) for every question and mode, or [] if unfinished."""
     try:
-        built = [
+        return [
             (qid, build_context(QUESTIONS[qid].text, mode))
             for qid in qids
             for mode in modes
         ]
     except NotImplementedError as exc:
-        print(f"{exc} not implemented: compare_contexts skipped")
+        print(f"{exc} not implemented: comparison skipped (no model calls)")
         return []
-    print(
-        f"{'Q':<4}{'Query class':<22}{'Mode':<8}{'Recall':>7}{'Facts':>7}"
-        f"{'Nodes':>7}{'Chars':>7}"
-    )
-    rows = []
-    for qid, ctx in built:
-        row = {
-            "q": qid,
-            "query_class": QUESTIONS[qid].query_class,
-            "mode": ctx.mode,
-            "recall": evidence_recall(ctx, GOLD[qid]),
-            "facts": len(ctx.fact_ids),
-            "nodes": ctx.nodes_visited,
-            "chars": ctx.chars,
-        }
-        rows.append(row)
-        print(
-            f"{qid:<4}{row['query_class']:<22}{ctx.mode:<8}{row['recall']:>7.2f}"
-            f"{row['facts']:>7}{row['nodes']:>7}{row['chars']:>7}"
-        )
-    return rows
+
+
+def compare_contexts(
+    qids: tuple[str, ...] = ("Q1", "Q2", "Q3"), modes: tuple[str, ...] = MODES
+) -> list[dict]:
+    """Offline: evidence recall and context size for each question and mode."""
+    built = _contexts(qids, modes)
+    return context_table(built) if built else []
 
 
 def compare_answers(
@@ -186,45 +164,18 @@ def compare_answers(
     modes: tuple[str, ...] = MODES,
 ) -> list[dict]:
     """Ask the model once per question and mode, and check each answer."""
-    try:
-        built = [
-            (qid, build_context(QUESTIONS[qid].text, mode))
-            for qid in qids
-            for mode in modes
-        ]
-    except NotImplementedError as exc:
-        print(f"{exc} not implemented: compare_answers skipped (no model calls)")
-        return []
-    if llm is None:
+    built = _contexts(qids, modes)
+    if built and llm is None:
         print("SKIP: no model backend, so there are no answers to compare")
         return []
-    print(f"{'Q':<4}{'Mode':<8}{'Check':<7}{'Chars':>6}{'Seconds':>9}")
-    rows = []
-    for qid, ctx in built:
-        reply = answer(llm, QUESTIONS[qid].text, ctx)
-        used = llm.last_usage
-        row = {
-            "q": qid,
-            "mode": ctx.mode,
-            "check": "PASS" if check_answer(qid, reply) else "FAIL",
-            "chars": ctx.chars,
-            "seconds": used.get("seconds", 0.0),
-            "answer": reply,
-        }
-        rows.append(row)
-        seconds = "cached" if used.get("cached") else f"{row['seconds']:.1f}"
-        print(f"{qid:<4}{ctx.mode:<8}{row['check']:<7}{ctx.chars:>6}{seconds:>9}")
-    return rows
+    return answer_table(llm, built, answer) if built else []
 
 
 def main() -> None:
     """The offline walkthrough: the We Do demos, then your TODO status."""
-    show_data()
-    print()
-    join_demo()
-    print()
-    expand_demo()
-    print()
+    for demo in (show_data, join_demo, expand_demo):
+        demo()
+        print()
     checks = (
         ("TODO 1", lambda: link_entities("")),
         ("TODO 2", lambda: build_context("policy", "text")),

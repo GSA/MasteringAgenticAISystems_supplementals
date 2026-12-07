@@ -13,7 +13,7 @@ import math
 import re
 from collections import Counter
 from dataclasses import dataclass, field, replace
-from typing import Any, Optional
+from typing import Any, Callable, Optional
 
 
 @dataclass(frozen=True)
@@ -322,6 +322,57 @@ def check_answer(qid: str, text: str) -> bool:
         cited = any(key in low for key in ("f08", "12,000", "12000"))
         return "alvarez" in low and "4.2" in low and cited
     raise ValueError(f"unknown question id '{qid}'")
+
+
+# ---------------------------------------------------------------------------
+# Comparison tables (starter.py builds the contexts, these print them)
+# ---------------------------------------------------------------------------
+
+
+def context_table(built: list) -> list[dict]:
+    """Print evidence recall and size for each (question id, context) pair."""
+    print(
+        f"{'Q':<4}{'Query class':<22}{'Mode':<8}{'Recall':>7}{'Facts':>7}"
+        f"{'Nodes':>7}{'Chars':>7}"
+    )
+    rows = []
+    for qid, ctx in built:
+        row = {
+            "q": qid,
+            "query_class": QUESTIONS[qid].query_class,
+            "mode": ctx.mode,
+            "recall": evidence_recall(ctx, GOLD[qid]),
+            "facts": len(ctx.fact_ids),
+            "nodes": ctx.nodes_visited,
+            "chars": ctx.chars,
+        }
+        rows.append(row)
+        print(
+            f"{qid:<4}{row['query_class']:<22}{ctx.mode:<8}{row['recall']:>7.2f}"
+            f"{row['facts']:>7}{row['nodes']:>7}{row['chars']:>7}"
+        )
+    return rows
+
+
+def answer_table(llm: Any, built: list, ask: Callable) -> list[dict]:
+    """Ask once per (question id, context) pair and print PASS or FAIL for each."""
+    print(f"{'Q':<4}{'Mode':<8}{'Check':<7}{'Chars':>6}{'Seconds':>9}")
+    rows = []
+    for qid, ctx in built:
+        reply = ask(llm, QUESTIONS[qid].text, ctx)
+        used = llm.last_usage
+        row = {
+            "q": qid,
+            "mode": ctx.mode,
+            "check": "PASS" if check_answer(qid, reply) else "FAIL",
+            "chars": ctx.chars,
+            "seconds": used.get("seconds", 0.0),
+            "answer": reply,
+        }
+        rows.append(row)
+        seconds = "cached" if used.get("cached") else f"{row['seconds']:.1f}"
+        print(f"{qid:<4}{ctx.mode:<8}{row['check']:<7}{ctx.chars:>6}{seconds:>9}")
+    return rows
 
 
 # ---------------------------------------------------------------------------

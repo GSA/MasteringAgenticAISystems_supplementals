@@ -177,9 +177,7 @@ class TestTodo2BuildContext(unittest.TestCase):
         lines = ["DOCUMENTS:", *(data.format_doc(DOC[i]) for i in ("D5", "D1"))]
         self.assertEqual(ctx.text, "\n".join(lines))
         self.assertEqual(mod.build_context(Q2, "text", k=1).doc_ids, ["D5"])
-        self.assertEqual(
-            mod.build_context("zebra", "text").text, "DOCUMENTS:\n(none)"
-        )
+        self.assertEqual(mod.build_context("zebra", "text").text, "DOCUMENTS:\n(none)")
 
     def test_todo2_graph_mode_links_question_only(self):
         ctx = mod.build_context(Q2, "graph")
@@ -212,9 +210,10 @@ class TestTodo2BuildContext(unittest.TestCase):
         self.assertIn("\n\nGRAPH FACTS:\n[F01] ", ctx.text)
         self.assertIn("[D1]", ctx.text)
         self.assertIn("[F08]", ctx.text)
+        # The question's own link (Dev Chen) comes before the document's.
         memo = [data.Doc("X1", "Zebra permit filed by Mei Chen.")]
-        own = mod.build_context("zebra permit", "hybrid", docs=memo)
-        self.assertEqual((own.doc_ids, own.seeds), (["X1"], ["P4"]))
+        own = mod.build_context("zebra permit for Dev Chen", "hybrid", docs=memo)
+        self.assertEqual((own.doc_ids, own.seeds), (["X1"], ["P3", "P4"]))
 
     def test_todo2_no_seeds_no_walk(self):
         ctx = mod.build_context(Q1, "graph")
