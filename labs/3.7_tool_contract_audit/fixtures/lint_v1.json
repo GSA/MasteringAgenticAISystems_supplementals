@@ -1,0 +1,19 @@
+[
+ ["DESC_SHORT", "get_claim_status", null],
+ ["NO_WHEN", "get_claim_status", null],
+ ["DESC_SHORT", "get_payment_status", null],
+ ["NO_WHEN", "get_payment_status", null],
+ ["PARAM_NO_DESC", "get_payment_status", "claim_id"],
+ ["PARAM_LOOSE", "get_payment_status", "claim_id"],
+ ["DESC_SHORT", "get_appeal_status", null],
+ ["NO_WHEN", "get_appeal_status", null],
+ ["NO_RETURNS", "get_appeal_status", null],
+ ["NO_WHEN", "schedule_callback", null],
+ ["PARAM_LOOSE", "schedule_callback", "claimId"],
+ ["PARAM_LOOSE", "schedule_callback", "state"],
+ ["DESC_SHORT", "reissue_payment", null],
+ ["NO_WHEN", "reissue_payment", null],
+ ["OVERLAP", "get_claim_status|get_payment_status", null],
+ ["OVERLAP", "get_claim_status|get_appeal_status", null],
+ ["NAME_DRIFT", "schedule_callback", "claimId"]
+]

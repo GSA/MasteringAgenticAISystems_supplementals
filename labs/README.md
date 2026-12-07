@@ -99,7 +99,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 3.4 | none | **draft** | Pick a help-desk assistant's configuration from a simulated 72-configuration sweep using the elbow, the Pareto front, SLA limits and a holdout check, see [`labs/3.4_pareto_config_tuner/lab.md`](3.4_pareto_config_tuner/lab.md). Live and Colab runs pending. |
 | 3.5 | none | **draft** | Curate router logs into a few-shot pool, select similar examples, and pick a prompt on a dev set before testing it once, see [`labs/3.5_fewshot_prompt_optimizer/lab.md`](3.5_fewshot_prompt_optimizer/lab.md). Live and Colab runs pending. |
 | 3.6 | none | **draft** | Rebuild six refund-agent traces and find each run's first faulty step, how far it spread, and which errors were handled, see [`labs/3.6_trace_root_cause_analyzer/lab.md`](3.6_trace_root_cause_analyzer/lab.md). Live and Colab runs pending. |
-| 3.7 | none | not started | |
+| 3.7 | none | **draft** | Lint a benefits assistant's tool catalog, add semantic checks to its call log, rank documentation fixes, and test them by live ablation, see [`labs/3.7_tool_contract_audit/lab.md`](3.7_tool_contract_audit/lab.md). Live and Colab runs pending. |
 | 3.8 | none | not started | |
 | 3.9 | none | not started | |
 | 3.10 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 66 are `not started`. 28 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 65 are `not started`. 29 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

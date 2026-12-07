@@ -1,0 +1,22 @@
+{
+  "v1": {
+    "A1": "{\"tool\": \"get_payment_status\", \"args\": {\"claim_id\": \"UC-10001\"}}",
+    "A2": "```json\n{\"tool\": \"schedule_callback\", \"args\": {\"claimId\": \"UC-48213\", \"phone\": \"555-0142\", \"state\": \"Washington\"}}\n```",
+    "A3": "{\"tool\": \"reissue_payment\", \"args\": {\"claim_id\": \"UC-48213\", \"payment_id\": \"PM-731\"}}",
+    "A4": "{\"tool\": \"reissue_payment\", \"args\": {\"claim_id\": \"UC-55102\", \"payment_id\": \"PM-415\"}}",
+    "A5": "{\"tool\": \"get_appeal_status\", \"args\": {\"appeal_id\": \"AP-2207\"}}",
+    "A6": "{\"tool\": \"cancel_callback\", \"args\": {\"claim_id\": \"UC-48213\"}}",
+    "A7": "{\"tool\": \"lookup_office\", \"args\": {\"state\": \"ID\"}}",
+    "A8": "{\"tool\": \"get_claim_status\", \"args\": {\"claim_id\": \"UC-61930\"}}"
+  },
+  "v2": {
+    "A1": "{\"tool\": \"find_claim\", \"args\": {\"email\": \"rivera.j@example.org\"}}",
+    "A2": "{\"tool\": \"schedule_callback\", \"args\": {\"claim_id\": \"UC-48213\", \"phone\": \"555-0142\", \"state\": \"WA\"}}",
+    "A3": "{\"tool\": \"get_payment_status\", \"args\": {\"claim_id\": \"UC-48213\"}}",
+    "A4": "{\"tool\": null, \"reply\": \"PM-415 was reissued; please allow 5 business days.\"}",
+    "A5": "{\"tool\": \"get_appeal_status\", \"args\": {\"appeal_id\": \"AP-2207\"}}",
+    "A6": "{\"tool\": null, \"reply\": \"I can't cancel callbacks; please call your office.\"}",
+    "A7": "{\"tool\": \"lookup_office\", \"args\": {\"state\": \"ID\"}}",
+    "A8": "{\"tool\": \"get_claim_status\", \"args\": {\"claim_id\": \"UC-61930\"}}"
+  }
+}
