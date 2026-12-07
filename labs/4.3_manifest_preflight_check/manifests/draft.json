@@ -1,0 +1,393 @@
+{
+ "apiVersion": "v1",
+ "kind": "List",
+ "items": [
+  {
+   "apiVersion": "v1",
+   "kind": "ResourceQuota",
+   "metadata": {
+    "name": "grantdesk-quota",
+    "namespace": "grantdesk"
+   },
+   "spec": {
+    "hard": {
+     "requests.cpu": "24",
+     "requests.memory": "160Gi",
+     "requests.nvidia.com/gpu": "8"
+    }
+   }
+  },
+  {
+   "apiVersion": "apps/v1",
+   "kind": "Deployment",
+   "metadata": {
+    "name": "coordinator",
+    "namespace": "grantdesk",
+    "labels": {
+     "app": "grantdesk",
+     "component": "coordinator"
+    }
+   },
+   "spec": {
+    "replicas": 2,
+    "selector": {
+     "matchLabels": {
+      "app": "grantdesk",
+      "component": "coordinator"
+     }
+    },
+    "strategy": {
+     "type": "RollingUpdate",
+     "rollingUpdate": {
+      "maxSurge": 1,
+      "maxUnavailable": 0
+     }
+    },
+    "template": {
+     "metadata": {
+      "labels": {
+       "app": "grantdesk",
+       "component": "coordinator"
+      }
+     },
+     "spec": {
+      "securityContext": {
+       "runAsNonRoot": true
+      },
+      "containers": [
+       {
+        "name": "coordinator",
+        "image": "registry.example.org/grantdesk/coordinator:2.3.0",
+        "ports": [
+         {
+          "containerPort": 8080,
+          "name": "http"
+         }
+        ],
+        "resources": {
+         "requests": {
+          "cpu": "500m",
+          "memory": "1Gi"
+         },
+         "limits": {
+          "cpu": "1",
+          "memory": "2Gi"
+         }
+        },
+        "securityContext": {
+         "allowPrivilegeEscalation": false
+        },
+        "livenessProbe": {
+         "httpGet": {
+          "path": "/health",
+          "port": 8080
+         },
+         "initialDelaySeconds": 10,
+         "periodSeconds": 10,
+         "failureThreshold": 3
+        },
+        "readinessProbe": {
+         "httpGet": {
+          "path": "/ready",
+          "port": 8080
+         },
+         "initialDelaySeconds": 5,
+         "periodSeconds": 5
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "apiVersion": "apps/v1",
+   "kind": "Deployment",
+   "metadata": {
+    "name": "policy-expert",
+    "namespace": "grantdesk",
+    "labels": {
+     "app": "grantdesk",
+     "component": "policy-expert"
+    }
+   },
+   "spec": {
+    "replicas": 3,
+    "selector": {
+     "matchLabels": {
+      "app": "grantdesk",
+      "component": "policy-expert"
+     }
+    },
+    "strategy": {
+     "type": "Recreate"
+    },
+    "template": {
+     "metadata": {
+      "labels": {
+       "app": "grantdesk",
+       "component": "policy-expert"
+      }
+     },
+     "spec": {
+      "containers": [
+       {
+        "name": "policy-expert",
+        "image": "registry.example.org/grantdesk/policy-expert:2.3.0",
+        "ports": [
+         {
+          "containerPort": 8000,
+          "name": "http"
+         }
+        ],
+        "resources": {
+         "requests": {
+          "cpu": "2",
+          "memory": "16Gi",
+          "nvidia.com/gpu": 1
+         },
+         "limits": {
+          "cpu": "4",
+          "memory": "12Gi"
+         }
+        },
+        "volumeMounts": [
+         {
+          "name": "model-cache",
+          "mountPath": "/models",
+          "readOnly": true
+         }
+        ],
+        "livenessProbe": {
+         "httpGet": {
+          "path": "/health",
+          "port": 8000
+         },
+         "initialDelaySeconds": 60,
+         "periodSeconds": 15
+        }
+       }
+      ],
+      "volumes": [
+       {
+        "name": "model-cache",
+        "persistentVolumeClaim": {
+         "claimName": "model-cache"
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "apiVersion": "apps/v1",
+   "kind": "StatefulSet",
+   "metadata": {
+    "name": "vector-store",
+    "namespace": "grantdesk",
+    "labels": {
+     "app": "grantdesk",
+     "component": "vector-store"
+    }
+   },
+   "spec": {
+    "serviceName": "vector-store",
+    "replicas": 1,
+    "selector": {
+     "matchLabels": {
+      "app": "grantdesk",
+      "component": "vector-store"
+     }
+    },
+    "template": {
+     "metadata": {
+      "labels": {
+       "app": "grantdesk",
+       "component": "vector-store"
+      }
+     },
+     "spec": {
+      "securityContext": {
+       "runAsNonRoot": true
+      },
+      "containers": [
+       {
+        "name": "vector-store",
+        "image": "registry.example.org/grantdesk/vector-store:1.4.2",
+        "ports": [
+         {
+          "containerPort": 6333,
+          "name": "http"
+         }
+        ],
+        "resources": {
+         "requests": {
+          "cpu": "1",
+          "memory": "4Gi"
+         },
+         "limits": {
+          "cpu": "2",
+          "memory": "8Gi"
+         }
+        },
+        "securityContext": {
+         "allowPrivilegeEscalation": false
+        },
+        "volumeMounts": [
+         {
+          "name": "data",
+          "mountPath": "/data"
+         }
+        ],
+        "livenessProbe": {
+         "httpGet": {
+          "path": "/healthz",
+          "port": 6333
+         },
+         "initialDelaySeconds": 30,
+         "periodSeconds": 10
+        },
+        "readinessProbe": {
+         "httpGet": {
+          "path": "/readyz",
+          "port": 6333
+         },
+         "periodSeconds": 5
+        }
+       }
+      ]
+     }
+    },
+    "volumeClaimTemplates": [
+     {
+      "metadata": {
+       "name": "data"
+      },
+      "spec": {
+       "accessModes": [
+        "ReadWriteOnce"
+       ],
+       "resources": {
+        "requests": {
+         "storage": "50Gi"
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "apiVersion": "v1",
+   "kind": "Service",
+   "metadata": {
+    "name": "coordinator",
+    "namespace": "grantdesk"
+   },
+   "spec": {
+    "selector": {
+     "app": "grantdesk",
+     "component": "coordinator"
+    },
+    "ports": [
+     {
+      "port": 80,
+      "targetPort": 8080
+     }
+    ]
+   }
+  },
+  {
+   "apiVersion": "v1",
+   "kind": "Service",
+   "metadata": {
+    "name": "policy-expert",
+    "namespace": "grantdesk"
+   },
+   "spec": {
+    "selector": {
+     "app": "grantdesk",
+     "component": "policy"
+    },
+    "ports": [
+     {
+      "port": 80,
+      "targetPort": "http"
+     }
+    ]
+   }
+  },
+  {
+   "apiVersion": "v1",
+   "kind": "Service",
+   "metadata": {
+    "name": "vector-store",
+    "namespace": "grantdesk"
+   },
+   "spec": {
+    "clusterIP": "None",
+    "selector": {
+     "app": "grantdesk",
+     "component": "vector-store"
+    },
+    "ports": [
+     {
+      "port": 6333,
+      "targetPort": 6333
+     }
+    ]
+   }
+  },
+  {
+   "apiVersion": "autoscaling/v2",
+   "kind": "HorizontalPodAutoscaler",
+   "metadata": {
+    "name": "policy-expert",
+    "namespace": "grantdesk"
+   },
+   "spec": {
+    "scaleTargetRef": {
+     "apiVersion": "apps/v1",
+     "kind": "Deployment",
+     "name": "policy-expert"
+    },
+    "minReplicas": 3,
+    "maxReplicas": 8,
+    "metrics": [
+     {
+      "type": "Pods",
+      "pods": {
+       "metric": {
+        "name": "agent_queue_depth"
+       },
+       "target": {
+        "type": "AverageValue",
+        "averageValue": "50"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "apiVersion": "v1",
+   "kind": "PersistentVolumeClaim",
+   "metadata": {
+    "name": "model-cache",
+    "namespace": "grantdesk"
+   },
+   "spec": {
+    "accessModes": [
+     "ReadOnlyMany"
+    ],
+    "storageClassName": "fast-ssd",
+    "resources": {
+     "requests": {
+      "storage": "100Gi"
+     }
+    }
+   }
+  }
+ ]
+}
