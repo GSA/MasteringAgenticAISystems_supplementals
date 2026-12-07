@@ -1,0 +1,12 @@
+# Synthetic excerpt laid out like `nsys stats` output. Not a real profile.
+# Run B: a 2.0 s window of one model-serving process.
+# From the GPU trace: each copy moves 2 MB out of pageable host memory.
+
+# cuda_gpu_kern_sum
+Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)  Name
+    63.2        504000000        140   3600000   3580000   3310000   4020000       120000  fused_attention
+    36.8        294000000        280   1050000   1040000    960000   1210000        47000  matmul
+
+# cuda_gpu_mem_time_sum
+Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)  Operation
+   100.0        950000000   2100    452381    448000    401000    610000        28000  [CUDA memcpy Host-to-Device]

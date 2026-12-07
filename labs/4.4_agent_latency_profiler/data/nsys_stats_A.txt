@@ -1,0 +1,12 @@
+# Synthetic excerpt laid out like `nsys stats` output. Not a real profile.
+# Run A: a 2.0 s window of one model-serving process.
+
+# cuda_gpu_kern_sum
+Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)  Name
+    45.9         76000000       8000      9500      9100      4200     31000         2600  gather_rows
+    30.9         51200000       6400      8000      7800      3900     27000         2100  add_residual
+    23.2         38400000       4000      9600      9300      4500     33000         2800  layer_norm
+
+# cuda_gpu_mem_time_sum
+Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)  Operation
+   100.0         50000000     40   1250000   1240000   1180000   1390000        41000  [CUDA memcpy Host-to-Device]

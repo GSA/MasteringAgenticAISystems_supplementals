@@ -111,7 +111,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 4.1 | Part_04_Chapter_4.1_Labs1.md; Part_04_Chapter_4.1_Labs2.md | **draft** | Build a lossless work queue, replayable consumer offsets and histogram percentiles for a document-intake agent fleet, then decide when to page, see [`labs/4.1_message_backbone_metrics/lab.md`](4.1_message_backbone_metrics/lab.md). Live and Colab runs pending. Source mapping: Labs1 is a clean mapping to 4.1. Labs2 is broader — its mini-labs touch 4.1 through 4.5. |
 | 4.2 | Part_04_Chapter_4.1_Labs2.md | **draft** | Build a canary rollout controller that rolls back, waits or promotes agent prompt releases, and compare three rollout policies, see [`labs/4.2_canary_rollout_controller/lab.md`](4.2_canary_rollout_controller/lab.md). Live and Colab runs pending. Source mapping: Filed under 4.1, but contains a mini-lab touching this chapter — broader than one chapter; check for salvageable content specific to 4.2. |
 | 4.3 | Part_04_Chapter_4.1_Labs2.md | **draft** | Preflight-check an agent's Kubernetes bundle for resources, probes for a slow model load, GPU quota and rollout settings, see [`labs/4.3_manifest_preflight_check/lab.md`](4.3_manifest_preflight_check/lab.md). Live and Colab runs pending. Source mapping: Same situation as 4.2, for 4.3. |
-| 4.4 | Part_04_Chapter_4.1_Labs2.md | not started | Same situation as 4.2, for 4.4. |
+| 4.4 | Part_04_Chapter_4.1_Labs2.md | **draft** | Profile a permit-desk agent, link GPU idle time to its phases, and accept a speed-up only if it beats run-to-run noise, see [`labs/4.4_agent_latency_profiler/lab.md`](4.4_agent_latency_profiler/lab.md). Live and Colab runs pending. Source mapping: Same situation as 4.2, for 4.4. |
 | 4.5 | Part_04_Chapter_4.1_Labs2.md | not started | Same situation as 4.2, for 4.5. |
 | 4.6 | Part_04_Chapter_4.6.md | not started | File self-declares an invented "4.6B" — ignore; canonical target is plain 4.6. |
 | 4.7 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 59 are `not started`. 35 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 58 are `not started`. 36 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
