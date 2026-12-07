@@ -1,0 +1,18 @@
+# pylint settings for the kit:  pylint --rcfile labs/_kit/.pylintrc labs/_kit/labkit
+[MAIN]
+max-line-length=88
+
+[BASIC]
+# One-line helpers and ScriptedLLM methods mirror the documented LLM methods.
+docstring-min-length=6
+
+[DESIGN]
+# The public LLM methods take keyword-only options (system, max_tokens, temperature,
+# top_p, cache); map_error is a flat decision table; Meter is a plain counter record.
+max-args=8
+max-positional-arguments=8
+max-attributes=12
+max-returns=10
+max-branches=14
+max-locals=16
+min-public-methods=0

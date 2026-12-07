@@ -1,0 +1,79 @@
+name: labs
+
+# Layer 1 self-checks for every lab, against the reference solution, plus labkit's
+# own offline suite. No model backend or secret is configured, so Layer 2 (live)
+# tests must skip, not fail.
+
+on:
+  push:
+    paths:
+      - "labs/**"
+      - ".github/workflows/labs.yml"
+  pull_request:
+    paths:
+      - "labs/**"
+      - ".github/workflows/labs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kit:
+    name: labkit offline suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install labkit requirements
+        run: python3 -m pip install -r labs/_kit/requirements.txt
+      - name: Run labkit tests
+        run: python3 -m unittest discover labs/_kit/labkit/tests -v
+
+  discover:
+    name: find labs
+    runs-on: ubuntu-latest
+    outputs:
+      labs: ${{ steps.list.outputs.labs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        name: List labs/<dir>/test_lab.py (skipping _kit and archive)
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          labs = sorted(
+              p.parent.name
+              for p in pathlib.Path("labs").glob("*/test_lab.py")
+              if not p.parent.name.startswith("_") and p.parent.name != "archive"
+          )
+          print("labs=" + json.dumps(labs))
+          EOF
+
+  lab:
+    name: lab ${{ matrix.lab }}
+    needs: discover
+    if: ${{ needs.discover.outputs.labs != '[]' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        lab: ${{ fromJSON(needs.discover.outputs.labs) }}
+    defaults:
+      run:
+        working-directory: labs/${{ matrix.lab }}
+    env:
+      LAB_MODULE: solution
+      PYTHONPATH: ${{ github.workspace }}/labs/_kit
+      LABKIT_CACHE: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install lab requirements
+        run: python3 -m pip install -r requirements.txt
+      - name: Run Layer 1 tests against solution.py
+        run: python3 test_lab.py

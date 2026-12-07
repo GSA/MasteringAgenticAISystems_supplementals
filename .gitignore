@@ -16,6 +16,7 @@ venv/
 env/
 .mypy_cache/
 .ruff_cache/
+.labkit_cache/
 
 ## Jupyter ##
 .ipynb_checkpoints/

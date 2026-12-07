@@ -1,0 +1,5 @@
+# labkit's only third-party dependency. Exact pin, per labs/_kit/README.md.
+# PROVISIONAL: 2.30.0 is the version the kit was tested with locally (2026-12-07).
+# Before the first lab release, replace it with what `pip show openai` reports in a
+# fresh free Colab runtime (kit check K-V2), so `pip install` is a no-op there.
+openai==2.30.0
