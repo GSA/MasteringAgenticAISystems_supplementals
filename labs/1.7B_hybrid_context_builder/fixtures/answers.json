@@ -1,0 +1,8 @@
+{
+  "_note": "Hand-written stand-ins for model replies, used only by the offline tests. None of them was captured from a model.",
+  "Q1_hybrid": "Interests above $7,500 must be disclosed [D1].",
+  "Q2_hybrid": "Rosa Alvarez [F01] is married to Jordan Alvarez [F05], who holds a stake in Brightline Holdings [F08], the parent of Kestrel Water Labs [F11].",
+  "Q3_hybrid": "Rosa Alvarez must file under section 4.2 [D1]: her spouse holds $12,000 in Brightline Holdings [F08], parent of applicant Kestrel Water Labs [F11][F13]. Dev Chen's household stake of $2,000 [F09] is below the threshold.",
+  "Q2_text": "INSUFFICIENT CONTEXT: the documents do not say who is related to whom or who owns Kestrel Water Labs.",
+  "Q3_graph": "Rosa Alvarez appears linked to Brightline Holdings [F05][F08], but INSUFFICIENT CONTEXT: no policy rule or section is given."
+}
