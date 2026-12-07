@@ -1,0 +1,11 @@
+{
+  "meta": {"note": "hand-written test fixture, not model output: a placeholder for model summaries, with mistakes put in on purpose"},
+  "summaries": {
+    "B1": "The inspector's field tablet stopped syncing inspection forms. They are on a contractor account with read-only access and asked us not to factory reset the tablet because it holds unsynced forms.",
+    "B2": "Uploads fail with an error code every time they start, which points to a connection problem. Routine checks did not change the spinning sync icon.",
+    "B3": "We agreed to clear the app cache before any reinstall. Routine checks continued without a change.",
+    "B4": "The forms must reach the county server by Friday 17:00. The error SYNC-E215 appeared again during routine checks.",
+    "B5": "The inspector's supervisor named the gateway that field tablets use, and we planned to check the gateway logs.",
+    "B6": "The tablet clock was 9 minutes fast, so the server rejected the upload token. The inspector set the clock to automatic time."
+  }
+}

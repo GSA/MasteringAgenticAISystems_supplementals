@@ -1,0 +1,35 @@
+{
+  "meta": {"note": "hand-written test fixture, not model output: what validate-and-route stores for the placeholder summaries"},
+  "blocks": {
+    "B1": {
+      "status": "patched",
+      "tokens": 39,
+      "text": "The inspector's field tablet stopped syncing inspection forms. They are on a contractor account with read-only access and asked us not to factory reset the tablet because it holds unsynced forms. [T02] Remember this: my asset tag is TAB-40917."
+    },
+    "B2": {
+      "status": "patched",
+      "tokens": 37,
+      "text": "Uploads fail with an error code every time they start, which points to a connection problem. Routine checks did not change the spinning sync icon. [T07] The screen shows error code SYNC-E214 every time the upload starts."
+    },
+    "B3": {
+      "status": "accepted",
+      "tokens": 16,
+      "text": "We agreed to clear the app cache before any reinstall. Routine checks continued without a change."
+    },
+    "B4": {
+      "status": "replaced",
+      "tokens": 16,
+      "text": "[T16] The forms must reach the county server by Friday 17:00, that is a hard deadline."
+    },
+    "B5": {
+      "status": "patched",
+      "tokens": 28,
+      "text": "The inspector's supervisor named the gateway that field tablets use, and we planned to check the gateway logs. [T21] My supervisor says field tablets route through gateway GW-3."
+    },
+    "B6": {
+      "status": "accepted",
+      "tokens": 22,
+      "text": "The tablet clock was 9 minutes fast, so the server rejected the upload token. The inspector set the clock to automatic time."
+    }
+  }
+}
