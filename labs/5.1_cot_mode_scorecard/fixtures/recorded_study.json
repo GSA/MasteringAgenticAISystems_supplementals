@@ -1,0 +1,247 @@
+{
+ "meta": {
+  "note": "PLACEHOLDER, not model output: no live run has been recorded yet (hand-written replies copied from designed_study.json)"
+ },
+ "records": [
+  {
+   "item_id": "M1",
+   "family": "multi",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: 300",
+   "seconds": 1.0,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M2",
+   "family": "multi",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: the seventeenth",
+   "seconds": 1.1,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M3",
+   "family": "multi",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: 156",
+   "seconds": 1.2,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M4",
+   "family": "multi",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: 280",
+   "seconds": 1.3,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M5",
+   "family": "multi",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: 2048",
+   "seconds": 1.4,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L1",
+   "family": "lookup",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: SGN",
+   "seconds": 1.5,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L2",
+   "family": "lookup",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: 95",
+   "seconds": 1.6,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L3",
+   "family": "lookup",
+   "mode": "direct",
+   "prompt_tokens": 60,
+   "reply": "Answer: RECORDS",
+   "seconds": 1.7,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M1",
+   "family": "multi",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "The sign is 32 sq ft, which is 12 sq ft over the 20 sq ft limit.\nSurcharge: 12 x $15 = $180.\nTotal before discount: $120 + $180 = $300.\nOnline filing takes 10% off: $300 x 0.9 = $270.\nAnswer: 270",
+   "seconds": 4.0,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M2",
+   "family": "multi",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "Step 1: The receipt day (Thu Mar 5) does not count.\nStep 2: Count business days: Fri 6 (1), Mon 9 (2), Tue 10 (3), Wed 11 (4), Thu 12 (5), Fri 13 (6), Mon 16 (7).\nStep 3: The seventh business day is Monday, March 16.\nAnswer: 16",
+   "seconds": 4.1,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M3",
+   "family": "multi",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "By 09:00, van A has covered 60 km, so 240 km remain between them.\nAfter 09:00 they close the gap at 60 + 90 = 150 km/h.\n240 / 150 = 1.6 hours = 96 minutes after 09:00.\nThat is 60 + 96 = 156 minutes after 08:00.",
+   "seconds": 4.2,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M4",
+   "family": "multi",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "Start: 480 boxes.\nJanuary: 25% shredded, so 480 x 0.25 = 120 removed, leaving 360.\nFebruary: 60 arrive, so 360 + 60 = 420.\nOne third moved: 420 / 3 = 140 moved, leaving 280.\nAnswer: 280",
+   "seconds": 4.3,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M5",
+   "family": "multi",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "Regular pay: 40 x $32 = $1,280.\nOvertime hours: 56 - 40 = 16.\nOvertime rate: $32 x 1.5 = $48.\nOvertime pay: 16 x $48 = $758, but the cap is $600, so overtime pay is $600.\nTotal: $1,280 + $600 = $1,880.\nAnswer: 1,880",
+   "seconds": 4.4,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L1",
+   "family": "lookup",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "The table maps signs to SGN. BLD is for building permits and FIR is for fire inspections, so neither applies.\nAnswer: SGN",
+   "seconds": 4.5,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L2",
+   "family": "lookup",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "The fee schedule lists a deck permit at $95.\nAnswer: 95",
+   "seconds": 4.6,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L3",
+   "family": "lookup",
+   "mode": "zero_shot_cot",
+   "prompt_tokens": 75,
+   "reply": "The request asks for a copy of a past inspection report. That is not a payment question (BILLING) and not a new application (PERMITS); it is a document request.\nAnswer: RECORDS",
+   "seconds": 4.7,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M1",
+   "family": "multi",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "base $120; $15 per sq ft over 20; 32 sq ft; online 10% off.\nSteps:\n1. Extra area = 32 - 20 = 12.\n2. Surcharge = 12 x 15 = 180.\n3. Subtotal = 120 + 180 = 300.\n4. Online: 300 x 0.9 = 270.\nCheck: 270 / 0.9 = 300. OK\n**Answer:** 270",
+   "seconds": 3.0,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M2",
+   "family": "multi",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "received Thu Mar 5; 7 business days; Mon Mar 9 holiday.\nSteps:\n1. Fri 6 = 1. Mon 9 holiday, skip.\n2. Tue 10 = 2, Wed 11 = 3, Thu 12 = 4, Fri 13 = 5.\n3. Mon 16 = 6, Tue 17 = 7.\nCheck: 7 days, no weekend or holiday. OK\nAnswer: 17",
+   "seconds": 3.1,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M3",
+   "family": "multi",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "A 08:00 at 60 km/h; B 09:00 at 90 km/h; 300 km.\nSteps:\n1. By 09:00 A has gone 60 km; 240 km remain.\n2. Closing speed = 150 km/h; 240 / 150 = 1.6 h = 96 min.\n3. 60 + 96 = 156.\nCheck: 2.6 x 60 + 1.6 x 90 = 300. OK\nAnswer: 156",
+   "seconds": 3.2,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M4",
+   "family": "multi",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "480 boxes; 25% shredded; +60; one third moved.\nSteps:\n1. 480 x 0.75 = 360.\n2. 360 + 60 = 420.\n3. 420 x 2/3 = 280.\nCheck: 140 moved + 280 = 420. OK\nAnswer: 280",
+   "seconds": 3.3,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "M5",
+   "family": "multi",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "$32/h; 1.5x over 40 h; overtime cap $600; 56 h.\nSteps:\n1. Regular = 40 x 32 = 1280.\n2. Overtime = 16 x 48 = 768, capped to 600.\n3. Total = 1280 + 600 = 1880.\nCheck: 1880 - 1280 = 600. OK\nAnswer: 1880",
+   "seconds": 3.4,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L1",
+   "family": "lookup",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "office code table; sign permit.\nSteps:\n1. Signs map to SGN.\nCheck: BLD is for building permits, not signs.",
+   "seconds": 3.5,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L2",
+   "family": "lookup",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "fence $45; deck $95; shed $60.\nSteps:\n1. Deck permit = 95.\nCheck: matches the schedule. OK\nAnswer: 95",
+   "seconds": 3.6,
+   "backend": "placeholder",
+   "model": "none"
+  },
+  {
+   "item_id": "L3",
+   "family": "lookup",
+   "mode": "few_shot_cot",
+   "prompt_tokens": 300,
+   "reply": "copy of a 2019 inspection report.\nSteps:\n1. A copy of an existing report is a records request.\nCheck: no payment or new permit. OK\nAnswer: RECORDS",
+   "seconds": 3.7,
+   "backend": "placeholder",
+   "model": "none"
+  }
+ ]
+}

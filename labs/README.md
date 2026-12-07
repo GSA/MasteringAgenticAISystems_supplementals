@@ -120,7 +120,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 | Chapter ID | Existing example file(s) | Current maturity | Notes |
 |---|---|---|---|
-| 5.1 | none | not started | |
+| 5.1 | none | **draft** | Score direct, zero-shot and few-shot chain-of-thought prompts and pick the cheapest accurate mode per question type, see [`labs/5.1_cot_mode_scorecard/lab.md`](5.1_cot_mode_scorecard/lab.md). Live and Colab runs pending; the recorded study is a labelled placeholder. |
 | 5.2 | none | not started | |
 | 5.3 | none | not started | |
 | 5.4 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 55 are `not started`. 39 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 54 are `not started`. 40 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
