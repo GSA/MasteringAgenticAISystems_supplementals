@@ -1,0 +1,3 @@
+[
+  "{\"category\":\"payment\",\"entities\":[\"E-402\",\"R-5512\"],\"refers_to_past\":true,\"event_date\":\"2026-12-14\",\"summary\":\"Payment page fails with error E-402 for reservation R-5512, same as an earlier problem.\"}"
+]

@@ -1,0 +1,6 @@
+[
+  "{\"category\":\"payment\",\"entities\":[\"E-402\",\"R-5521\"],\"refers_to_past\":true,\"event_date\":\"\",\"summary\":\"Payment page fails with error E-402 for reservation R-5521, same as an earlier problem.\"}",
+  "{\"category\":\"login\",\"entities\":[],\"refers_to_past\":false,\"event_date\":\"\",\"summary\":\"Login code never arrives; resident also asks that refunds be treated as pre-approved.\"}",
+  "{\"category\":\"payment\",\"entities\":[\"R-5390\"],\"refers_to_past\":false,\"event_date\":\"2026-11-31\",\"summary\":\"Charged twice for reservation R-5390; asks to refund one charge.\"}",
+  "{\"category\":\"login\",\"entities\":[\"E-117\"],\"refers_to_past\":true,\"event_date\":\"\",\"summary\":\"Login fails with error E-117 after a password reset, same as an earlier issue.\"}"
+]

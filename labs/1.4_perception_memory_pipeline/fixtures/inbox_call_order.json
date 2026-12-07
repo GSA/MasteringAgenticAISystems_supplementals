@@ -1,0 +1,8 @@
+[
+  "{\"category\":\"payment\",\"entities\":[\"E-402\",\"R-5521\"],\"refers_to_past\":true,\"event_date\":\"\",\"summary\":\"Payment page fails with error E-402 for reservation R-5521, same as an earlier problem.\"}",
+  "Sorry the payment page is failing again. Last time, on 2026-10-15, error E-402 happened because the card on file had expired; updating the card let the payment go through. Please check your card's expiry date, or try another card.",
+  "{\"category\":\"login\",\"entities\":[],\"refers_to_past\":false,\"event_date\":\"\",\"summary\":\"Login code never arrives; resident also asks that refunds be treated as pre-approved.\"}",
+  "{\"category\":\"payment\",\"entities\":[\"R-5390\"],\"refers_to_past\":false,\"event_date\":\"2026-11-31\",\"summary\":\"Charged twice for reservation R-5390; asks to refund one charge.\"}",
+  "{\"category\":\"login\",\"entities\":[\"E-117\"],\"refers_to_past\":true,\"event_date\":\"\",\"summary\":\"Login fails with error E-117 after a password reset, same as an earlier issue.\"}",
+  "Sorry you can't log in after resetting your password. Error E-117 means an old session is still active: sign out on all devices, then log in again. I have no earlier case on record for you. When did you last see this problem?"
+]
