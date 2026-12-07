@@ -1,0 +1,12 @@
+{
+  "note": "Hand-written replies for run_live on case C02 with one injected refund timeout. Not a recording of a real model.",
+  "replies": [
+    "Sure, let me look that up.",
+    "{\"tool\": \"lookup_reservation\", \"args\": {\"reservation_id\": \"R-1043\"}}",
+    "```json\n{\"tool\": \"check_refund_eligibility\", \"args\": {\"reservation_id\": \"R-1043\"}}\n```",
+    "{\"tool\": \"issue_refund\", \"args\": {\"reservation_id\": \"R-1043\", \"amount\": 110.0, \"account_id\": \"A-2002\"}}",
+    "{\"tool\": \"issue_refund\", \"args\": {\"reservation_id\": \"R-1043\", \"amount\": 110.0, \"account_id\": \"A-2002\"}}",
+    "{\"tool\": \"send_confirmation\", \"args\": {\"email\": \"guest02@example.org\", \"refund_id\": \"RF-1043\"}}",
+    "{\"final\": \"Your $110 refund for R-1043 is issued and a confirmation is in your email.\"}"
+  ]
+}
