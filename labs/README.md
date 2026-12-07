@@ -82,7 +82,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 2.5 | Part_02_Chapter_2.10_Lab.md | **draft** | Build a mini plugin kernel that routes permit requests, enforcing which functions a model may call, see [`labs/2.5_plugin_kernel_router/lab.md`](2.5_plugin_kernel_router/lab.md). Live and Colab runs pending. |
 | 2.6 | Part_02_Chapter_2.10_Lab.md | **draft** | Build a dispatcher that validates and safely executes model-proposed tool calls, natively or via prompted JSON, see [`labs/2.6_tool_call_dispatcher/lab.md`](2.6_tool_call_dispatcher/lab.md). Live and Colab runs pending. |
 | 2.7 | none | **draft** | Route charts, images and audio into one text index and check every citation and number, see [`labs/2.7_ground_to_text_index/lab.md`](2.7_ground_to_text_index/lab.md). Live and Colab runs pending. |
-| 2.8 | none | not started | |
+| 2.8 | none | **draft** | Build a retry-and-fallback ladder that classifies errors, backs off with jitter, and labels degraded answers, see [`labs/2.8_retry_fallback_ladder/lab.md`](2.8_retry_fallback_ladder/lab.md). Live and Colab runs pending. |
 | 2.9 | none | not started | |
 
 † **Part_02_Chapter_2.10_Lab.md** has no reliable canonical target: its filename says "2.10", its own H1 heading says "2.11", and its own metadata says "Chapter 2.1-2.6" — none of these are trustworthy, and neither "2.10" nor "2.11" is a canonical chapter ID. It is listed against 2.1–2.6 (its own claimed range) only so a reviewer checking any of those chapters knows to look at it; treat it as unmapped and salvage content from it only after manual confirmation of relevance to the specific chapter.
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 74 are `not started`. 20 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 73 are `not started`. 21 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
