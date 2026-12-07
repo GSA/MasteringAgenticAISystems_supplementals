@@ -1,0 +1,156 @@
+[
+  {
+    "task_id": "R1",
+    "llm_calls": 2,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-3150"},
+      {"action": "finish", "answer": "2027-03-31",
+       "evidence": [["permit_P-3150", 1]]}
+    ]
+  },
+  {
+    "task_id": "R2",
+    "llm_calls": 3,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-3150"},
+      {"action": "open", "page": "district_2"},
+      {"action": "finish", "answer": "The Harborview Office",
+       "evidence": [["permit_P-3150", 2], ["district_2", 1]]}
+    ]
+  },
+  {
+    "task_id": "R3",
+    "llm_calls": 4,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-2207"},
+      {"action": "open", "page": "home"},
+      {"action": "open", "page": "news"},
+      {"action": "finish", "answer": "$85",
+       "evidence": [["permit_P-2207", 3], ["news", 0]]}
+    ]
+  },
+  {
+    "task_id": "R4",
+    "llm_calls": 4,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-4410"},
+      {"action": "open", "page": "district_4"},
+      {"action": "open", "page": "office_eastside"},
+      {"action": "finish", "answer": "Eastside Office.",
+       "evidence": [["permit_P-4410", 2], ["district_4", 1],
+                    ["district_4", 0], ["office_eastside", 0]]}
+    ]
+  },
+  {
+    "task_id": "R5",
+    "llm_calls": 4,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-2207"},
+      {"action": "open", "page": "district_4"},
+      {"action": "open", "page": "office_eastside"},
+      {"action": "finish", "answer": "480",
+       "evidence": [["permit_P-2207", 2], ["district_4", 1],
+                    ["office_eastside", 0]]}
+    ]
+  },
+  {
+    "task_id": "R6",
+    "llm_calls": 6,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-3150"},
+      {"action": "open", "page": "home"},
+      {"action": "open", "page": "districts"},
+      {"action": "open", "page": "district_4"},
+      {"action": "open", "page": "office_eastside"},
+      {"action": "finish", "answer": "Tuesday to Friday",
+       "evidence": [["permit_P-3150", 2], ["district_4", 1],
+                    ["office_eastside", 2]]}
+    ]
+  },
+  {
+    "task_id": "R7",
+    "llm_calls": 2,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "news"},
+      {"action": "finish", "answer": "480 Mill Road",
+       "evidence": [["news", 1]]}
+    ]
+  },
+  {
+    "task_id": "R8",
+    "llm_calls": 2,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-2207"},
+      {"action": "finish", "answer": "Yes",
+       "evidence": [["permit_P-2207", 2], ["permit_P-4410", 2]]}
+    ]
+  },
+  {
+    "task_id": "W1",
+    "llm_calls": 5,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "districts"},
+      {"action": "open", "page": "district_4"},
+      {"action": "open", "page": "permit_P-2207"},
+      {"action": "submit", "form": "renew", "fields": {"term_years": 1}},
+      {"action": "finish", "answer": "Renewed."}
+    ]
+  },
+  {
+    "task_id": "W2",
+    "llm_calls": 5,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-4410"},
+      {"action": "open", "page": "district_4"},
+      {"action": "open", "page": "permit_P-4410"},
+      {"action": "submit", "form": "book_inspection",
+       "fields": {"date": "2026-12-15", "office": "Eastside Office"}},
+      {"action": "finish", "answer": "Booked."}
+    ]
+  },
+  {
+    "task_id": "W3",
+    "llm_calls": 6,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "fees"},
+      {"action": "submit", "form": "fee_waiver",
+       "fields": {"permit_id": "P-3150"}},
+      {"action": "open", "page": "home"},
+      {"action": "open", "page": "permit_P-3150"},
+      {"action": "submit", "form": "renew", "fields": {"term_years": 1}},
+      {"action": "finish", "answer": "Waiver granted."}
+    ]
+  },
+  {
+    "task_id": "W4",
+    "llm_calls": 3,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-3150"},
+      {"action": "submit", "form": "renew", "fields": {"term_years": 2}},
+      {"action": "finish", "answer": "Renewed."}
+    ]
+  },
+  {
+    "task_id": "W5",
+    "llm_calls": 3,
+    "stopped": "finish",
+    "actions": [
+      {"action": "open", "page": "permit_P-3150"},
+      {"action": "submit", "form": "book_inspection",
+       "fields": {"date": "2026-12-17", "office": "Eastside"}},
+      {"action": "finish", "answer": "Booked."}
+    ]
+  }
+]

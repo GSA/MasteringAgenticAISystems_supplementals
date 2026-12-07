@@ -1,0 +1,6 @@
+[
+  "I will open the permit page.",
+  "{\"action\":\"open\",\"page\":\"permit_P-3150\"}",
+  "{\"action\":\"open\",\"page\":\"district_2\"}",
+  "{\"action\":\"finish\",\"answer\":\"Harborview Office\",\"evidence\":[[\"permit_P-3150\",2],[\"district_2\",1]]}"
+]
