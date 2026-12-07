@@ -244,11 +244,12 @@ You have succeeded if:
       19 Layer 1 tests print `ok` (3 guided, 5 for TODO 1, 5 for TODO 2, 6 for
       TODO 3), with no edits to `test_lab.py`.
 - [ ] With `--live`, the `TestLive` tests pass: ReAct finds the root cause within
-      8 model calls in at least 2 of 3 runs; Plan-and-Execute gets the report
-      right with exactly 2 model calls in at least 2 of 3 runs; and when both
-      patterns get the report right, ReAct used more calls. That last test says
-      `skipped` if either pattern got the report wrong. Layer 2 makes about 19
-      calls when the runs succeed, and more when they have to be repeated.
+      8 model calls in at least 1 of 2 runs; Plan-and-Execute gets the report
+      right with exactly 2 model calls in at least 1 of 2 runs; and when both
+      patterns get the report right, ReAct used more calls. That last test runs
+      last and says `skipped` if either pattern got the report wrong, or if
+      repeated runs left too few calls for it. Layer 2 makes about 12 calls when
+      the first runs pass, and never more than 20.
 - [ ] `compare(llm)` prints four rows with no `TODO`, the ReAct incident row says
       `PASS`, and the call counts printed by `labkit.report()` add up to 60 or
       fewer.

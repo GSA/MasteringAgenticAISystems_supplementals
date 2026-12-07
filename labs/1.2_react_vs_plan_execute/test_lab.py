@@ -9,8 +9,8 @@ Layer 1 has 19 tests. The three TestGuided tests pass before you change
 anything. Every other test is named after the TODO it checks, so a FAIL or ERROR
 line tells you which TODO to revisit. The TODO tests feed your code
 hand-written model replies (fixtures/), so they never call a model. Layer 2 adds
-three TestLive tests that call a real model; without --live, or without any
-model backend, they are reported as skipped.
+three TestLive tests that call a real model, never more than 20 times in all;
+without --live, or without any model backend, they are reported as skipped.
 
 (To check the reference solution instead of your own work, maintainers run
 `LAB_MODULE=solution python3 test_lab.py`. You don't need this as a learner.)
@@ -303,15 +303,49 @@ class TestTodo3React(unittest.TestCase):
         self.assertEqual((result.answer, result.llm_calls), ("busy", 2))
 
 
+LIVE_CALL_CAP = 20  # Layer 2 limit (lab conventions, D6)
+MAX_STEPS = 8  # the most model calls one ReAct run can make
+
+
+class CappedLLM:
+    """Passes calls to the real model and refuses any call beyond the cap.
+
+    labkit's call_budget only warns when it is passed, so the cap lives here.
+    """
+
+    def __init__(self, llm, cap=LIVE_CALL_CAP):
+        self._llm = llm
+        self.remaining = cap
+
+    def _spend(self):
+        if self.remaining <= 0:
+            raise AssertionError(f"Layer 2 used all of its {LIVE_CALL_CAP} model calls")
+        self.remaining -= 1
+
+    def generate(self, prompt, **kwargs):
+        self._spend()
+        return self._llm.generate(prompt, **kwargs)
+
+    def generate_json(self, prompt, schema, **kwargs):
+        self._spend()
+        return self._llm.generate_json(prompt, schema, **kwargs)
+
+
 class TestLive(unittest.TestCase):
-    """Layer 2: a real model, no cache. About 19 calls when the runs pass."""
+    """Layer 2: a real model, no cache, at most LIVE_CALL_CAP calls.
+
+    About 12 calls when the first runs pass. Each repeated test needs 1 pass in
+    2 runs (at most 4 calls for the plans, 16 for ReAct). The cost comparison
+    sorts last and runs only if a whole ReAct run still fits.
+    """
 
     llm = None
     planned: list = []  # Plan-and-Execute report runs, reused to save calls
 
     @classmethod
     def setUpClass(cls):
-        cls.llm = live_llm(needs={"text"}, call_budget=40)
+        real = live_llm(needs={"text"}, call_budget=LIVE_CALL_CAP)
+        cls.llm = None if real is None else CappedLLM(real)
         cls.planned = []
 
     def setUp(self):
@@ -325,36 +359,39 @@ class TestLive(unittest.TestCase):
         return ok, f"{result.stopped_reason}, {result.llm_calls} calls: {result.answer}"
 
     def react_incident(self):
-        result = mod.react(self.llm, ops_env.TASK_INCIDENT)
+        result = mod.react(self.llm, ops_env.TASK_INCIDENT, max_steps=MAX_STEPS)
         ok = (
             ops_env.check_incident(result.answer)
             and result.stopped_reason == "final"
-            and result.llm_calls <= 8
+            and result.llm_calls <= MAX_STEPS
         )
         return ok, f"{result.stopped_reason}, {result.llm_calls} calls: {result.answer}"
 
     def test_live_plan_execute_report(self):
-        passes, runs, details = at_least(2, 3, self.plan_report)
-        self.assertGreaterEqual(passes, 2, f"{passes} of {runs}: {details}")
+        passes, runs, details = at_least(1, 2, self.plan_report)
+        self.assertGreaterEqual(passes, 1, f"{passes} of {runs}: {details}")
 
-    def test_live_react_costs_more_on_report(self):
+    def test_live_react_finds_root_cause(self):
+        passes, runs, details = at_least(1, 2, self.react_incident)
+        self.assertGreaterEqual(passes, 1, f"{passes} of {runs}: {details}")
+
+    def test_live_report_costs_more_with_react(self):
+        needed = MAX_STEPS + (0 if self.planned else 2)
+        if self.llm.remaining < needed:
+            self.skipTest("not enough of the call cap left to compare costs")
         if not self.planned:
             self.plan_report()
         planned = next(
             (r for r in self.planned if ops_env.check_report(r.answer)),
             self.planned[0],
         )
-        looped = mod.react(self.llm, ops_env.TASK_REPORT)
+        looped = mod.react(self.llm, ops_env.TASK_REPORT, max_steps=MAX_STEPS)
         if not (
             ops_env.check_report(planned.answer) and ops_env.check_report(looped.answer)
         ):
             self.skipTest("one pattern failed the report, so costs are not compared")
         print(f"\nreport calls: ReAct {looped.llm_calls}, plan {planned.llm_calls}")
         self.assertGreater(looped.llm_calls, planned.llm_calls)
-
-    def test_live_react_finds_root_cause(self):
-        passes, runs, details = at_least(2, 3, self.react_incident)
-        self.assertGreaterEqual(passes, 2, f"{passes} of {runs}: {details}")
 
 
 if __name__ == "__main__":
