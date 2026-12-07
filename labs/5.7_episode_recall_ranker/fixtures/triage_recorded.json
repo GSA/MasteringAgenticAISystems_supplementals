@@ -1,0 +1,18 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER, NOT a recording. No model was called to make this file. Replace it with one real colab_ai reply per condition and update this note.",
+  "recorded_from_model": false,
+  "replies": {
+    "none": {
+      "checks": ["check_service_health", "diff_deploy_config", "check_firewall_allowlist"],
+      "reason": "Hand-written placeholder."
+    },
+    "similarity_only": {
+      "checks": ["check_db_status", "check_firewall_allowlist"],
+      "reason": "Hand-written placeholder."
+    },
+    "full": {
+      "checks": ["check_firewall_allowlist", "diff_deploy_config"],
+      "reason": "Hand-written placeholder."
+    }
+  }
+}

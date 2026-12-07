@@ -1,0 +1,7 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER: a deliberately bad reply (E99 does not exist). Not recorded from a model.",
+  "reply": {
+    "lesson": "Post-deployment timeouts often trace to firewall allowlist changes.",
+    "evidence": ["E03", "E99"]
+  }
+}
