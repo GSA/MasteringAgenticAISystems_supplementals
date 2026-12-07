@@ -1,0 +1,10 @@
+{
+  "note": "Hand-written test fixture, not a recorded model run. Five ReAct steps that solve the incident ticket.",
+  "replies": [
+    "Thought: Start with the logs from the crash windows to see what fails.\nAction: {\"tool\": \"fetch_logs\", \"args\": {\"service\": \"payment-api\", \"window\": \"crash_windows\"}}",
+    "Thought: The pool is exhausted. Check database load in the same windows.\nAction: {\"tool\": \"query_db_metrics\", \"args\": {\"window\": \"crash_windows\"}}",
+    "Thought: CPU and connections are maxed out. Slow queries may be holding connections.\nAction: {\"tool\": \"get_slow_queries\", \"args\": {\"window\": \"crash_windows\"}}",
+    "Thought: One query on orders is very slow. Look at its execution plan.\nAction: {\"tool\": \"explain_query\", \"args\": {\"query_id\": \"Q-7731\"}}",
+    "Thought: The plan shows a sequential scan with no index.\nFinal Answer: Root cause: a slow sequential scan on orders holds database connections until the pool is exhausted. Fix: add an index on orders.customer_id."
+  ]
+}

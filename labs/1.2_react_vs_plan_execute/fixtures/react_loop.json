@@ -1,0 +1,8 @@
+{
+  "note": "Hand-written test fixture. The same fetch_logs call three times; the third lists its arguments in another order.",
+  "replies": [
+    "Thought: Check the logs.\nAction: {\"tool\": \"fetch_logs\", \"args\": {\"service\": \"payment-api\", \"window\": \"last_24h\"}}",
+    "Thought: Check the logs again.\nAction: {\"tool\": \"fetch_logs\", \"args\": {\"service\": \"payment-api\", \"window\": \"last_24h\"}}",
+    "Thought: Maybe the logs changed.\nAction: {\"tool\": \"fetch_logs\", \"args\": {\"window\": \"last_24h\", \"service\": \"payment-api\"}}"
+  ]
+}

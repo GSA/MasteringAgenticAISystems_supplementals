@@ -1,0 +1,8 @@
+{
+  "note": "Hand-written test fixture. The first call to get_uptime leaves out service; the second is correct.",
+  "replies": [
+    "Thought: Get this week's uptime.\nAction: {\"tool\": \"get_uptime\", \"args\": {\"week\": \"2026-W48\"}}",
+    "Thought: The call needs a service.\nAction: {\"tool\": \"get_uptime\", \"args\": {\"service\": \"payment-api\", \"week\": \"2026-W48\"}}",
+    "Thought: I have the figure.\nFinal Answer: payment-api uptime in 2026-W48 was 98.7%."
+  ]
+}

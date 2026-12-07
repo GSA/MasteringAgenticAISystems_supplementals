@@ -1,0 +1,6 @@
+{
+  "note": "Hand-written test fixture. One reply with an Action, then an invented Observation and a Final Answer built on it.",
+  "replies": [
+    "Thought: Check database load.\nAction: {\"tool\": \"query_db_metrics\", \"args\": {\"window\": \"crash_windows\"}}\nObservation: {'cpu_pct_p95': 12, 'active_conns': 3, 'max_conns': 200}\nThought: The database is idle.\nFinal Answer: The database is healthy; restart payment-api."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "note": "Hand-written test fixture. The first reply has neither an Action nor a Final Answer; the second is correct.",
+  "replies": [
+    "I would probably begin by looking at the services, and then think about what to do next.",
+    "Thought: List the services first.\nAction: {\"tool\": \"list_services\", \"args\": {}}",
+    "Thought: Done.\nFinal Answer: The portal runs intake-api, payment-api and notify-svc."
+  ]
+}
