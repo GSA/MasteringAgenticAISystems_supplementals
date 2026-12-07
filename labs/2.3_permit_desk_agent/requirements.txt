@@ -1,0 +1,4 @@
+-r ../_kit/requirements.txt
+langchain==1.5.2
+langchain-core==1.9.2
+langgraph==1.2.25

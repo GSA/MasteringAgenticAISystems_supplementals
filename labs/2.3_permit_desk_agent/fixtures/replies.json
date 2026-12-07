@@ -1,0 +1,55 @@
+{
+  "wedo_handbook": [
+    "{\"tool\": \"search_handbook\", \"args\": {\"query\": \"fence permit backyard height\"}}",
+    "{\"final\": \"Yes. Fences taller than 4 feet need a permit (Handbook 2.1).\"}"
+  ],
+  "s2_retry": [
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00977\"}}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00977\"}}",
+    "{\"final\": \"RB-2026-00977 is approved; inspection 2026-12-15.\"}"
+  ],
+  "s3_followup": [
+    "{\"final\": \"Its inspection is on 2026-12-15.\"}"
+  ],
+  "fresh_followup": [
+    "{\"final\": \"Which permit do you mean?\"}"
+  ],
+  "fragile": [
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"412\"}}"
+  ],
+  "missing_arg": [
+    "{\"tool\": \"get_permit_status\", \"args\": {}}",
+    "{\"final\": \"Please give the full permit number.\"}"
+  ],
+  "unknown_tool": [
+    "{\"tool\": \"web_search\", \"args\": {\"query\": \"permit 412\"}}",
+    "{\"final\": \"ok\"}"
+  ],
+  "limit_loop": [
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00412\"}}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00412\"}}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00412\"}}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00412\"}}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00412\"}}"
+  ],
+  "prose": [
+    "The permit is approved."
+  ],
+  "fenced": [
+    "```json\n{\"tool\": \"search_notices\", \"args\": {\"query\": \"waiver\"}}\n```"
+  ],
+  "compare_poor": [
+    "{\"tool\": \"search_handbook\", \"args\": {\"query\": \"fence fee waiver\"}}",
+    "{\"final\": \"Yes, the $85 fee is waived for projects under $5,000.\"}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"977\"}}",
+    "{\"final\": \"Which permit do you mean?\"}"
+  ],
+  "compare_yours": [
+    "{\"tool\": \"search_notices\", \"args\": {\"query\": \"fence fee waiver\"}}",
+    "{\"final\": \"No. The fence fee waiver was suspended on 2026-11-01; the fee is $85.\"}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00977\"}}",
+    "{\"tool\": \"get_permit_status\", \"args\": {\"permit_id\": \"RB-2026-00977\"}}",
+    "{\"final\": \"RB-2026-00977 is approved; inspection 2026-12-15.\"}",
+    "{\"final\": \"Its inspection is on 2026-12-15.\"}"
+  ]
+}

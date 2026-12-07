@@ -77,7 +77,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 |---|---|---|---|
 | 2.1 | Part_02_Chapter_2.10_Lab.md | **draft** | Rank five agent frameworks for eight proposals with a chapter-cited matrix, test weight sensitivity, and spike whether a "linear" workflow needs a loop, see [`labs/2.1_framework_selection_scorecard/lab.md`](2.1_framework_selection_scorecard/lab.md). Live and Colab runs pending. |
 | 2.2 | Part_02_Chapter_2.7_Labs.md; Part_02_Chapter_2.10_Lab.md | **draft** | Build a LangGraph agent that repairs a library fine rule, escalates when tests conflict, and forks from a checkpoint to retry with a hint, see [`labs/2.2_rule_repair_graph/lab.md`](2.2_rule_repair_graph/lab.md). Live and Colab runs pending. |
-| 2.3 | Part_02_Chapter_2.10_Lab.md | not started | Unreliable target — see footnote †. |
+| 2.3 | Part_02_Chapter_2.10_Lab.md | **draft** | Fix a LangChain permit-desk agent so its tool descriptions steer selection, tool failures are recoverable, and follow-ups remember the conversation, see [`labs/2.3_permit_desk_agent/lab.md`](2.3_permit_desk_agent/lab.md). Live and Colab runs pending. |
 | 2.4 | Part_02_Chapter_2.10_Lab.md | not started | Unreliable target — see footnote †. |
 | 2.5 | Part_02_Chapter_2.10_Lab.md | not started | Unreliable target — see footnote †. |
 | 2.6 | Part_02_Chapter_2.10_Lab.md | not started | Unreliable target — see footnote †. |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 79 are `not started`. 15 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 78 are `not started`. 16 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
