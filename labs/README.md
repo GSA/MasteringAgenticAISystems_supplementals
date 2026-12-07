@@ -96,7 +96,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 3.1C | none | not started | |
 | 3.2 | none | **draft** | Measure how often agent outcomes and LLM-judge verdicts flip on identical re-runs, then compute pass^k, a paired interval and trials needed, see [`labs/3.2_repeated_trial_reliability/lab.md`](3.2_repeated_trial_reliability/lab.md). Live and Colab runs pending. |
 | 3.3 | none | **draft** | Score a web agent on a simulated permit portal by final state, policies, milestones, and evidence-backed multi-hop answers, see [`labs/3.3_web_multihop_scorer/lab.md`](3.3_web_multihop_scorer/lab.md). Live and Colab runs pending. |
-| 3.4 | none | not started | |
+| 3.4 | none | **draft** | Pick a help-desk assistant's configuration from a simulated 72-configuration sweep using the elbow, the Pareto front, SLA limits and a holdout check, see [`labs/3.4_pareto_config_tuner/lab.md`](3.4_pareto_config_tuner/lab.md). Live and Colab runs pending. |
 | 3.5 | none | not started | |
 | 3.6 | none | not started | |
 | 3.7 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 69 are `not started`. 25 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 68 are `not started`. 26 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
