@@ -62,7 +62,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 1.1A | Part_01_Chapter_1.1_Labs.md | **draft** | Layered response renderer for an agent's answers, errors, and confidence, see [`labs/1.1A_layered_response_renderer/lab.md`](1.1A_layered_response_renderer/lab.md). Covers 1.1A; 1.1B is planned separately. Built from scratch (the legacy file supplied only the "expand the problematic step" idea). Uses `labs/_kit`; its live Layer 2 has not yet been run in Colab. |
 | 1.1B | Part_01_Chapter_1.1_Labs.md | **draft** | Route agent actions to human control, shrink the review queue safely, and write WCAG checks for agent-written approval cards, see [`labs/1.1B_approval_router_audit/lab.md`](1.1B_approval_router_audit/lab.md). Live and Colab runs pending. |
 | 1.2 | none | **draft** | Build a ReAct loop with schema checks and stop reasons, then compare it with Plan-and-Execute on service-desk tickets, see [`labs/1.2_react_vs_plan_execute/lab.md`](1.2_react_vs_plan_execute/lab.md). Live and Colab runs pending. |
-| 1.3 | none | not started | |
+| 1.3 | none | **draft** | Build a supervisor that checks every handoff in a five-agent help desk, contains failures, and compares it with one agent, see [`labs/1.3_handoff_contract_supervisor/lab.md`](1.3_handoff_contract_supervisor/lab.md). Live and Colab runs pending. |
 | 1.4 | none | not started | |
 | 1.5A | none | not started | |
 | 1.5B | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 89 are `not started`. 5 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 88 are `not started`. 6 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

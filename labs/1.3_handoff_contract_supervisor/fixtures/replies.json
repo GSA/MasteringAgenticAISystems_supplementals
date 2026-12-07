@@ -1,0 +1,11 @@
+{
+  "cls_T1_ok": "{\"category\": \"refund\", \"confidence\": 0.93, \"refund_amount_usd\": 180}",
+  "cls_T2_ok": "{\"category\": \"refund\", \"confidence\": 0.9, \"refund_amount_usd\": 1250}",
+  "cls_T2_pct": "{\"category\": \"refund\", \"confidence\": 85, \"refund_amount_usd\": 1250}",
+  "cls_prose": "This looks like a refund request for the cancelled permit.",
+  "resp_T1_ok": "```json\n{\"reply\": \"Duplicate payments go back to your original card within 10 business days after staff confirm the duplicate.\", \"cited_articles\": [\"KB-01\"], \"confidence\": 0.9}\n```",
+  "resp_T2_ok": "{\"reply\": \"Fees for a cancelled permit are refundable minus a processing charge. A supervisor must approve this amount.\", \"cited_articles\": [\"KB-02\"], \"confidence\": 0.85}",
+  "resp_T2_cached": "{\"reply\": \"Permit fees depend on project value. A staff member will review your request for a refund.\", \"cited_articles\": [\"KB-07\"], \"confidence\": 0.55}",
+  "resp_nocite": "{\"reply\": \"We received your refund request and a staff member will follow up with you.\", \"cited_articles\": [], \"confidence\": 0.5}",
+  "single_T2": "{\"category\": \"refund\", \"refund_amount_usd\": 1250, \"reply\": \"Your cancelled permit fee may be refundable minus a processing charge. A supervisor must approve this amount.\", \"cited_articles\": [\"KB-02\"], \"escalate\": true}"
+}
