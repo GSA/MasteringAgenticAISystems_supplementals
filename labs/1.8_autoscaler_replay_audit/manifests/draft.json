@@ -1,0 +1,101 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "fileright-agent",
+        "namespace": "fileright",
+        "labels": {"app": "fileright-agent"}
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {"matchLabels": {"app": "fileright-agent"}},
+        "template": {
+          "metadata": {"labels": {"app": "fileright-agent"}},
+          "spec": {
+            "containers": [
+              {
+                "name": "agent-llm",
+                "image": "registry.example.org/fileright/agent-llm:1.0.0",
+                "ports": [{"containerPort": 8000}],
+                "resources": {
+                  "requests": {"nvidia.com/gpu": 1, "memory": "8Gi", "cpu": "4"},
+                  "limits": {"nvidia.com/gpu": 1, "memory": "16Gi", "cpu": "4"}
+                },
+                "livenessProbe": {
+                  "httpGet": {"path": "/health", "port": 8000},
+                  "initialDelaySeconds": 60,
+                  "periodSeconds": 10
+                },
+                "readinessProbe": {
+                  "httpGet": {"path": "/ready", "port": 8000},
+                  "initialDelaySeconds": 30,
+                  "periodSeconds": 5
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {"name": "fileright-agent", "namespace": "fileright"},
+      "spec": {
+        "type": "LoadBalancer",
+        "selector": {"app": "fileright-agent"},
+        "ports": [{"name": "http", "port": 80, "targetPort": 8000, "protocol": "TCP"}],
+        "sessionAffinity": "ClientIP"
+      }
+    },
+    {
+      "apiVersion": "autoscaling/v2",
+      "kind": "HorizontalPodAutoscaler",
+      "metadata": {"name": "fileright-agent-hpa", "namespace": "fileright"},
+      "spec": {
+        "scaleTargetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "fileright-agent"
+        },
+        "minReplicas": 1,
+        "maxReplicas": 100,
+        "behavior": {
+          "scaleUp": {
+            "stabilizationWindowSeconds": 60,
+            "selectPolicy": "Max",
+            "policies": [
+              {"type": "Percent", "value": 100, "periodSeconds": 60},
+              {"type": "Pods", "value": 4, "periodSeconds": 60}
+            ]
+          },
+          "scaleDown": {
+            "stabilizationWindowSeconds": 0,
+            "selectPolicy": "Max",
+            "policies": [{"type": "Percent", "value": 100, "periodSeconds": 60}]
+          }
+        },
+        "metrics": [
+          {
+            "type": "Pods",
+            "pods": {
+              "metric": {"name": "nim_queue_to_compute_ratio_milliunits"},
+              "target": {"type": "AverageValue", "averageValue": "800"}
+            }
+          },
+          {
+            "type": "Resource",
+            "resource": {
+              "name": "cpu",
+              "target": {"type": "Utilization", "averageUtilization": 75}
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
