@@ -1,0 +1,19 @@
+{
+  "_note": "HAND-WRITTEN test input for application C11, not a recording of any model. It imitates the drift a real model may produce: numbers and booleans sent as strings, formatted money, mixed letter case, a free-text note, an invented source, and a repeated claim.",
+  "steps": [
+    {"id": "S1", "kind": "lookup", "ref": "F1", "value": "2", "claim": "The household has 2 people."},
+    {"id": "S2", "kind": "lookup", "ref": "F2", "value": "$2,550", "claim": "Monthly income is $2,550."},
+    {"id": "S3", "kind": "lookup", "ref": "L2", "value": "2800", "claim": "The limit for 2 people is $2,800."},
+    {"id": "S4", "kind": "compare", "left": "S2", "op": "<=", "right": "S3", "sets": "income_test", "value": "Pass", "claim": "Income is within the limit."},
+    {"id": "S5", "kind": "lookup", "ref": "F3", "value": 1020, "claim": "Monthly rent is $1,020."},
+    {"id": "S6", "kind": "compute", "op": "div", "args": ["S5", "S2"], "value": "0.4", "claim": "Rent burden is 0.4."},
+    {"id": "S7", "kind": "compare", "left": "S6", "op": ">=", "right": "BURDEN_MIN", "sets": "burden_test", "value": "pass", "claim": "The burden test passes."},
+    {"id": "S8", "kind": "compare", "left": "F5", "op": "==", "right": "true", "sets": "residency_test", "value": "pass", "claim": "The applicant lives in the county."},
+    {"id": "S9", "kind": "note", "claim": "Rent is usually the largest monthly cost for a household."},
+    {"id": "S10", "kind": "lookup", "ref": "AMI", "value": 4100, "claim": "Area median income is $4,100."},
+    {"id": "S11", "kind": "compute", "op": "mul", "args": ["S5", "MAX_MONTHS"], "value": 3060, "claim": "Three months of rent is $3,060."},
+    {"id": "S12", "kind": "compute", "op": "min", "args": ["F4", "S11", "AWARD_CAP"], "sets": "award", "value": 2500, "claim": "The award is $2,500."},
+    {"id": "S13", "kind": "assert", "sets": "residency_test", "value": "pass", "claim": "Residency is confirmed."},
+    {"id": "S14", "kind": "conclude", "value": "approve", "claim": "The decision is APPROVE."}
+  ]
+}
