@@ -1,0 +1,46 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER, not recorded from any model. These are the extractions a correct model reply would give for desk_data.SOURCES. Tests feed them to the merge logic, and run_pipeline compares live extractions with them.",
+  "S1": {
+    "facts": [
+      {"subject": "password", "attribute": "min_length_chars", "value": 12, "effective_date": "2024-01-15"},
+      {"subject": "VPN client", "attribute": "min_version", "value": "4.2", "effective_date": "2024-01-15"},
+      {"subject": "standard laptops", "attribute": "refresh_years", "value": 4, "effective_date": "2024-01-15"},
+      {"subject": "developer laptops", "attribute": "refresh_years", "value": 3, "effective_date": "2024-01-15"},
+      {"subject": "account lockout", "attribute": "lockout_minutes", "value": 15, "effective_date": "2024-01-15"}
+    ]
+  },
+  "S2": {
+    "facts": [
+      {"subject": "minimum password length", "attribute": "min_length_chars", "value": 12, "effective_date": "2024-01-15"},
+      {"subject": "VPN client", "attribute": "min_version", "value": "v4.2", "effective_date": null},
+      {"subject": "laptops", "attribute": "refresh_years", "value": 4, "effective_date": null}
+    ]
+  },
+  "S3": {
+    "facts": [
+      {"subject": "minimum password length", "attribute": "min_length_chars", "value": 14, "effective_date": "2025-07-01"},
+      {"subject": "developer laptops", "attribute": "refresh_years", "value": 4, "effective_date": "2025-07-01"}
+    ]
+  },
+  "S4": {
+    "facts": [
+      {"subject": "minimum password length", "attribute": "min_length_chars", "value": 16, "effective_date": null},
+      {"subject": "VPN client", "attribute": "min_version", "value": "4.0", "effective_date": null}
+    ]
+  },
+  "S5": {
+    "facts": [
+      {"subject": "VPN client", "attribute": "min_version", "value": "5.0", "effective_date": "2026-03-02"}
+    ]
+  },
+  "S6": {
+    "facts": [
+      {"subject": "account lockout", "attribute": "lockout_minutes", "value": 30, "effective_date": "2026-04-01"}
+    ]
+  },
+  "S7": {
+    "facts": [
+      {"subject": "locked accounts", "attribute": "lockout_minutes", "value": 20, "effective_date": "2026-04-01"}
+    ]
+  }
+}
