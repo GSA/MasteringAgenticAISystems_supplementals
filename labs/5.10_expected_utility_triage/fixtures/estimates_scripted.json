@@ -1,0 +1,13 @@
+{
+  "note": "HAND-WRITTEN test replies, one per case in CASES order. No model produced them.",
+  "replies": [
+    {"p_valid": 0.97, "evidence": ["registry and bank match", "county survey confirms flooding", "receipts attached"]},
+    {"p_valid": 0.9, "evidence": ["long operating history", "inside flood area", "one license number unreadable"]},
+    {"p_valid": 0.93, "evidence": ["registry matches", "personal account", "location self-reported"]},
+    {"p_valid": 0.8, "evidence": ["registry matches", "photos undated", "landlord letter missing"]},
+    {"p_valid": 0.75, "evidence": ["registry matches", "address outside flood area", "no receipts"]},
+    {"p_valid": 0.88, "evidence": ["survey confirms flooding", "new bank account", "name differs slightly"]},
+    {"p_valid": 0.6, "evidence": ["mail-drop address", "no purchase records", "phone unanswered"]},
+    {"p_valid": 0.1, "evidence": ["registered after the flood", "bank name mismatch", "mailbox store address"]}
+  ]
+}

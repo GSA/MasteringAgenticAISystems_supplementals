@@ -129,7 +129,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 5.7 | none | **draft** | Rank, filter and merge past incidents, then check whether recall changes a triage copilot's first check, see [`labs/5.7_episode_recall_ranker/lab.md`](5.7_episode_recall_ranker/lab.md). Live and Colab runs pending. |
 | 5.8 | none | **draft** | Merge extracted IT-policy facts into a store with provenance and validity intervals, answer point-in-time questions and flag stale facts, see [`labs/5.8_versioned_fact_store/lab.md`](5.8_versioned_fact_store/lab.md). Live and Colab runs pending. |
 | 5.9 | none | **draft** | Build a token-budgeted working-memory manager and compare four history strategies on a 40-turn help-desk session, see [`labs/5.9_working_memory_manager/lab.md`](5.9_working_memory_manager/lab.md). Live and Colab runs pending. |
-| 5.10 | none | not started | |
+| 5.10 | none | **draft** | Triage grant applications by expected utility (approve, request documents or escalate), stress-test each decision and compare with a fixed threshold, see [`labs/5.10_expected_utility_triage/lab.md`](5.10_expected_utility_triage/lab.md). Live and Colab runs pending. |
 | 5.11 | none | not started | |
 | 5.12 | none | not started | |
 | 5.13 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 46 are `not started`. 48 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 45 are `not started`. 49 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

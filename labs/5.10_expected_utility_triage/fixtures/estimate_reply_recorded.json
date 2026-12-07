@@ -1,0 +1,5 @@
+{
+  "note": "HAND-WRITTEN PLACEHOLDER, NOT A RECORDED MODEL REPLY. No model was called. Replace `reply` with a real colab_ai reply for G-104 (400 characters or fewer) and update this note.",
+  "case": "G-104",
+  "reply": "```json\n{\"p_valid\": 0.72, \"evidence\": [\"registry matches\", \"damage photos undated\", \"landlord letter missing\"]}\n```"
+}
