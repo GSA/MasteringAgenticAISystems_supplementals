@@ -23,8 +23,8 @@ jobs:
     name: labkit offline suite
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Install labkit requirements
@@ -38,7 +38,7 @@ jobs:
     outputs:
       labs: ${{ steps.list.outputs.labs }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: list
         name: List labs/<dir>/test_lab.py (skipping _kit and archive)
         run: |
@@ -69,8 +69,8 @@ jobs:
       PYTHONPATH: ${{ github.workspace }}/labs/_kit
       LABKIT_CACHE: "0"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Install lab requirements
