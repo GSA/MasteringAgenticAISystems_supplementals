@@ -112,7 +112,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 4.2 | Part_04_Chapter_4.1_Labs2.md | **draft** | Build a canary rollout controller that rolls back, waits or promotes agent prompt releases, and compare three rollout policies, see [`labs/4.2_canary_rollout_controller/lab.md`](4.2_canary_rollout_controller/lab.md). Live and Colab runs pending. Source mapping: Filed under 4.1, but contains a mini-lab touching this chapter — broader than one chapter; check for salvageable content specific to 4.2. |
 | 4.3 | Part_04_Chapter_4.1_Labs2.md | **draft** | Preflight-check an agent's Kubernetes bundle for resources, probes for a slow model load, GPU quota and rollout settings, see [`labs/4.3_manifest_preflight_check/lab.md`](4.3_manifest_preflight_check/lab.md). Live and Colab runs pending. Source mapping: Same situation as 4.2, for 4.3. |
 | 4.4 | Part_04_Chapter_4.1_Labs2.md | **draft** | Profile a permit-desk agent, link GPU idle time to its phases, and accept a speed-up only if it beats run-to-run noise, see [`labs/4.4_agent_latency_profiler/lab.md`](4.4_agent_latency_profiler/lab.md). Live and Colab runs pending. Source mapping: Same situation as 4.2, for 4.4. |
-| 4.5 | Part_04_Chapter_4.1_Labs2.md | not started | Same situation as 4.2, for 4.5. |
+| 4.5 | Part_04_Chapter_4.1_Labs2.md | **draft** | Write a NIM client that switches endpoints by configuration, waits for readiness and diagnoses broken deployments, see [`labs/4.5_nim_endpoint_client/lab.md`](4.5_nim_endpoint_client/lab.md). Live and Colab runs pending. Source mapping: Same situation as 4.2, for 4.5. |
 | 4.6 | Part_04_Chapter_4.6.md | not started | File self-declares an invented "4.6B" — ignore; canonical target is plain 4.6. |
 | 4.7 | none | not started | |
 
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 58 are `not started`. 36 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 57 are `not started`. 37 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
