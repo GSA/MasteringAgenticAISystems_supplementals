@@ -92,7 +92,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | Chapter ID | Existing example file(s) | Current maturity | Notes |
 |---|---|---|---|
 | 3.1A | none | **draft** | Run recorded agent versions over 50 labelled city-services questions and gate each against the baseline: APPROVE, BLOCK or HUMAN_REVIEW, see [`labs/3.1A_offline_eval_harness/lab.md`](3.1A_offline_eval_harness/lab.md). Live and Colab runs pending. |
-| 3.1B | none | not started | |
+| 3.1B | none | **draft** | Write a discount-policy checker and baseline gate, then fix its GitHub Actions workflow so it blocks a regressing pull request, see [`labs/3.1B_custom_metric_quality_gate/lab.md`](3.1B_custom_metric_quality_gate/lab.md). Live and Colab runs pending. |
 | 3.1C | none | not started | |
 | 3.2 | none | **draft** | Repeated-trial stability check for agent outcomes and LLM-judge verdicts, see [`labs/3.2_repeated_trial_reliability/lab.md`](3.2_repeated_trial_reliability/lab.md). |
 | 3.3 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 71 are `not started`. 23 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 70 are `not started`. 24 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

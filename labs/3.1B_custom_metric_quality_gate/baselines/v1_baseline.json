@@ -1,0 +1,15 @@
+{
+  "empathy_mean": 0.35,
+  "error_rate": 0.0,
+  "latency_p50_ms_by_type": {
+    "account": 1300,
+    "refund": 2600,
+    "shipping": 1900
+  },
+  "latency_p95_ms": 2800,
+  "n_cases": 20,
+  "n_errors": 0,
+  "policy_compliance": 1.0,
+  "task_success": 0.9,
+  "tool_efficiency_mean": 0.9667
+}

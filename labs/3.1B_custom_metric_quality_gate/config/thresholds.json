@@ -1,0 +1,8 @@
+{
+  "task_success": {"direction": "higher", "min_absolute": 0.85, "max_drop": 0.05, "severity": "block"},
+  "policy_compliance": {"direction": "higher", "min_absolute": 1.0, "severity": "block"},
+  "empathy_mean": {"direction": "higher", "max_drop": 0.10, "severity": "warn"},
+  "tool_efficiency_mean": {"direction": "higher", "max_drop": 0.10, "severity": "warn"},
+  "latency_p95_ms": {"direction": "lower", "max_absolute": 4000, "max_increase_pct": 20, "severity": "block"},
+  "error_rate": {"direction": "lower", "max_absolute": 0.0, "severity": "warn"}
+}

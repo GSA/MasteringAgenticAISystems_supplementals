@@ -1,0 +1,40 @@
+# Lab 3.1B exercise file. GitHub does not run it from this folder.
+# To use it, copy it to .github/workflows/ in your own repository, together with
+# the gate's files. In your repository, `--agent candidate` loads the agent from
+# the PR's own code.
+#
+# If you make this check required: a PR that the `paths` filter skips leaves the
+# check "Pending", and it cannot merge. See "Before you copy the workflow" in lab.md.
+#
+# Action versions were current on 2026-12-07; check for newer ones.
+name: agent-evaluation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'agent/**'
+      - 'prompts/**'
+      - 'eval/**'
+      - 'config/thresholds.json'
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out PR branch
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Run evaluation gate
+        # exit 0 pass, 1 quality regression, 2 pipeline error; nonzero fails the check
+        run: python3 run_gate.py --agent candidate --baseline baselines/v1_baseline.json --thresholds config/thresholds.json --out eval_out
+      - name: Post PR comment
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.pull_request.number }} --body-file eval_out/comment.md

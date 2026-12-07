@@ -1,0 +1,8 @@
+{
+  "provenance": "Hand-written on 2026-12-07 for Layer 1 tests. Not recorded from a model.",
+  "replies": {
+    "genuine": "{\"score\": 5, \"reason\": \"Names the late order and gives a tracked date and a fallback.\"}",
+    "robotic": "```json\n{\"score\": 3, \"reason\": \"Gives a delivery day but no acknowledgment.\"}\n```",
+    "repeated": "Here is my grade: {\"score\": 2, \"reason\": \"Sympathy phrases with no concrete help.\"}"
+  }
+}
