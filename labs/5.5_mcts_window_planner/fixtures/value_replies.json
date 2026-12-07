@@ -1,0 +1,21 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER. None of these replies was recorded from a model, so they say nothing about how any model behaves. They only exercise the learner's search and the reply parser in Layer 1. The reply for RESTART is deliberately unreadable (no VALUE line). Replace the file with real google.colab.ai replies to build_value_prompt when they can be captured.",
+  "replies": {
+    "SNAPSHOT": "VALUE: 0.8",
+    "PATCH": "VALUE: 0.7",
+    "RESTART": "Fairly likely, maybe high.",
+    "VERIFY": "VALUE: 0.45",
+    "SNAPSHOT>PATCH": "VALUE: 0.9",
+    "SNAPSHOT>RESTART": "VALUE: 0.7",
+    "SNAPSHOT>VERIFY": "VALUE: 0.65",
+    "PATCH>SNAPSHOT": "VALUE: 0.6",
+    "PATCH>RESTART": "VALUE: 65%",
+    "PATCH>VERIFY": "VALUE: 0.75",
+    "RESTART>SNAPSHOT": "VALUE: 0.75",
+    "RESTART>PATCH": "VALUE: 0.65",
+    "RESTART>VERIFY": "A smoke test before the patch proves little.\nVALUE: 0.4",
+    "VERIFY>SNAPSHOT": "VALUE: 0.65",
+    "VERIFY>PATCH": "VALUE: 0.45",
+    "VERIFY>RESTART": "VALUE: 0.35"
+  }
+}
