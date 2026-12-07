@@ -102,7 +102,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 3.7 | none | **draft** | Lint a benefits assistant's tool catalog, add semantic checks to its call log, rank documentation fixes, and test them by live ablation, see [`labs/3.7_tool_contract_audit/lab.md`](3.7_tool_contract_audit/lab.md). Live and Colab runs pending. |
 | 3.8 | none | **draft** | Score 20 recorded refund-agent runs for path match, grounded parameters and recovery, and decide which of two equally successful versions may issue refunds, see [`labs/3.8_action_accuracy_scorecard/lab.md`](3.8_action_accuracy_scorecard/lab.md). Live and Colab runs pending. |
 | 3.9 | none | **draft** | Audit an eligibility agent's reasoning traces step by step and find right answers reached for wrong reasons, see [`labs/3.9_reasoning_trace_auditor/lab.md`](3.9_reasoning_trace_auditor/lab.md). Live and Colab runs pending. |
-| 3.10 | none | not started | |
+| 3.10 | none | **draft** | Score four recorded agent configurations by cost per successful task, find wasted steps, and reject cheap setups that lose accuracy, see [`labs/3.10_cost_per_success_scorecard/lab.md`](3.10_cost_per_success_scorecard/lab.md). Live and Colab runs pending. |
 
 ### Part 4
 
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 63 are `not started`. 31 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 62 are `not started`. 32 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
