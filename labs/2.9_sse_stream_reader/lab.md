@@ -327,9 +327,10 @@ you set for a help-desk assistant that searches documents first?"
   plain message, not the exception.
 - Stopping your loop is not cancelling until you `close()` the source (async:
   `aclose()`), and each layer must pass the close on. Here the close reaches the
-  server's generator. It does not prove the model request stopped: with the
-  OpenAI-style client inside `labkit`, the connection can stay open until Python
-  cleans it up. In production, close the provider's stream object yourself.
+  server's generator. It does not prove the model request stopped. `labkit`
+  closes its OpenAI-style connection when you close the stream, but other clients
+  may hold theirs open until Python cleans up. In production, close the
+  provider's stream object yourself.
 - SSE fits one-way answers. WebSockets suit input from the user while the answer
   is still arriving.
 

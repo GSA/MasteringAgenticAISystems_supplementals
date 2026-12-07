@@ -793,6 +793,24 @@ class OpenAISDKTests(KitTestCase):
         llm, _ = self.make_llm(LocalOpenAI)
         self.assertEqual(list(llm.stream("hi")), ["Hel", "lo"])
 
+    def test_stream_closed_early_closes_the_connection(self):
+        import openai  # pylint: disable=import-outside-toplevel
+
+        llm, _ = self.make_llm(LocalOpenAI)
+        closed = []
+        original = openai.Stream.close
+
+        def spy(stream):
+            closed.append(True)
+            original(stream)
+
+        with mock.patch.object(openai.Stream, "close", spy):
+            chunks = llm.stream("hi")
+            self.assertEqual(next(chunks), "Hel")
+            self.assertEqual(closed, [])
+            chunks.close()
+            self.assertEqual(closed, [True])
+
     def test_chat_tools(self):
         llm, _ = self.make_llm(LocalOpenAI)
         tool = {"type": "function", "function": {"name": "lookup", "parameters": {}}}

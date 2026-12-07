@@ -260,11 +260,13 @@ class OpenAICompatible(Backend):
         return resp.choices[0].message.content or "", usage
 
     def stream(self, messages, max_tokens=None):
-        for chunk in self._client().chat.completions.create(
+        events = self._client().chat.completions.create(
             stream=True, **self._kwargs(messages, max_tokens, None, None)
-        ):
-            if chunk.choices:
-                yield chunk.choices[0].delta.content
+        )
+        with events:  # closes the connection when the caller stops early
+            for chunk in events:
+                if chunk.choices:
+                    yield chunk.choices[0].delta.content
 
     def chat_tools(self, messages, tools, tool_choice):
         kwargs = self._kwargs(messages, None, None, None)
