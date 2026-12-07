@@ -16,7 +16,7 @@ Click the **Open in Colab** badge at the top of the lab's `lab.md`. The first ce
 repository, installs the lab's requirements, and connects:
 
 ```python
-import sys, os; sys.path.insert(0, "repo/labs/_kit"); os.chdir(f"repo/labs/{LAB}")
+import sys, os; sys.path.insert(0, os.path.abspath("repo/labs/_kit")); os.chdir(f"repo/labs/{LAB}")
 import labkit; llm = labkit.connect(needs={"text"}, call_budget=40, required=False); labkit.doctor()
 ```
 

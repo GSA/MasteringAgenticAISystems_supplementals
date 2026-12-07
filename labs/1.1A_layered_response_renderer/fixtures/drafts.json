@@ -1,0 +1,7 @@
+{
+  "t7_scoped_clean": "GA-2291 is complete, and its $48,500 request is within the $50,000 cap. Confidence is High (88%) because the status and budget checks both passed. One equipment quote is still missing. This builds on your earlier status and budget questions.",
+  "t7_naive_leaky": "GA-2291 status: complete. I ran session_lookup twice (5 ms each) and list_documents (190 ms) to confirm the record. Confidence: 0.88 based on the status and budget checks. The requested $48,500 is within the $50,000 cap, but one equipment quote is still missing. Token usage was 3410 in and 120 out. Your supervisor can recommend approval of the full award at the next review meeting, since every other requirement in the application appears to be satisfied.",
+  "t2_hallucinated": "The requested $49,000 is within the $50,000 program cap. Confidence is Medium (65%) because one budget line lacks a quote.",
+  "t2_vague_confidence": "The requested $48,500 is within the $50,000 program cap, and I'm fairly confident, though one equipment line still needs a quote.",
+  "t2_drops_cap": "The requested $48,500 fits the program limit. Confidence: Medium (65%), since 3 of 4 budget lines have quotes."
+}
