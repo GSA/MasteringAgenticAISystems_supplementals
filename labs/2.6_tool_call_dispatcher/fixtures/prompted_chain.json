@@ -1,0 +1,6 @@
+[
+  "{\"tool_calls\": [{\"name\": \"get_permit_status\", \"arguments\": {\"permit_id\": \"PRM-1041\"}}]}",
+  "```json\n{\"tool_calls\": [{\"name\": \"get_inspector\", \"arguments\": {\"inspector_id\": \"INS-07\"}}]}\n```",
+  "{\"tool_calls\": [{\"name\": \"schedule_inspection\", \"arguments\": {\"permit_id\": \"PRM-1041\", \"slot\": \"2027-01-12T09:00\"}}, {\"name\": \"send_notice\", \"arguments\": {\"permit_id\": \"PRM-1041\", \"channel\": \"email\", \"message\": \"Your inspection is booked for 2027-01-12 09:00.\"}}]}",
+  "{\"answer\": \"Booked for 2027-01-12 09:00; notice emailed.\"}"
+]

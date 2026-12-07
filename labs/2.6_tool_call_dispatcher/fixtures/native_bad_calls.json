@@ -1,0 +1,80 @@
+[
+  {
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "call_b1",
+              "type": "function",
+              "function": {
+                "name": "get_permit",
+                "arguments": "{\"permit_id\": \"PRM-1041\"}"
+              }
+            },
+            {
+              "id": "call_b2",
+              "type": "function",
+              "function": {
+                "name": "get_fee_quote",
+                "arguments": "{\"permit_type\": \"pool\", \"square_feet\": 300}"
+              }
+            },
+            {
+              "id": "call_b3",
+              "type": "function",
+              "function": {
+                "name": "get_permit_status",
+                "arguments": "{\"permit_id\": \"PRM-1041\""
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "call_b4",
+              "type": "function",
+              "function": {
+                "name": "get_fee_quote",
+                "arguments": "{\"permit_type\": \"deck\", \"square_feet\": 300}"
+              }
+            },
+            {
+              "id": "call_b5",
+              "type": "function",
+              "function": {
+                "name": "get_permit_status",
+                "arguments": "{\"permit_id\": \"PRM-1041\"}"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "A 300 sq ft deck permit costs $145.00; PRM-1041 is approved."
+        }
+      }
+    ]
+  }
+]

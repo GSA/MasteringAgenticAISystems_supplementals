@@ -1,0 +1,3 @@
+[
+  "Here are the lookups:\n{\"tool_calls\": [{\"name\": \"get_permit_status\", \"arguments\": {\"permit_id\": \"PRM-1041\"}}, {\"name\": \"get_fee_quote\", \"arguments\": {\"permit_type\": \"deck\", \"square_feet\": 300}}]}"
+]

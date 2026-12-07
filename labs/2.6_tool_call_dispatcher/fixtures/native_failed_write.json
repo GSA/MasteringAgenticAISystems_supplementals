@@ -1,0 +1,43 @@
+[
+  {
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "call_f1",
+              "type": "function",
+              "function": {
+                "name": "schedule_inspection",
+                "arguments": "{\"permit_id\": \"PRM-1042\", \"slot\": \"2027-01-12T09:00\"}"
+              }
+            },
+            {
+              "id": "call_f2",
+              "type": "function",
+              "function": {
+                "name": "send_notice",
+                "arguments": "{\"permit_id\": \"PRM-1042\", \"channel\": \"email\", \"message\": \"Your inspection is booked.\"}"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "PRM-1042 cannot be scheduled until review is complete."
+        }
+      }
+    ]
+  }
+]

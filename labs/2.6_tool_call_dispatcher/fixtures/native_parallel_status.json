@@ -1,0 +1,52 @@
+[
+  {
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "call_a1",
+              "type": "function",
+              "function": {
+                "name": "get_permit_status",
+                "arguments": "{\"permit_id\": \"PRM-1041\"}"
+              },
+              "extra_content": {"google": {"thought_signature": "c2lnLUE="}}
+            },
+            {
+              "id": "call_a2",
+              "type": "function",
+              "function": {
+                "name": "get_permit_status",
+                "arguments": "{\"permit_id\": \"PRM-1042\"}"
+              }
+            },
+            {
+              "id": "call_a3",
+              "type": "function",
+              "function": {
+                "name": "get_permit_status",
+                "arguments": "{\"permit_id\": \"PRM-1043\"}"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "PRM-1041 is approved, PRM-1042 is pending review, PRM-1043 is approved."
+        }
+      }
+    ]
+  }
+]

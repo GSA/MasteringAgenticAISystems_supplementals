@@ -1,0 +1,32 @@
+[
+  {
+    "id": "chatcmpl-synthetic-0001",
+    "object": "chat.completion",
+    "created": 1796601600,
+    "model": "hand-written-example",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "tool_calls",
+        "logprobs": null,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "tool_calls": [
+            {
+              "id": "call_s1",
+              "type": "function",
+              "function": {
+                "name": "get_inspector",
+                "arguments": "{\"inspector_id\":\"INS-07\"}"
+              },
+              "extra_content": {"google": {"thought_signature": "c2lnLVM="}}
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {"prompt_tokens": 410, "completion_tokens": 21, "total_tokens": 431}
+  }
+]
