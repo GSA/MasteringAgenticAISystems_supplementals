@@ -1,0 +1,10 @@
+{
+  "producer": "deplot.table is real model output (google/deplot at revision 6e76d62430da16986be3426bae32301fb9115397, CPU, transformers 4.57.6, 2026-12-07, prompt 'Generate underlying data table of the figure below:'). Every other field is authored by hand.",
+  "classifier_reply": "chart",
+  "layout_hints": {"axes": true, "legend": false, "grid": true},
+  "caption": "A bar chart of applications processed per month in the third quarter. The bars rise from July to September.",
+  "deplot": {
+    "table": "TITLE | Figure 1. Benefit applications processed per month, Q3 FY2026<0x0A>Month (2026) | Applications processed<0x0A>Jul | 3980<0x0A>Aug | 4310<0x0A>Sep | 4775",
+    "summary": "Bar chart of benefit applications processed per month in Q3 FY2026. Volume rose each month, from 3,980 in July to 4,775 in September."
+  }
+}

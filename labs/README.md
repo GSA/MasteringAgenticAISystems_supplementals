@@ -81,7 +81,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 2.4 | Part_02_Chapter_2.10_Lab.md | **draft** | Run one public-notice job through a model-led group chat and a gated task crew, then compare calls, variation and shipped quality, see [`labs/2.4_groupchat_vs_crew/lab.md`](2.4_groupchat_vs_crew/lab.md). Live and Colab runs pending. |
 | 2.5 | Part_02_Chapter_2.10_Lab.md | **draft** | Build a mini plugin kernel that routes permit requests, enforcing which functions a model may call, see [`labs/2.5_plugin_kernel_router/lab.md`](2.5_plugin_kernel_router/lab.md). Live and Colab runs pending. |
 | 2.6 | Part_02_Chapter_2.10_Lab.md | **draft** | Build a dispatcher that validates and safely executes model-proposed tool calls, natively or via prompted JSON, see [`labs/2.6_tool_call_dispatcher/lab.md`](2.6_tool_call_dispatcher/lab.md). Live and Colab runs pending. |
-| 2.7 | none | not started | Not to be confused with Part_02_Chapter_2.7_Labs.md, whose *content* maps to 2.2, not 2.7 — see the 2.2 row. |
+| 2.7 | none | **draft** | Route charts, images and audio into one text index and check every citation and number, see [`labs/2.7_ground_to_text_index/lab.md`](2.7_ground_to_text_index/lab.md). Live and Colab runs pending. |
 | 2.8 | none | not started | |
 | 2.9 | none | not started | |
 
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 75 are `not started`. 19 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 74 are `not started`. 20 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

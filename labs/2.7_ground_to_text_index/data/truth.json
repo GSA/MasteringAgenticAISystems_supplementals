@@ -1,0 +1,5 @@
+{
+  "fig1": {"Jul": 3980, "Aug": 4310, "Sep": 4775},
+  "fig4": {"Day": [22, 23, 23], "Evening": [8, 9, 11], "Weekend": [4, 4, 5]},
+  "fig4_columns": ["Jul", "Aug", "Sep"]
+}

@@ -1,0 +1,5 @@
+Northgate Benefits Office, Q3 FY2026 Operations Review. Summary. Application volume rose steadily through the quarter, driven by online submissions after the summer outreach campaign. Figure 1 shows applications processed per month. Processing times held within the service standard for most weeks. A kiosk pilot (Figure 2) is planned; the director covered its timing at the town hall.
+---page---
+Staffing and intake. Intake staffing changed during the quarter to cover longer evening hours; Table 2 gives staff counts by shift. Scanned documents from all intake channels now pass through a single queue before eligibility review, as shown in the intake architecture diagram (Figure 3). The backlog of cases older than 30 days fell below 200 by the end of September.
+---page---
+Risks and next steps. Evening walk-in demand remains hard to forecast. The team will review kiosk usage after the first month of the pilot and report results in the Q4 review. Questions about this memo go to the operations analyst on duty.

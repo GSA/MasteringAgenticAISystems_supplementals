@@ -1,0 +1,7 @@
+{
+  "producer": "authored (written by hand in the format each model returns; no model was run)",
+  "classifier_reply": "Not a chart. General: an illustration of a self-service kiosk.",
+  "layout_hints": {"axes": false, "legend": false, "grid": false},
+  "caption": "An illustration of a self-service kiosk in a public office lobby. The kiosk has a touchscreen, a document scanner slot, and a sign that reads 'Apply Here'.",
+  "deplot": null
+}

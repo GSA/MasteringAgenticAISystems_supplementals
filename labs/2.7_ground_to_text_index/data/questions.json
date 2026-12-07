@@ -1,0 +1,22 @@
+{
+  "Q1": {
+    "text": "How many benefit applications were processed in August 2026?",
+    "expected_chunk": "fig1#0",
+    "must_match": "4,?310"
+  },
+  "Q2": {
+    "text": "How many intake staff worked the evening shift in September?",
+    "expected_chunk": "fig4#0",
+    "must_match": "\\b11\\b"
+  },
+  "Q3": {
+    "text": "On what date will the self-service kiosk pilot start, and when in the town hall recording was the date announced?",
+    "expected_chunk": "townhall#1",
+    "must_match": "october 14"
+  },
+  "Q4": {
+    "text": "Which component receives scanned documents before the Eligibility Engine?",
+    "expected_chunk": "fig3#0",
+    "must_match": "docscan queue"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "asset_id": "memo",
+    "kind": "text",
+    "path": "data/q3_review_memo.md",
+    "title": "Q3 FY2026 Operations Review"
+  },
+  {
+    "asset_id": "fig1",
+    "kind": "image",
+    "path": "data/fig1_applications.png",
+    "title": "Figure 1. Benefit applications processed per month, Q3 FY2026"
+  },
+  {
+    "asset_id": "fig2",
+    "kind": "image",
+    "path": "data/fig2_kiosk.png",
+    "title": "Figure 2. Self-service kiosk planned for the main lobby"
+  },
+  {
+    "asset_id": "fig3",
+    "kind": "image",
+    "path": "data/fig3_intake_architecture.png",
+    "title": "Figure 3. Intake system architecture"
+  },
+  {
+    "asset_id": "fig4",
+    "kind": "image",
+    "path": "data/fig4_staffing_table.png",
+    "title": "Table 2. Intake staff by shift, Q3 FY2026"
+  },
+  {
+    "asset_id": "townhall",
+    "kind": "audio",
+    "source_media": "q3_townhall.mp3",
+    "title": "Q3 town hall"
+  }
+]

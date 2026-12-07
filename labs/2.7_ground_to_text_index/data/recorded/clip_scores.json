@@ -1,0 +1,51 @@
+{
+  "producer": "recorded: real model output, CPU, transformers 4.57.6",
+  "model": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "recorded_on": "2026-12-07",
+  "queries": [
+    "applications processed in August 2026",
+    "applications processed in September 2026",
+    "self-service kiosk in the lobby",
+    "intake system architecture diagram",
+    "evening shift staffing table"
+  ],
+  "assets": [
+    "fig1",
+    "fig2",
+    "fig3",
+    "fig4"
+  ],
+  "scores": [
+    [
+      0.3046,
+      0.2368,
+      0.2088,
+      0.2529
+    ],
+    [
+      0.3033,
+      0.2467,
+      0.2126,
+      0.2461
+    ],
+    [
+      0.1545,
+      0.2974,
+      0.1946,
+      0.1697
+    ],
+    [
+      0.1468,
+      0.2599,
+      0.3282,
+      0.1763
+    ],
+    [
+      0.177,
+      0.2182,
+      0.1862,
+      0.3302
+    ]
+  ]
+}

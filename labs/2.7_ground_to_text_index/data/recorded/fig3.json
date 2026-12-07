@@ -1,0 +1,7 @@
+{
+  "producer": "authored (written by hand in the format each model returns; no model was run)",
+  "classifier_reply": "general",
+  "layout_hints": {"axes": false, "legend": false, "grid": false},
+  "caption": "An architecture diagram. Boxes labeled 'Web Portal', 'Kiosk', and 'Mail Room' send scanned documents to a box labeled 'DocScan Queue', which feeds the 'Eligibility Engine'. The engine writes to 'Case Records'. Arrows run left to right.",
+  "deplot": null
+}

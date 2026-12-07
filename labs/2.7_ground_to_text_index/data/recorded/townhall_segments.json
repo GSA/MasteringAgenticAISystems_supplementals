@@ -1,0 +1,26 @@
+{
+  "producer": "authored in Whisper segment format with diarization labels",
+  "language": "en",
+  "segments": [
+    {"id": 0, "start": 0.0, "end": 18.4, "speaker": "S1", "text": "Good morning, everyone, and welcome to the third-quarter town hall for the Northgate Benefits Office."},
+    {"id": 1, "start": 18.4, "end": 47.9, "speaker": "S1", "text": "I want to start by thanking the intake teams who handled the summer outreach surge."},
+    {"id": 2, "start": 47.9, "end": 83.2, "speaker": "S1", "text": "Online applications grew every month this quarter, and processing times mostly stayed within the service standard."},
+    {"id": 3, "start": 83.2, "end": 121.5, "speaker": "S2", "text": "Operations update: the backlog of cases older than thirty days is now below two hundred."},
+    {"id": 4, "start": 121.5, "end": 160.0, "speaker": "S2", "text": "We moved every scanned document onto a single queue so nothing waits in a side inbox."},
+    {"id": 5, "start": 160.0, "end": 198.7, "speaker": "S2", "text": "Mail room scanning now finishes the same day for most packets."},
+    {"id": 6, "start": 198.7, "end": 236.2, "speaker": "S1", "text": "Thank you. Next, a quick word on staffing for the evening shift."},
+    {"id": 7, "start": 236.2, "end": 271.9, "speaker": "S1", "text": "We added evening coverage in August and again in September because walk-in demand stayed high after five p.m."},
+    {"id": 8, "start": 271.9, "end": 306.4, "speaker": "S1", "text": "Now for the announcement many of you have asked about."},
+    {"id": 9, "start": 306.4, "end": 339.0, "speaker": "S1", "text": "The self-service kiosk pilot will start on October 14 in the main lobby."},
+    {"id": 10, "start": 339.0, "end": 371.5, "speaker": "S1", "text": "Applicants will be able to scan documents and check application status at the kiosk."},
+    {"id": 11, "start": 371.5, "end": 410.2, "speaker": "S3", "text": "Question from the floor: will the kiosk replace the front counter?"},
+    {"id": 12, "start": 410.2, "end": 446.8, "speaker": "S1", "text": "No. The front counter stays open, and staff will help people use the kiosk during the first month."},
+    {"id": 13, "start": 446.8, "end": 480.3, "speaker": "S3", "text": "Second question: what happens if the kiosk scanner fails?"},
+    {"id": 14, "start": 480.3, "end": 517.6, "speaker": "S2", "text": "Scanned pages go to the same document queue, so staff can rescan at the counter if needed."},
+    {"id": 15, "start": 517.6, "end": 556.0, "speaker": "S1", "text": "We will review kiosk usage after the first month and report in the Q4 review."},
+    {"id": 16, "start": 556.0, "end": 592.4, "speaker": "S3", "text": "Last question: will evening hours continue into the winter?"},
+    {"id": 17, "start": 592.4, "end": 631.0, "speaker": "S1", "text": "Yes, evening hours continue through the winter, and we will post the schedule next week."},
+    {"id": 18, "start": 631.0, "end": 668.5, "speaker": "S1", "text": "Before we close, please complete the annual privacy training by the end of the month."},
+    {"id": 19, "start": 668.5, "end": 702.3, "speaker": "S1", "text": "Thank you all for a strong quarter. That concludes the town hall."}
+  ]
+}

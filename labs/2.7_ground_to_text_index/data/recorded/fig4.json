@@ -1,0 +1,11 @@
+{
+  "producer": "authored (written by hand in the format each model returns). The real google/deplot reply for this image was wrong and is kept, unused, in rejected_model_output.",
+  "classifier_reply": "Table.",
+  "layout_hints": {"axes": false, "legend": false, "grid": true},
+  "caption": "A table of staff counts with three rows for shifts and three columns for months.",
+  "deplot": {
+    "table": "TITLE | Intake staff by shift, Q3 FY2026 <0x0A> Shift | Jul | Aug | Sep <0x0A> Day | 22 | 23 | 23 <0x0A> Evening | 8 | 9 | 11 <0x0A> Weekend | 4 | 4 | 5",
+    "summary": "Table of intake staff by shift for Q3 FY2026. Evening staffing grew over the quarter."
+  },
+  "rejected_model_output": "TITLE | Table 2. Intake staff by shift, Q3 FY2026<0x0A>Weekend | Shift | Jul | Aug | Sep<0x0A>Day | Evening | 8 | 9 | 11<0x0A>Weekend | 4 | 4 | 4 | 5"
+}
