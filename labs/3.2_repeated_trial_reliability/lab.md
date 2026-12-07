@@ -8,20 +8,24 @@ knowledge_items:
 prerequisites:
   - "Chapters 3.1A and 3.2 read first; 3.1B helps for the LLM-as-judge part"
   - "Comfortable with Python lists, functions and basic probability (a proportion, a confidence interval)"
-  - "Python 3.10+"
+  - "A Google account for Colab (no API key needed), or Python 3.10+ locally"
 learning_objectives:
   - "Measure how often an agent's outcome and an LLM judge's verdict change between identical re-runs"
   - "Compute pass^k from repeated trials and explain why it falls below the single-run success rate"
   - "Build a paired bootstrap confidence interval for the difference between two agent versions, resampling items"
   - "Determine how many trials per item a stable deploy verdict needs"
-estimated_lab_time: "90 minutes"
+estimated_lab_time: "75-90 minutes"
 frameworks:
   - "none, Python 3.10+ standard library only"
+  - "labkit (repo-local, labs/_kit; used by test_lab.py and the optional live check, not in requirements.txt)"
+  - "openai==2.30.0 (optional live check on a local key or Ollama backend only, not in requirements.txt)"
 maturity: "draft"
 related_reference_lab: "labs/8.2B_circuit_breaker/lab.md"
 ---
 
 # Lab 3.2: Repeated-Trial Stability Check
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GSA/MasteringAgenticAISystems_supplementals/blob/master/labs/3.2_repeated_trial_reliability/lab.ipynb)
 
 ## Objectives
 
@@ -53,8 +57,16 @@ The team re-ran everything 15 times. You have those logs. They are simulated
 
 ## Setup
 
-No installation needed beyond Python itself. This lab has no third-party
-dependencies (see `requirements.txt`).
+**Option A: Colab.** Click
+[Open in Colab](https://colab.research.google.com/github/GSA/MasteringAgenticAISystems_supplementals/blob/master/labs/3.2_repeated_trial_reliability/lab.ipynb)
+and run the setup cell. If `labkit.doctor()` reports no model backend, that is
+fine: only the optional live check uses a model. The Colab machine is temporary,
+so download `starter.py` when you finish. **Synthetic data only: do not paste
+agency data into this lab or into any model.**
+
+**Option B: local.** No installation needed beyond Python itself. This lab has no
+third-party dependencies (see `requirements.txt`). Keep the lab folder inside the
+repository: `test_lab.py` imports a small helper from `labs/_kit`.
 
 ```bash
 cd labs/3.2_repeated_trial_reliability
@@ -98,9 +110,9 @@ both versions, and the true gap between v1 and v2 is only about 2 points.
 the fraction of an item's trials that passed. Averaging trials *within* an item
 first, then comparing items, is what keeps the analysis paired.
 
-**Checkpoint:** `python3 test_lab.py` shows the four `TestGuidedFunctions` tests
-passing and the other 12 reported as `ERROR` with `NotImplementedError`. Those
-errors are your worklist.
+**Checkpoint:** `python3 test_lab.py` shows six `TestGuided*` tests passing, 12
+tests reported as `ERROR` with `NotImplementedError`, and 3 `TestLive` tests
+skipped (they run only with `--live`). The errors are your worklist.
 
 ## You Do: three functions
 
@@ -160,7 +172,8 @@ python3 test_lab.py
 
 You have succeeded if:
 
-- [ ] All 16 tests print `ok`, with no edits to `test_lab.py`.
+- [ ] All 18 tests print `ok` and the summary reads `OK (skipped=3)`, with no
+      edits to `test_lab.py`.
 - [ ] `python3 starter.py` prints a full report with no `TODO` lines, including
       `pass^1 0.783   pass^5 0.555   pass^15 0.380`, a v2 minus v1 interval
       that excludes zero, and `agent v2 5` trials for 95% stable verdicts.
@@ -168,16 +181,81 @@ You have succeeded if:
 Failing tests are named after their TODO: `test_todo1_*` checks TODO 1,
 `test_todo2_*` checks TODO 2, and `test_todo3_*` checks TODO 3.
 
+**Optional: a real judge (Layer 2, at most 20 model calls).** The simulated judge
+flips 11.6% of the time because `trial_data.py` says so. To see a real one, run
+`%run test_lab.py --live` in Colab. Locally, run `python3 test_lab.py --live`
+with a backend from `labs/_kit/README.md` (a key or Ollama backend also needs
+`pip install -r ../_kit/requirements.txt`). The check sends one fixed prompt to
+the model 15 times: ten fictional help-line transcripts and a three-part rubric,
+shown by `python3 live_judge.py` without a model call. An unreadable reply or a
+temporary service error is retried, never past 20 calls. It stores the verdicts as
+an `[item][trial]` list and runs your `pass_hat_k` and `trials_needed` on it,
+next to `flip_rate`. Colab's built-in model has no temperature setting, so you
+measure the judge at the service's default sampling. A 0% flip rate is a valid
+result. This check never decides whether you passed.
+
+## Analyst path (no coding)
+
+Run the notebook top to bottom without editing code. The "Analyst path" cell
+prints the full report from `solution.py`. Answer from the printed numbers.
+
+1. If the team runs the suite once and ships the winner, how often would
+   re-running the identical evaluation reverse the decision?
+2. Policy: switch only for a gain of at least 3 points (0.03). The interval for
+   v2 minus v1 is `[+0.004, +0.033]`. Is v2 better? Do you switch?
+3. `pass^1` is 0.783 but `pass^15` is 0.380. What does that mean for callers?
+
+<details>
+<summary>Answers</summary>
+
+1. v1 wins 3 of 15 re-runs: about one time in five.
+2. v2 is probably better, since the interval excludes zero. But almost all of the
+   interval lies below 0.03, so the required gain is not shown. Don't switch on
+   accuracy alone. "Significant" and "worth shipping" are different tests.
+3. One answer is right 78% of the time, but only 38% of questions were answered
+   right in all 15 re-runs. The other 62% got at least one wrong answer, so a
+   caller asking one of them can be told the wrong thing about their eligibility.
+
+</details>
+
+**Chat companion (optional):** paste this into your own ChatGPT, Claude, or
+Gemini: "Synthetic evaluation of two assistant versions: a one-run gate picked v2
+in 12 of 15 re-runs; the 95% paired bootstrap interval for v2 minus v1 is
+[+0.004, +0.033]; for v2, pass^1 is 0.783 and pass^15 is 0.380; 5 trials per item
+give 95% stable verdicts. Policy requires a 3-point gain. Should we switch, and
+what evaluation policy should we adopt?"
+
+If you skipped the live check, you may run it once on the reference code (at most
+20 calls): in a notebook cell, set `os.environ["LAB_MODULE"] = "solution"`, run
+`%run test_lab.py --live`, then `del os.environ["LAB_MODULE"]`. The last notebook
+cell before the wrap-up has these lines ready to uncomment.
+
 ## Independent challenge (optional, no solution provided)
 
 1. **A stricter reference.** `trials_needed` compares the first k trials with a
    majority over all 15, which includes those same k trials. Split the trials so
    the reference comes only from trials the estimate never saw, and see how much
    the answer for the agent and the judge changes.
-2. **Your own logs.** Run a real agent or LLM judge on 20 to 50 cases, five
-   times each, with identical settings. Save the results as `[item][trial]`
-   lists and run your three functions on them. Is your flip rate closer to the
-   agent's 18% or the judge's 12%?
+2. **Your own judge, two settings.** Write 10 synthetic transcripts of your own
+   (never real case data) in `live_judge.py`, as a second list numbered `T11` to
+   `T20`; leave `TRANSCRIPTS` as it is. Use a backend that can set temperature (a
+   free Gemini key or Ollama): `labkit.connect(needs={"temperature"})`. Run
+   `live_judge.collect_regrades(llm, your_list)` at the default temperature and
+   again with `temperature=0`, at most 20 calls each, and print each result with
+   `live_judge.print_live_report(starter, result)`. Does the flip rate reach
+   zero?
+3. **One score, three benchmarks.** `trial_data.generate()` draws each question
+   from three buckets (routine, careful reading, edge case). Copy it, record each
+   item's bucket, and report pass^1 and the paired interval per bucket. Then
+   lower v2's edge-case probability by 0.15 to imitate an out-of-distribution
+   suite. Does the aggregate still favor v2? Is the drop graceful or a cliff?
+4. **A deploy gate with two thresholds.** Write `decide(lo, hi, min_gain)`. It
+   returns `DEPLOY` if `lo >= min_gain`, `INSUFFICIENT_GAIN` if `0 < lo` and
+   `hi < min_gain`, `INSUFFICIENT_EVIDENCE` if `lo <= 0` and `hi >= min_gain`,
+   and `KEEP_BASELINE` otherwise. Compare one run with 15 trials at
+   `min_gain=0.03`, then try each of the 15 single runs on its own. (The 15-trial
+   interval lands in the last case: it is above zero, but a 3-point gain is
+   neither shown nor ruled out.)
 
 ## Key Points
 
@@ -186,8 +264,9 @@ Failing tests are named after their TODO: `test_todo1_*` checks TODO 1,
 - pass^k asks whether an item passes *every time*. It drops quickly as k grows,
   and that drop is the reliability gap a single success rate hides.
 - Comparing two versions should be paired: average trials within each item,
-  then resample items. Here, one run cannot rule out "no difference", while 15
-  trials per item can.
+  then resample items. Here, the first run cannot rule out "no difference",
+  while 15 trials per item can. A single run can even mislead: of the 15, 13
+  cannot rule it out, one says v2 is worse, and one says v2 is clearly better.
 - How many trials you need depends on the target. Five trials settle 95% of the
   agent's verdicts, but 99% takes nine. The judge needs all 15 to reach 99%,
   because some of its cases sit close to a coin flip.
@@ -196,7 +275,7 @@ Failing tests are named after their TODO: `test_todo1_*` checks TODO 1,
 
 | Objective | Chapter knowledge item | Practiced in | Verified by |
 |---|---|---|---|
-| Measure how often agent outcomes and judge verdicts change on identical re-runs | 3.2: non-determinism effects across identical re-runs | We Do, Steps 1 and 2 | `test_lab.py::TestGuidedFunctions` (`test_agent_and_judge_both_flip_on_identical_reruns`, `test_one_run_gate_disagrees_with_itself`) |
+| Measure how often agent outcomes and judge verdicts change on identical re-runs | 3.2: non-determinism effects across identical re-runs | We Do, Steps 1 and 2; optional Layer 2 (live_judge.py) | `test_lab.py::TestGuidedFunctions` (`test_agent_and_judge_both_flip_on_identical_reruns`, `test_one_run_gate_disagrees_with_itself`); optional `TestLive` |
 | Compute pass^k and explain why it falls below the single-run success rate | 3.2: tau-bench pass^k reliability versus single-run task success rate | You Do, TODO 1 | `test_lab.py::TestTodo1PassHatK` (`test_todo1_known_values`, `test_todo1_pass_hat_k_falls_as_k_grows`) |
 | Build a paired bootstrap interval for v2 minus v1, resampling items | 3.2: paired evaluation of two agent versions with a confidence interval on the difference | You Do, TODO 2 | `test_lab.py::TestTodo2PairedBootstrap` (`test_todo2_constant_shift_is_recovered_exactly`, `test_todo2_one_run_is_inconclusive_but_fifteen_trials_are_not`) |
 | Determine how many trials per item a stable verdict needs | 3.2: non-determinism effects across identical re-runs | You Do, TODO 3 | `test_lab.py::TestTodo3TrialsNeeded` (`test_todo3_small_example_needs_three_trials`, `test_todo3_simulated_answers`) |

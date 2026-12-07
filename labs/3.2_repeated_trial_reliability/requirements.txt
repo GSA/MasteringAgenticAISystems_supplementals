@@ -1,4 +1,8 @@
 # No third-party dependencies. Standard library only, Python 3.10+.
-# Verified with Python 3.10.21, 3.11.15, 3.12.13, 3.13.15 and 3.14.7.
+# Verified with Python 3.11.12 and 3.12.9. (The earlier draft, before the live
+# check was added, was also run on 3.10.21, 3.13.15 and 3.14.7.)
 #
 # Run with: python3 test_lab.py
+# test_lab.py also uses the repo-local kit in ../_kit; nothing to install for it.
+# Only the optional live check (--live) on a local key or Ollama backend needs
+# ../_kit/requirements.txt.

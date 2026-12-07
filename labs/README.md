@@ -94,7 +94,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 3.1A | none | **draft** | Run recorded agent versions over 50 labelled city-services questions and gate each against the baseline: APPROVE, BLOCK or HUMAN_REVIEW, see [`labs/3.1A_offline_eval_harness/lab.md`](3.1A_offline_eval_harness/lab.md). Live and Colab runs pending. |
 | 3.1B | none | **draft** | Write a discount-policy checker and baseline gate, then fix its GitHub Actions workflow so it blocks a regressing pull request, see [`labs/3.1B_custom_metric_quality_gate/lab.md`](3.1B_custom_metric_quality_gate/lab.md). Live and Colab runs pending. |
 | 3.1C | none | not started | |
-| 3.2 | none | **draft** | Repeated-trial stability check for agent outcomes and LLM-judge verdicts, see [`labs/3.2_repeated_trial_reliability/lab.md`](3.2_repeated_trial_reliability/lab.md). |
+| 3.2 | none | **draft** | Measure how often agent outcomes and LLM-judge verdicts flip on identical re-runs, then compute pass^k, a paired interval and trials needed, see [`labs/3.2_repeated_trial_reliability/lab.md`](3.2_repeated_trial_reliability/lab.md). Live and Colab runs pending. |
 | 3.3 | none | not started | |
 | 3.4 | none | not started | |
 | 3.5 | none | not started | |

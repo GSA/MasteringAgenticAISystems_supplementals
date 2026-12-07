@@ -14,8 +14,9 @@ have not implemented yet print as "TODO".
 
 from __future__ import annotations
 
-import math
-import random
+# You will need math for TODO 1 and random for TODO 2.
+import math  # noqa: F401  # pylint: disable=unused-import
+import random  # noqa: F401  # pylint: disable=unused-import
 
 import trial_data
 
@@ -141,15 +142,22 @@ def main() -> None:
 
     winners = [single_run_winner(data.v1, data.v2, t) for t in range(n_trials)]
     print("One-run deploy gate, re-run 15 times:")
-    print(f"  v2 wins {winners.count('v2')}, v1 wins {winners.count('v1')}, "
-          f"ties {winners.count('tie')}")
+    print(
+        f"  v2 wins {winners.count('v2')}, v1 wins {winners.count('v1')}, "
+        f"ties {winners.count('tie')}"
+    )
     print(f"Flip rate, v2 task outcome: {flip_rate(data.v2):.1%}")
-    print(f"Flip rate, judge verdict on an identical transcript: "
-          f"{flip_rate(data.judge_regrades):.1%}\n")
+    print(
+        f"Flip rate, judge verdict on an identical transcript: "
+        f"{flip_rate(data.judge_regrades):.1%}\n"
+    )
 
     try:
-        print(f"v2 pass^1 {pass_hat_k(data.v2, 1):.3f}   pass^5 {pass_hat_k(data.v2, 5):.3f}   "
-              f"pass^15 {pass_hat_k(data.v2, 15):.3f}")
+        print(
+            f"v2 pass^1 {pass_hat_k(data.v2, 1):.3f}   "
+            f"pass^5 {pass_hat_k(data.v2, 5):.3f}   "
+            f"pass^15 {pass_hat_k(data.v2, 15):.3f}"
+        )
     except NotImplementedError:
         print("v2 pass^k: TODO 1")
     try:
@@ -158,8 +166,11 @@ def main() -> None:
     except NotImplementedError:
         print("v2 minus v1, 95% paired bootstrap interval: TODO 2")
     try:
-        print(f"Trials per item for 95% stable verdicts: agent v2 {trials_needed(data.v2)}, "
-              f"judge {trials_needed(data.judge_regrades)}")
+        print(
+            "Trials per item for 95% stable verdicts: "
+            f"agent v2 {trials_needed(data.v2)}, "
+            f"judge {trials_needed(data.judge_regrades)}"
+        )
     except NotImplementedError:
         print("Trials per item for 95% stable verdicts: TODO 3")
 

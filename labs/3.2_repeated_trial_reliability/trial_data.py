@@ -47,7 +47,8 @@ def generate(
     n_items: int = N_ITEMS, n_trials: int = N_TRIALS, seed: int = SEED
 ) -> TrialData:
     """Return the simulated trial logs used throughout the lab."""
-    rng = random.Random(seed)
+    # A seeded simulation so every learner gets the same data, not a security use.
+    rng = random.Random(seed)  # nosec B311
     v1: list[list[bool]] = []
     v2: list[list[bool]] = []
     regrades: list[list[bool]] = []
