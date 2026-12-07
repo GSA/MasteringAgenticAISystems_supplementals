@@ -1,0 +1,66 @@
+[
+  {
+    "qid": "Q1",
+    "version": "v2.3",
+    "reply": "Yes, you can cancel, and the refund depends on timing. If you cancel 3 or more days before your arrival date, you receive a full refund minus a $10 processing fee. If you cancel within 3 days of arrival, you forfeit the fee for the first night. Please check your arrival date before you cancel, because the timing of your request decides which of these two rules applies to your reservation.",
+    "words": 71,
+    "coverage": 1.0,
+    "latency_s": 2.1
+  },
+  {
+    "qid": "Q1",
+    "version": "v2.4",
+    "reply": "Yes. Cancel 3 or more days before arrival for a full refund minus $10. Cancel within 3 days of arrival and you lose the first night's fee.",
+    "words": 27,
+    "coverage": 1.0,
+    "latency_s": 1.2
+  },
+  {
+    "qid": "Q2",
+    "version": "v2.3",
+    "reply": "A standard campsite allows up to 6 people and 2 vehicles. If your group arrives with more than 2 vehicles, each extra vehicle pays $8 per night, and that charge is paid at the gate. When you plan your trip, count both your people and your vehicles, since the limit on people and the rule for vehicles apply separately. If you are unsure, plan to share rides so that your group stays within the vehicle limit.",
+    "words": 76,
+    "coverage": 1.0,
+    "latency_s": 2.4
+  },
+  {
+    "qid": "Q2",
+    "version": "v2.4",
+    "reply": "A standard campsite holds up to 6 people and 2 vehicles. Each extra vehicle pays $8 per night, collected at the gate when you arrive.",
+    "words": 25,
+    "coverage": 1.0,
+    "latency_s": 1.4
+  },
+  {
+    "qid": "Q3",
+    "version": "v2.3",
+    "reply": "Dogs are welcome on park trails as long as they stay on a leash, and the leash can be no longer than 6 feet. There are two places where dogs may not go: they are not allowed on beaches, and they are not allowed inside park buildings. If you plan to visit a beach or step into a park building, arrange for someone to wait outside with your dog.",
+    "words": 69,
+    "coverage": 1.0,
+    "latency_s": 1.9
+  },
+  {
+    "qid": "Q3",
+    "version": "v2.4",
+    "reply": "Yes, dogs may use park trails on a leash no longer than 6 feet. Please note that dogs are not allowed inside any park buildings at any time.",
+    "words": 28,
+    "coverage": 0.667,
+    "latency_s": 1.1
+  },
+  {
+    "qid": "Q4",
+    "version": "v2.3",
+    "reply": "Reservations for a campsite open 6 months before your arrival date, at 8:00 a.m. Eastern time. For a summer trip, count back 6 months from the day you want to arrive and be ready at that hour. If your dates fall on a holiday weekend, there is also a 2-night minimum stay, so plan to book at least two nights when you make the reservation.",
+    "words": 65,
+    "coverage": 1.0,
+    "latency_s": 2.2
+  },
+  {
+    "qid": "Q4",
+    "version": "v2.4",
+    "reply": "Booking opens 6 months before your arrival date at 8:00 a.m. Eastern. Holiday weekends need a 2-night minimum stay, so book at least two nights then.",
+    "words": 26,
+    "coverage": 1.0,
+    "latency_s": 1.3
+  }
+]

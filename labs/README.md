@@ -109,7 +109,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | Chapter ID | Existing example file(s) | Current maturity | Notes |
 |---|---|---|---|
 | 4.1 | Part_04_Chapter_4.1_Labs1.md; Part_04_Chapter_4.1_Labs2.md | **draft** | Build a lossless work queue, replayable consumer offsets and histogram percentiles for a document-intake agent fleet, then decide when to page, see [`labs/4.1_message_backbone_metrics/lab.md`](4.1_message_backbone_metrics/lab.md). Live and Colab runs pending. Source mapping: Labs1 is a clean mapping to 4.1. Labs2 is broader — its mini-labs touch 4.1 through 4.5. |
-| 4.2 | Part_04_Chapter_4.1_Labs2.md | not started | Filed under 4.1, but contains a mini-lab touching this chapter — broader than one chapter; check for salvageable content specific to 4.2. |
+| 4.2 | Part_04_Chapter_4.1_Labs2.md | **draft** | Build a canary rollout controller that rolls back, waits or promotes agent prompt releases, and compare three rollout policies, see [`labs/4.2_canary_rollout_controller/lab.md`](4.2_canary_rollout_controller/lab.md). Live and Colab runs pending. Source mapping: Filed under 4.1, but contains a mini-lab touching this chapter — broader than one chapter; check for salvageable content specific to 4.2. |
 | 4.3 | Part_04_Chapter_4.1_Labs2.md | not started | Same situation as 4.2, for 4.3. |
 | 4.4 | Part_04_Chapter_4.1_Labs2.md | not started | Same situation as 4.2, for 4.4. |
 | 4.5 | Part_04_Chapter_4.1_Labs2.md | not started | Same situation as 4.2, for 4.5. |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 61 are `not started`. 33 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 60 are `not started`. 34 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
