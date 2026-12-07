@@ -1,0 +1,4 @@
+{
+  "_note": "Hand-written reply for offline tests; not recorded from a model.",
+  "R1": "```json\n{\"legs\": [{\"origin\": \"Sacramento\", \"destination\": \"Denver\", \"date\": \"2027-03-08\"}, {\"origin\": \"Denver\", \"destination\": \"Chicago\", \"date\": \"2027-03-10\"}]}\n```"
+}

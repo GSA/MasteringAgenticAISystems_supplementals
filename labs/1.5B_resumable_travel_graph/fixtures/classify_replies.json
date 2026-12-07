@@ -1,0 +1,17 @@
+{
+  "_note": "Hand-written replies for offline tests; not recorded from a model.",
+  "R1": "booking",
+  "R2": "reimbursement",
+  "R3": "policy",
+  "R4": "escalate",
+  "variants": {
+    "Booking.": "extract_itinerary",
+    "**Reimbursement**": "answer_reimbursement",
+    "Category: policy": "answer_policy",
+    " escalation\n": "human_review",
+    "booking or policy": "human_review",
+    "": "human_review",
+    "I am not sure": "human_review",
+    "travel": "human_review"
+  }
+}
