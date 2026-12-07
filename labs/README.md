@@ -64,7 +64,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 1.2 | none | **draft** | Build a ReAct loop with schema checks and stop reasons, then compare it with Plan-and-Execute on service-desk tickets, see [`labs/1.2_react_vs_plan_execute/lab.md`](1.2_react_vs_plan_execute/lab.md). Live and Colab runs pending. |
 | 1.3 | none | **draft** | Build a supervisor that checks every handoff in a five-agent help desk, contains failures, and compares it with one agent, see [`labs/1.3_handoff_contract_supervisor/lab.md`](1.3_handoff_contract_supervisor/lab.md). Live and Colab runs pending. |
 | 1.4 | none | **draft** | Gate model-perceived help-desk tickets before storing them, and resolve "same problem as before" by resident, category and time, see [`labs/1.4_perception_memory_pipeline/lab.md`](1.4_perception_memory_pipeline/lab.md). Live and Colab runs pending. |
-| 1.5A | none | not started | |
+| 1.5A | none | **draft** | Build a checkpointed, schema-checked state machine that resumes permit intake after a lost acknowledgement without filing duplicates, see [`labs/1.5A_checkpointed_state_machine/lab.md`](1.5A_checkpointed_state_machine/lab.md). Live and Colab runs pending. |
 | 1.5B | none | not started | |
 | 1.6 | Part_01_Chapter_1.6_Labs.md | not started | File self-declares an invented "1.6C" section — ignore; canonical target is plain 1.6. |
 | 1.7A | Part_01_Chapter_1.7_Labs.md | not started | Ambiguous — file covers 1.7A or 1.7B, never specifies which. |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 87 are `not started`. 7 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 86 are `not started`. 8 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
