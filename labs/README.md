@@ -79,7 +79,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 2.2 | Part_02_Chapter_2.7_Labs.md; Part_02_Chapter_2.10_Lab.md | **draft** | Build a LangGraph agent that repairs a library fine rule, escalates when tests conflict, and forks from a checkpoint to retry with a hint, see [`labs/2.2_rule_repair_graph/lab.md`](2.2_rule_repair_graph/lab.md). Live and Colab runs pending. |
 | 2.3 | Part_02_Chapter_2.10_Lab.md | **draft** | Fix a LangChain permit-desk agent so its tool descriptions steer selection, tool failures are recoverable, and follow-ups remember the conversation, see [`labs/2.3_permit_desk_agent/lab.md`](2.3_permit_desk_agent/lab.md). Live and Colab runs pending. |
 | 2.4 | Part_02_Chapter_2.10_Lab.md | **draft** | Run one public-notice job through a model-led group chat and a gated task crew, then compare calls, variation and shipped quality, see [`labs/2.4_groupchat_vs_crew/lab.md`](2.4_groupchat_vs_crew/lab.md). Live and Colab runs pending. |
-| 2.5 | Part_02_Chapter_2.10_Lab.md | not started | Unreliable target — see footnote †. |
+| 2.5 | Part_02_Chapter_2.10_Lab.md | **draft** | Build a mini plugin kernel that routes permit requests, enforcing which functions a model may call, see [`labs/2.5_plugin_kernel_router/lab.md`](2.5_plugin_kernel_router/lab.md). Live and Colab runs pending. |
 | 2.6 | Part_02_Chapter_2.10_Lab.md | not started | Unreliable target — see footnote †. |
 | 2.7 | none | not started | Not to be confused with Part_02_Chapter_2.7_Labs.md, whose *content* maps to 2.2, not 2.7 — see the 2.2 row. |
 | 2.8 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 77 are `not started`. 17 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 76 are `not started`. 18 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

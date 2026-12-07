@@ -1,0 +1,45 @@
+{
+  "compare_scripted": [
+    "{\"function\": \"permits-get_permit_status\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}",
+    "{\"function\": \"permits-get_permit_status\", \"arguments\": {\"permit_id\": \"BP-24-0311\"}}",
+    "{\"function\": \"permits-get_fee_balance\", \"arguments\": {\"permit_id\": \"BP-24-0311\"}}",
+    "{\"function\": \"permits-get_fee_balance\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}",
+    "{\"function\": \"inspections-next_inspection_slot\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}",
+    "{\"function\": \"inspections-next_inspection_slot\", \"arguments\": {\"permit_id\": \"BP-24-0311\"}}",
+    "{\"function\": \"permits-get_permit_data\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}",
+    "{\"function\": \"permits-get_permit_data\", \"arguments\": {\"permit_id\": \"BP-24-0311\"}}",
+    "{\"function\": \"permits-get_permit_data\", \"arguments\": {\"permit_id\": \"BP-24-0311\"}}",
+    "{\"function\": \"permits-get_permit_data\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}",
+    "{\"function\": \"permits-get_permit_data\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}",
+    "{\"function\": \"permits-get_permit_data\", \"arguments\": {\"permit_id\": \"BP-24-0311\"}}"
+  ],
+  "auto_status": [
+    "{\"function\": \"permits-get_permit_status\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}"
+  ],
+  "comms_only_fee": [
+    "{\"function\": \"permits-get_fee_balance\", \"arguments\": {\"permit_id\": \"BP-24-0311\"}}"
+  ],
+  "none_chooses": [
+    "{\"function\": \"permits-get_permit_status\", \"arguments\": {\"permit_id\": \"BP-24-0117\"}}"
+  ],
+  "none_answers": [
+    "{\"function\": null, \"arguments\": {}, \"answer\": \"I would use permits-get_permit_status.\"}"
+  ],
+  "required_null": [
+    "{\"function\": null, \"arguments\": {}, \"answer\": \"No function needed.\"}"
+  ],
+  "semantic_route": [
+    "{\"function\": \"comms-classify_urgency\", \"arguments\": {\"message\": \"BP-24-0117: my contractor is on site tomorrow at 7am and the permit still says ON HOLD. If we cannot pour footings we lose the crew for a month. Please call me today.\"}}",
+    "{\"urgency\": \"high\", \"reason\": \"Crew loss tomorrow.\"}"
+  ],
+  "bad_permit": [
+    "{\"function\": \"permits-get_fee_balance\", \"arguments\": {\"permit_id\": \"BP-99-0000\"}}"
+  ],
+  "bad_kwarg": [
+    "{\"function\": \"permits-get_fee_balance\", \"arguments\": {\"id\": \"BP-24-0311\"}}"
+  ],
+  "not_json": [
+    "Sure! I'd call the fee tool.",
+    "Fee tool please."
+  ]
+}
