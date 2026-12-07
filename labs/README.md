@@ -125,7 +125,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 5.3 | none | **draft** | Build a voter that normalizes sampled answers, weighs votes, stops sampling early and escalates weak agreement, see [`labs/5.3_self_consistency_voter/lab.md`](5.3_self_consistency_voter/lab.md). Live and Colab runs pending. |
 | 5.4 | none | **draft** | Build a hierarchical task network planner that checks model-proposed plans and repairs only the failed subtree, see [`labs/5.4_htn_planner_repair/lab.md`](5.4_htn_planner_repair/lab.md). Live and Colab runs pending. |
 | 5.5 | none | **draft** | Build a seeded Monte Carlo tree search that plans a maintenance window, tune its exploration constant, and try a model as value estimator, see [`labs/5.5_mcts_window_planner/lab.md`](5.5_mcts_window_planner/lab.md). Live and Colab runs pending. |
-| 5.6 | none | not started | |
+| 5.6 | none | **draft** | Build A* search with a heuristic audit, then replan a technician's route as roads close, see [`labs/5.6_astar_replan_router/lab.md`](5.6_astar_replan_router/lab.md). Live and Colab runs pending. |
 | 5.7 | none | not started | |
 | 5.8 | none | not started | |
 | 5.9 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 50 are `not started`. 44 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 49 are `not started`. 45 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

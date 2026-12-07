@@ -1,0 +1,18 @@
+HAND-WRITTEN PLACEHOLDER. No model produced this reply. It imitates one so the
+offline numbers in this lab stay fixed. It leaves out A6 and B6 and answers C5
+in words, on purpose.
+
+Here are my estimates, assuming typical driving conditions:
+
+```json
+{
+  "A1": 15, "A2": 14, "A3": 13, "A4": 11, "A5": 10,
+  "B1": 14, "B2": 13, "B3": 11, "B4": 10, "B5": 9,
+  "C1": 13, "C2": 11, "C3": 10, "C4": 9, "C5": "about 8", "C6": 6,
+  "D1": 11, "D2": 10, "D3": 9, "D4": 8, "D5": 6, "D6": 5,
+  "E1": 10, "E2": 9, "E3": 8, "E4": 6, "E5": 5, "E6": 4,
+  "F1": 9, "F2": 8, "F3": 6, "F4": 5, "F5": 4, "F6": 3,
+  "G1": 8, "G2": 6, "G3": 5, "G4": 4, "G5": 3, "G6": 1,
+  "H1": 6, "H2": 5, "H3": 4, "H4": 3, "H5": 1, "H6": 0
+}
+```
