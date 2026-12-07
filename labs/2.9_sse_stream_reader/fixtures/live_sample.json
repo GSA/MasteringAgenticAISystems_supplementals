@@ -1,0 +1,9 @@
+{
+ "note": "Made-up illustration, not a measurement. To replace it with a real recording, set model and recorded (a date) and copy the rows that compare_batch_stream(llm) returns.",
+ "model": null,
+ "recorded": null,
+ "rows": [
+  {"mode": "batch", "first_text_s": 7.4, "complete_s": 7.4, "chunks": 1},
+  {"mode": "stream", "first_text_s": 1.1, "complete_s": 7.5, "chunks": 24}
+ ]
+}

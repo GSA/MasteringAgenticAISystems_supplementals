@@ -1,0 +1,245 @@
+{
+ "recordings": {
+  "clean": {
+   "eof": 2.55,
+   "wire": ": connected\n\nevent: metadata\ndata: {\"run_id\": \"r-17\"}\n\nevent: status\ndata: Searching fare policy\n\nevent: status\ndata: Drafting answer\n\ndata:\n\nid: 1\ndata: Refunds for Línea Verde\n\nid: 2\ndata:  delays take 5–7 business days.\n\nid: 3\ndata: \ndata: Apply at any ticket office.\n\ndata: [DONE]\n\n",
+   "cuts": [
+    [
+     ": connected\n\n",
+     0,
+     0.05
+    ],
+    [
+     "\"r-17\"}\n\n",
+     0,
+     0.1
+    ],
+    [
+     "Searching fare policy\n\n",
+     0,
+     0.3
+    ],
+    [
+     "Drafting answer\n\n",
+     0,
+     0.9
+    ],
+    [
+     "data:\n\n",
+     0,
+     1.2
+    ],
+    [
+     "Refunds for L",
+     1,
+     1.3
+    ],
+    [
+     "data:  delays take 5",
+     2,
+     1.45
+    ],
+    [
+     "business days.\n\n",
+     0,
+     1.6
+    ],
+    [
+     "Apply at",
+     0,
+     2.0
+    ],
+    [
+     "office.\n\n",
+     0,
+     2.4
+    ]
+   ]
+  },
+  "clean_crlf": {
+   "eof": 2.55,
+   "wire": ": connected\r\n\r\nevent: metadata\r\ndata: {\"run_id\": \"r-17\"}\r\n\r\nevent: status\r\ndata: Searching fare policy\r\n\r\nevent: status\r\ndata: Drafting answer\r\n\r\ndata:\r\n\r\nid: 1\r\ndata: Refunds for Línea Verde\r\n\r\nid: 2\r\ndata:  delays take 5–7 business days.\r\n\r\nid: 3\r\ndata: \r\ndata: Apply at any ticket office.\r\n\r\ndata: [DONE]\r\n\r\n",
+   "cuts": [
+    [
+     ": connected\r\n\r\n",
+     0,
+     0.05
+    ],
+    [
+     "\"r-17\"}\r\n\r\n",
+     0,
+     0.1
+    ],
+    [
+     "event: status\r",
+     0,
+     0.2
+    ],
+    [
+     "Searching fare policy\r\n\r\n",
+     0,
+     0.3
+    ],
+    [
+     "Drafting answer\r\n\r\n",
+     0,
+     0.9
+    ],
+    [
+     "data:\r\n\r\n",
+     0,
+     1.2
+    ],
+    [
+     "Refunds for L",
+     1,
+     1.3
+    ],
+    [
+     "data:  delays take 5",
+     2,
+     1.45
+    ],
+    [
+     "business days.\r\n\r\n",
+     0,
+     1.6
+    ],
+    [
+     "Apply at",
+     0,
+     2.0
+    ],
+    [
+     "office.\r\n\r\n",
+     0,
+     2.4
+    ]
+   ]
+  },
+  "error_midstream": {
+   "eof": 1.8,
+   "wire": "event: status\ndata: Searching fare policy\n\nid: 1\ndata: Refunds for Línea Verde\n\nevent: error\ndata: upstream model timeout\n\nid: 2\ndata:  should never be shown\n\n",
+   "cuts": [
+    [
+     "policy\n\n",
+     0,
+     0.3
+    ],
+    [
+     "Verde\n\n",
+     0,
+     1.1
+    ],
+    [
+     "timeout\n\n",
+     0,
+     1.7
+    ]
+   ]
+  },
+  "truncated": {
+   "eof": 3.8,
+   "wire": "id: 1\ndata: Refunds for Línea Verde\n\nid: 2\ndata:  delays take\n\nid: 3\ndata:  5–7 busin",
+   "cuts": [
+    [
+     "Verde\n\n",
+     0,
+     0.4
+    ],
+    [
+     "take\n\n",
+     0,
+     0.8
+    ]
+   ]
+  }
+ },
+ "scripts": {
+  "S1": {
+   "eof": 2.55,
+   "rows": [
+    [
+     0.1,
+     "metadata",
+     "{\"run_id\": \"r-17\"}"
+    ],
+    [
+     0.3,
+     "status",
+     "Searching fare policy"
+    ],
+    [
+     0.9,
+     "status",
+     "Drafting answer"
+    ],
+    [
+     1.2,
+     "message",
+     ""
+    ],
+    [
+     1.45,
+     "message",
+     "Refunds for Línea Verde"
+    ],
+    [
+     1.6,
+     "message",
+     " delays take 5–7 business days."
+    ],
+    [
+     2.4,
+     "message",
+     "\nApply at any ticket office."
+    ],
+    [
+     2.55,
+     "message",
+     "[DONE]"
+    ]
+   ]
+  },
+  "S2": {
+   "eof": 1.8,
+   "rows": [
+    [
+     0.3,
+     "status",
+     "Searching fare policy"
+    ],
+    [
+     1.1,
+     "message",
+     "Refunds for Línea Verde"
+    ],
+    [
+     1.7,
+     "error",
+     "upstream model timeout"
+    ],
+    [
+     1.8,
+     "message",
+     " should never be shown"
+    ]
+   ]
+  },
+  "S3": {
+   "eof": 3.8,
+   "rows": [
+    [
+     0.4,
+     "message",
+     "Refunds for Línea Verde"
+    ],
+    [
+     0.8,
+     "message",
+     " delays take"
+    ]
+   ]
+  }
+ }
+}
