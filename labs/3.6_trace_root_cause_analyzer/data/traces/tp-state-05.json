@@ -1,0 +1,214 @@
+[
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s03",
+    "parent_id": "s02",
+    "name": "chat trailpass-model",
+    "start_ms": 10,
+    "end_ms": 810,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.request.model": "trailpass-model",
+      "gen_ai.usage.input_tokens": 300,
+      "gen_ai.usage.output_tokens": 60,
+      "lab.claims": "[]",
+      "lab.action": "{\"call_id\": \"call_1\", \"tool\": \"check_refund_status\", \"args\": {\"reservation_id\": \"R-5120\"}}"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s04",
+    "parent_id": "s02",
+    "name": "execute_tool check_refund_status",
+    "start_ms": 820,
+    "end_ms": 1120,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "check_refund_status",
+      "gen_ai.tool.call.id": "call_1",
+      "lab.tool.arguments": "{\"reservation_id\": \"R-5120\"}",
+      "lab.tool.result": "{\"reservation_id\": \"R-5120\", \"status\": \"pending\"}"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s05",
+    "parent_id": "s02",
+    "name": "chat trailpass-model",
+    "start_ms": 1130,
+    "end_ms": 1930,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.request.model": "trailpass-model",
+      "gen_ai.usage.input_tokens": 450,
+      "gen_ai.usage.output_tokens": 60,
+      "lab.claims": "[{\"field\": \"status\", \"value\": \"pending\", \"source_span\": \"s04\"}]",
+      "lab.final": "Your refund is pending."
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s02",
+    "parent_id": "s01",
+    "name": "invoke_agent refund_assistant",
+    "start_ms": 5,
+    "end_ms": 1935,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "refund_assistant",
+      "lab.turn": 1,
+      "lab.user.message": "My reservation is R-5120. I cancelled it yesterday.",
+      "lab.user.slots": "{\"reservation_id\": \"R-5120\"}"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s07",
+    "parent_id": "s06",
+    "name": "chat trailpass-model",
+    "start_ms": 1950,
+    "end_ms": 2750,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.request.model": "trailpass-model",
+      "gen_ai.usage.input_tokens": 600,
+      "gen_ai.usage.output_tokens": 60,
+      "lab.claims": "[]",
+      "lab.final": "What is your reservation number?",
+      "lab.asks_user_for": "[\"reservation_id\"]"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s06",
+    "parent_id": "s01",
+    "name": "invoke_agent refund_assistant",
+    "start_ms": 1945,
+    "end_ms": 2755,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "refund_assistant",
+      "lab.turn": 2,
+      "lab.user.message": "Can you check again now?",
+      "lab.user.slots": "{}"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s09",
+    "parent_id": "s08",
+    "name": "chat trailpass-model",
+    "start_ms": 2770,
+    "end_ms": 3570,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.request.model": "trailpass-model",
+      "gen_ai.usage.input_tokens": 750,
+      "gen_ai.usage.output_tokens": 60,
+      "lab.claims": "[]",
+      "lab.action": "{\"call_id\": \"call_4\", \"tool\": \"check_refund_status\", \"args\": {\"reservation_id\": \"R-5120\"}}"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s10",
+    "parent_id": "s08",
+    "name": "execute_tool check_refund_status",
+    "start_ms": 3580,
+    "end_ms": 3880,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.tool.name": "check_refund_status",
+      "gen_ai.tool.call.id": "call_4",
+      "lab.tool.arguments": "{\"reservation_id\": \"R-5120\"}",
+      "lab.tool.result": "{\"reservation_id\": \"R-5120\", \"status\": \"issued\", \"amount_usd\": 30.0}"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s11",
+    "parent_id": "s08",
+    "name": "chat trailpass-model",
+    "start_ms": 3890,
+    "end_ms": 4690,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.request.model": "trailpass-model",
+      "gen_ai.usage.input_tokens": 900,
+      "gen_ai.usage.output_tokens": 60,
+      "lab.claims": "[{\"field\": \"status\", \"value\": \"issued\", \"source_span\": \"s10\"}, {\"field\": \"amount_usd\", \"value\": 30.0, \"source_span\": \"s10\"}]",
+      "lab.final": "Your refund of $30.00 has been issued."
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s08",
+    "parent_id": "s01",
+    "name": "invoke_agent refund_assistant",
+    "start_ms": 2765,
+    "end_ms": 4695,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "refund_assistant",
+      "lab.turn": 3,
+      "lab.user.message": "R-5120, as I said.",
+      "lab.user.slots": "{\"reservation_id\": \"R-5120\"}"
+    },
+    "events": []
+  },
+  {
+    "trace_id": "tp-state-05",
+    "span_id": "s01",
+    "parent_id": null,
+    "name": "invoke_workflow trailpass_refund",
+    "start_ms": 0,
+    "end_ms": 4700,
+    "status": {
+      "code": "OK"
+    },
+    "attributes": {
+      "gen_ai.operation.name": "invoke_workflow",
+      "lab.optimal_steps": 4
+    },
+    "events": []
+  }
+]

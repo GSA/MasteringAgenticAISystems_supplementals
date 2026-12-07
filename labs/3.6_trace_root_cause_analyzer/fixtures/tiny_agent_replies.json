@@ -1,0 +1,7 @@
+{
+  "source": "Hand-written for the tests from the lab design; not recorded from a model run.",
+  "replies": [
+    "{\"thought\": \"Check the refund record.\", \"claims\": [], \"action\": {\"tool\": \"check_refund_status\", \"args\": {\"reservation_id\": \"R-4471\"}}}",
+    "{\"thought\": \"Record says issued.\", \"claims\": [{\"field\": \"status\", \"value\": \"issued\", \"source_span\": \"s04\"}, {\"field\": \"amount_usd\", \"value\": 48.0, \"source_span\": \"s04\"}], \"final\": \"Your refund of $48.00 has been issued.\"}"
+  ]
+}
