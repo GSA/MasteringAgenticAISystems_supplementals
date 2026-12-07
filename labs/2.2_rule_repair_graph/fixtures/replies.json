@@ -1,0 +1,6 @@
+{
+  "partial": "0 if days_late <= 2 else min(25 * days_late, 1000)",
+  "good": "0 if days_late <= 2 else min(25 * days_late, 1000) // (2 if is_minor else 1)",
+  "fenced_good": "```python\n0 if days_late <= 2 else min(25 * days_late, 1000) // (2 if is_minor else 1)\n```",
+  "prose_good": "Expression: 0 if days_late <= 2 else min(25 * days_late, 1000) // (2 if is_minor else 1)"
+}

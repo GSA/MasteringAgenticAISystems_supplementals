@@ -1,0 +1,2 @@
+-r ../_kit/requirements.txt
+langgraph==1.2.25
