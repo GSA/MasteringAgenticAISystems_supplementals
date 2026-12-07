@@ -1,0 +1,34 @@
+{
+  "_note": "hand-written test fixture, not model output",
+  "task": "host_summit",
+  "method": "M_in_person",
+  "children": [
+    {
+      "task": "secure_venue",
+      "method": "M_community_center",
+      "children": [
+        {"task": "book_community_center"},
+        {"task": "schedule_av_crew"}
+      ]
+    },
+    {
+      "task": "prepare_program",
+      "method": "M_standard_program",
+      "children": [{"task": "confirm_speakers"}, {"task": "draft_agenda"}]
+    },
+    {
+      "task": "run_outreach",
+      "method": "M_invite_then_close",
+      "children": [
+        {"task": "open_registration"},
+        {"task": "send_invitations"},
+        {"task": "close_registration"}
+      ]
+    },
+    {
+      "task": "arrange_catering",
+      "method": "M_full_catering",
+      "children": [{"task": "order_catering"}]
+    }
+  ]
+}

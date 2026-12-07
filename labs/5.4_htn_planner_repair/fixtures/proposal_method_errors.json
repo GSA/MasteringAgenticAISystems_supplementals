@@ -1,0 +1,12 @@
+{
+  "_note": "hand-written test fixture, not model output",
+  "task": "host_summit",
+  "method": "M_hybrid",
+  "children": [
+    {
+      "task": "secure_venue",
+      "method": "M_community_center",
+      "children": [{"task": "book_community_center"}]
+    }
+  ]
+}

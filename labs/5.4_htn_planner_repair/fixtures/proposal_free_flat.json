@@ -1,0 +1,19 @@
+{
+  "_note": "hand-written test fixture, not model output",
+  "task": "host_summit",
+  "method": null,
+  "children": [
+    {
+      "task": "plan_venue",
+      "method": null,
+      "children": [
+        {"task": "reserve_auditorium"},
+        {"task": "schedule_av_crew"}
+      ]
+    },
+    {"task": "prepare_program"},
+    {"task": "send_invitations"},
+    {"task": "book_caterer"},
+    {"task": "send_access_links"}
+  ]
+}

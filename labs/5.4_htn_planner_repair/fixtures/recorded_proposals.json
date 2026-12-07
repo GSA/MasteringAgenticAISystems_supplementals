@@ -1,0 +1,24 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER replies, not model output. No model was called to make them; they show the kinds of mistakes the checker looks for.",
+  "model": null,
+  "recorded": null,
+  "written": "2026-12-07",
+  "replies": [
+    {
+      "mode": "library",
+      "reply": "```json\n{\"task\": \"host_summit\", \"method\": \"M_in_person\", \"children\": [{\"task\": \"secure_venue\", \"method\": \"M_rent_hall\", \"children\": [{\"task\": \"request_hall_quote\"}, {\"task\": \"book_riverside_hall\"}, {\"task\": \"schedule_av_crew\"}]}, {\"task\": \"prepare_program\", \"method\": \"M_standard_program\", \"children\": [{\"task\": \"confirm_speakers\"}, {\"task\": \"draft_agenda\"}]}, {\"task\": \"run_outreach\", \"method\": \"M_invite_then_close\", \"children\": [{\"task\": \"open_registration\"}, {\"task\": \"send_invitations\"}, {\"task\": \"close_registration\"}]}, {\"task\": \"arrange_catering\", \"method\": \"M_boxed_lunch\", \"children\": [{\"task\": \"order_boxed_lunches\"}]}]}\n```"
+    },
+    {
+      "mode": "library",
+      "reply": "Here is the plan.\n```json\n{\"task\": \"host_summit\", \"method\": \"M_in_person\", \"children\": [{\"task\": \"secure_venue\", \"method\": \"M_community_center\", \"children\": [{\"task\": \"book_community_center\"}, {\"task\": \"schedule_av_crew\"}]}, {\"task\": \"prepare_program\", \"method\": \"M_standard_program\", \"children\": [{\"task\": \"confirm_speakers\"}, {\"task\": \"draft_agenda\"}]}, {\"task\": \"run_outreach\", \"method\": \"M_invite_then_close\", \"children\": [{\"task\": \"open_registration\"}, {\"task\": \"send_invitations\"}, {\"task\": \"close_registration\"}]}, {\"task\": \"arrange_catering\", \"method\": \"M_full_catering\", \"children\": [{\"task\": \"order_catering\"}]}]}\n```"
+    },
+    {
+      "mode": "free",
+      "reply": "{\"task\": \"host_summit\", \"method\": null, \"children\": [{\"task\": \"venue\", \"children\": [{\"task\": \"book_community_center\"}, {\"task\": \"schedule_av_crew\"}]}, {\"task\": \"program\", \"children\": [{\"task\": \"confirm_speakers\"}, {\"task\": \"draft_agenda\"}]}, {\"task\": \"outreach\", \"children\": [{\"task\": \"open_registration\"}, {\"task\": \"send_invitations\"}]}, {\"task\": \"food\", \"children\": [{\"task\": \"order_catering\"}]}]}"
+    },
+    {
+      "mode": "free",
+      "reply": "{\"task\": \"host_summit\", \"children\": [{\"task\": \"book_community_center\"}, {\"task\": \"schedule_av_crew\"}, {\"task\": \"confirm_speakers\"}, {\"task\": \"draft_agenda\"}, {\"task\": \"open_registration\"}, {\"task\": \"send_invitations\"}, {\"task\": \"close_registration\"}, {\"task\": \"hire_caterer\"}]}"
+    }
+  ]
+}
