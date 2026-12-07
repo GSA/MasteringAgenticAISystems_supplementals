@@ -114,7 +114,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 4.4 | Part_04_Chapter_4.1_Labs2.md | **draft** | Profile a permit-desk agent, link GPU idle time to its phases, and accept a speed-up only if it beats run-to-run noise, see [`labs/4.4_agent_latency_profiler/lab.md`](4.4_agent_latency_profiler/lab.md). Live and Colab runs pending. Source mapping: Same situation as 4.2, for 4.4. |
 | 4.5 | Part_04_Chapter_4.1_Labs2.md | **draft** | Write a NIM client that switches endpoints by configuration, waits for readiness and diagnoses broken deployments, see [`labs/4.5_nim_endpoint_client/lab.md`](4.5_nim_endpoint_client/lab.md). Live and Colab runs pending. Source mapping: Same situation as 4.2, for 4.5. |
 | 4.6 | Part_04_Chapter_4.6.md | **draft** | Compute serving memory budgets and pick TensorRT-LLM configurations for three workloads from a synthetic benchmark ledger, see [`labs/4.6_trtllm_config_recommender/lab.md`](4.6_trtllm_config_recommender/lab.md). Live and Colab runs pending. Source mapping: File self-declares an invented "4.6B" — ignore; canonical target is plain 4.6. |
-| 4.7 | none | not started | |
+| 4.7 | none | **draft** | Route an agent fleet by live load through a crash, cache its tool calls without stale answers, and size GPU replicas from a batching table, see [`labs/4.7_replica_router_tool_cache/lab.md`](4.7_replica_router_tool_cache/lab.md). Live and Colab runs pending. |
 
 ### Part 5
 
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 56 are `not started`. 38 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 55 are `not started`. 39 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01",
+    "truth": "simple",
+    "text": "What time does the Harbor office open on Saturday?"
+  },
+  {
+    "id": "q02",
+    "truth": "simple",
+    "text": "How do I reset my portal password?"
+  },
+  {
+    "id": "q03",
+    "truth": "complex",
+    "text": "My housing-aid application was denied because of income, but my hours were cut in March. Can I appeal, and what evidence should I send?"
+  },
+  {
+    "id": "q04",
+    "truth": "simple",
+    "text": "Where do I upload a pay stub?"
+  },
+  {
+    "id": "q05",
+    "truth": "simple",
+    "text": "Hi, I moved last month and I wanted to know where on the website I can update my home mailing address so that letters about my child-care benefits go to the new place."
+  },
+  {
+    "id": "q06",
+    "truth": "complex",
+    "text": "My case C-1004 says needs-docs but I already uploaded everything twice; figure out what is missing and what happens to my deadline."
+  },
+  {
+    "id": "q07",
+    "truth": "simple",
+    "text": "Is the Northgate office closed on Monday holidays?"
+  },
+  {
+    "id": "q08",
+    "truth": "complex",
+    "text": "Compare whether I should apply for energy-assist or small-biz-grant first, given that I run a home daycare and my utility bills doubled."
+  },
+  {
+    "id": "q09",
+    "truth": "simple",
+    "text": "Why is the website slow today?"
+  },
+  {
+    "id": "q10",
+    "truth": "simple",
+    "text": "What is the mailing address for paper forms?"
+  },
+  {
+    "id": "q11",
+    "truth": "complex",
+    "text": "I share custody of two children and both parents applied for child-care benefits; which household counts them and how does that change each award?"
+  },
+  {
+    "id": "q12",
+    "truth": "simple",
+    "text": "Can I change my phone number online?"
+  }
+]
