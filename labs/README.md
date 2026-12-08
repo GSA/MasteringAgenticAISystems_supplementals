@@ -196,7 +196,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | Chapter ID | Existing example file(s) | Current maturity | Notes |
 |---|---|---|---|
 | 10.1 | none | **draft** | Build an inspection-booking dialogue manager that clarifies, confirms before acting, and hands off to a person, see [`labs/10.1_clarifying_dialogue_manager/lab.md`](10.1_clarifying_dialogue_manager/lab.md). Live and Colab runs pending. |
-| 10.2 | none | not started | |
+| 10.2 | none | **draft** | Decide when an assistant should interrupt, defer, batch or stay quiet, and check it on a replayed week, see [`labs/10.2_proactive_alert_policy/lab.md`](10.2_proactive_alert_policy/lab.md). Live and Colab runs pending. |
 | 10.3A | none | **draft** | Train a Bradley-Terry reward model on synthetic annotator preferences, flag a careless annotator, and watch true quality peak, then fall, as you optimize harder, see [`labs/10.3A_pairwise_reward_model/lab.md`](10.3A_pairwise_reward_model/lab.md). **AI-labeler pass mark pending maintainer review.** Live and Colab runs pending. |
 | 10.3B | none | not started | |
 | 10.4 | none | **draft** | Measure whether human review of an agent actually catches errors, and compare oversight modes, see [`labs/10.4_oversight_mode_scorecard/lab.md`](10.4_oversight_mode_scorecard/lab.md). Live and Colab runs pending. |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 12 are `not started`. 82 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 11 are `not started`. 83 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

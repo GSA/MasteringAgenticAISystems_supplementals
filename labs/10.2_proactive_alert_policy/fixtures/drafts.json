@@ -1,0 +1,50 @@
+[
+  {
+    "source": "hand-written placeholder, not model output",
+    "alert_index": 0,
+    "text": "I'm sending this because the contact log shows 3 contacts in 7 days on C-104. Please call the applicant back by Tue 13:05. To stop these, Reply MUTE R3.",
+    "expected_codes": []
+  },
+  {
+    "source": "hand-written placeholder, not model output",
+    "alert_index": 2,
+    "text": "This is critical: payments gateway shows payment errors 6.0%. I am flagging it because the payments gateway metrics crossed the error limit. Pause payment runs and open an incident by Wed 13:30.",
+    "expected_codes": []
+  },
+  {
+    "source": "hand-written placeholder, not model output",
+    "alert_index": 3,
+    "text": "C-101 has a decision due Wed 12:00. You are getting this because of the case deadline field. Finish the decision or request an extension before Wed 12:00. Reply MUTE R2 to turn this off.",
+    "expected_codes": []
+  },
+  {
+    "source": "hand-written placeholder, not model output (edited to miss the opt-out)",
+    "alert_index": 4,
+    "text": "C-107: document uploaded. I'm sending this because the document upload log shows a new file; please review the new document by Fri 09:50.",
+    "expected_codes": ["missing"]
+  },
+  {
+    "source": "hand-written placeholder, not model output (edited to give no reason)",
+    "alert_index": 0,
+    "text": "C-104 has 3 contacts in 7 days. Please call the applicant back by Tue 13:05. Reply MUTE R3.",
+    "expected_codes": ["no_reason"]
+  },
+  {
+    "source": "hand-written placeholder, not model output (edited to add an alarm word)",
+    "alert_index": 1,
+    "text": "URGENT: intake queue is at queue depth 141. Sent because the intake queue metrics show a surge; move two staff to intake triage by Tue 11:00. Reply MUTE R1.",
+    "expected_codes": ["alarm"]
+  },
+  {
+    "source": "hand-written placeholder, not model output (edited to keep a template slot)",
+    "alert_index": 3,
+    "text": "Hello [Name], C-101 has a decision due Wed 12:00. Sent because of the case deadline field; finish the decision or request an extension by Wed 12:00. Reply MUTE R2.",
+    "expected_codes": ["placeholder"]
+  },
+  {
+    "source": "hand-written placeholder, not model output (edited to run long)",
+    "alert_index": 1,
+    "text": "I wanted to let you know that the intake queue currently shows queue depth 141, which is noticeably above the usual level for this office. I am sending this note because the intake queue metrics show the change, and it may be worth a look. If you agree, please move two staff to intake triage before Tue 11:00. Reply MUTE R1.",
+    "expected_codes": ["length"]
+  }
+]
