@@ -40,11 +40,24 @@ class CircuitBreaker:
     HALF_OPEN: exactly one trial call is allowed through. If it succeeds, the
         circuit resets to CLOSED. If it fails, the circuit reopens and the
         recovery timer restarts.
+
+    Only an Exception raised by the wrapped call is a failure. A returned
+    value is a success, and an interrupt or cancellation (a BaseException
+    that is not an Exception) is neither.
+
+    `clock` returns the current time in seconds. It defaults to
+    time.monotonic; tests and the replay pass a fake clock.
+
+    Not thread-safe: nothing is locked. It also expects an ordinary function,
+    not an `async def` one (which would return before doing any work).
     """
 
     failure_threshold: float = 0.5
     window_size: int = 10
     recovery_timeout: float = 30.0
+    clock: Callable[[], float] = field(
+        default=time.monotonic, repr=False, compare=False
+    )
 
     _state: CircuitState = field(default=CircuitState.CLOSED, init=False)
     _results: list[bool] = field(default_factory=list, init=False)
@@ -61,14 +74,14 @@ class CircuitBreaker:
             return self._call_closed(fn)
 
         if self._state == CircuitState.OPEN:
-            elapsed = time.monotonic() - self._opened_at
+            if self._opened_at is None:  # _trip() always sets it
+                raise RuntimeError("circuit is OPEN but has no trip time")
+            elapsed = self.clock() - self._opened_at
             if elapsed >= self.recovery_timeout:
                 self._state = CircuitState.HALF_OPEN
                 return self._call_half_open(fn)
             remaining = self.recovery_timeout - elapsed
-            raise CircuitBreakerOpenError(
-                f"circuit open, retry in {remaining:.1f}s"
-            )
+            raise CircuitBreakerOpenError(f"circuit open, retry in {remaining:.1f}s")
 
         # self._state == CircuitState.HALF_OPEN
         if self._half_open_trial_in_flight:
@@ -90,7 +103,7 @@ class CircuitBreaker:
         try:
             result = fn()
         except Exception:
-            self._opened_at = time.monotonic()
+            self._opened_at = self.clock()
             self._state = CircuitState.OPEN
             raise
         else:
@@ -123,4 +136,40 @@ class CircuitBreaker:
 
     def _trip(self) -> None:
         self._state = CircuitState.OPEN
-        self._opened_at = time.monotonic()
+        self._opened_at = self.clock()
+
+
+def classify_outcome(
+    outcome: dict | None = None, exc: BaseException | None = None
+) -> tuple[str, str]:
+    """
+    Say which team a guarded turn belongs to, as (category, detail).
+
+    Pass exactly one argument, else raise ValueError.
+
+    - exc (any exception, including CircuitBreakerOpenError):
+      ("infrastructure", <exception class name>). The customer got no service.
+    - outcome: look at the first outcome["activated_rails"] entry whose "stop"
+      is true. If its "failed" is true, the guard broke:
+      ("infrastructure", "rail_failure:<rail name>"). Otherwise the guard
+      worked: ("safety", <rail name>).
+    - No rail stopped the turn: ("success", "ok").
+    """
+    if (outcome is None) == (exc is None):
+        raise ValueError("pass exactly one of outcome or exc")
+    if outcome is None:
+        return ("infrastructure", type(exc).__name__)
+    for rail in outcome.get("activated_rails", []):
+        if rail.get("stop"):
+            if rail.get("failed"):
+                return ("infrastructure", f"rail_failure:{rail['name']}")
+            return ("safety", rail["name"])
+    return ("success", "ok")
+
+
+if __name__ == "__main__":
+    import sys
+
+    import incident_replay
+
+    incident_replay.main(sys.modules[__name__])
