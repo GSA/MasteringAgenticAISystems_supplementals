@@ -1,0 +1,327 @@
+{
+ "note": "Synthetic traces written for Lab 8.1. Not recorded from any system. D is a batch reply: no first_token event.",
+ "traces": {
+  "A": [
+   {
+    "trace_id": "00000000000000000000000000000001",
+    "span_id": "0000000000000002",
+    "parent_id": "0000000000000001",
+    "name": "vector_search",
+    "start_ns": 0,
+    "end_ns": 100000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000001",
+    "span_id": "0000000000000003",
+    "parent_id": "0000000000000001",
+    "name": "reasoning",
+    "start_ns": 100000000,
+    "end_ns": 300000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000001",
+    "span_id": "0000000000000004",
+    "parent_id": "0000000000000001",
+    "name": "database_query",
+    "start_ns": 300000000,
+    "end_ns": 400000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000001",
+    "span_id": "0000000000000005",
+    "parent_id": "0000000000000001",
+    "name": "tool_execution",
+    "start_ns": 400000000,
+    "end_ns": 600000000,
+    "attributes": {
+     "tool.cache_hit": false
+    },
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000001",
+    "span_id": "0000000000000006",
+    "parent_id": "0000000000000001",
+    "name": "response_generation",
+    "start_ns": 600000000,
+    "end_ns": 1000000000,
+    "attributes": {
+     "gen.chunks": 41,
+     "gen.tokens": 41
+    },
+    "events": [
+     {
+      "name": "first_token",
+      "ts_ns": 700000000,
+      "attributes": {}
+     }
+    ],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000001",
+    "span_id": "0000000000000001",
+    "parent_id": null,
+    "name": "customer_query",
+    "start_ns": 0,
+    "end_ns": 1000000000,
+    "attributes": {
+     "query.type": "missing_documents",
+     "query.length": 55
+    },
+    "events": [],
+    "status": "UNSET"
+   }
+  ],
+  "B": [
+   {
+    "trace_id": "00000000000000000000000000000002",
+    "span_id": "0000000000000002",
+    "parent_id": "0000000000000001",
+    "name": "vector_search",
+    "start_ns": 0,
+    "end_ns": 100000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000002",
+    "span_id": "0000000000000003",
+    "parent_id": "0000000000000001",
+    "name": "reasoning",
+    "start_ns": 100000000,
+    "end_ns": 300000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000002",
+    "span_id": "0000000000000004",
+    "parent_id": "0000000000000001",
+    "name": "database_query",
+    "start_ns": 300000000,
+    "end_ns": 400000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000002",
+    "span_id": "0000000000000005",
+    "parent_id": "0000000000000001",
+    "name": "tool_execution",
+    "start_ns": 400000000,
+    "end_ns": 3400000000,
+    "attributes": {
+     "tool.cache_hit": false
+    },
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000002",
+    "span_id": "0000000000000006",
+    "parent_id": "0000000000000001",
+    "name": "response_generation",
+    "start_ns": 3400000000,
+    "end_ns": 3800000000,
+    "attributes": {
+     "gen.chunks": 41,
+     "gen.tokens": 41
+    },
+    "events": [
+     {
+      "name": "first_token",
+      "ts_ns": 3500000000,
+      "attributes": {}
+     }
+    ],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000002",
+    "span_id": "0000000000000001",
+    "parent_id": null,
+    "name": "customer_query",
+    "start_ns": 0,
+    "end_ns": 3800000000,
+    "attributes": {
+     "query.type": "missing_documents",
+     "query.length": 55
+    },
+    "events": [],
+    "status": "UNSET"
+   }
+  ],
+  "C": [
+   {
+    "trace_id": "00000000000000000000000000000003",
+    "span_id": "0000000000000002",
+    "parent_id": "0000000000000001",
+    "name": "vector_search",
+    "start_ns": 0,
+    "end_ns": 100000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000003",
+    "span_id": "0000000000000003",
+    "parent_id": "0000000000000001",
+    "name": "reasoning",
+    "start_ns": 100000000,
+    "end_ns": 400000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000003",
+    "span_id": "0000000000000004",
+    "parent_id": "0000000000000001",
+    "name": "database_query",
+    "start_ns": 400000000,
+    "end_ns": 500000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000003",
+    "span_id": "0000000000000005",
+    "parent_id": "0000000000000001",
+    "name": "tool_execution",
+    "start_ns": 500000000,
+    "end_ns": 700000000,
+    "attributes": {
+     "tool.cache_hit": false
+    },
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000003",
+    "span_id": "0000000000000006",
+    "parent_id": "0000000000000001",
+    "name": "response_generation",
+    "start_ns": 700000000,
+    "end_ns": 1100000000,
+    "attributes": {
+     "gen.chunks": 21,
+     "gen.tokens": 21
+    },
+    "events": [
+     {
+      "name": "first_token",
+      "ts_ns": 800000000,
+      "attributes": {}
+     }
+    ],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000003",
+    "span_id": "0000000000000001",
+    "parent_id": null,
+    "name": "customer_query",
+    "start_ns": 0,
+    "end_ns": 1100000000,
+    "attributes": {
+     "query.type": "missing_documents",
+     "query.length": 55
+    },
+    "events": [],
+    "status": "UNSET"
+   }
+  ],
+  "D": [
+   {
+    "trace_id": "00000000000000000000000000000004",
+    "span_id": "0000000000000002",
+    "parent_id": "0000000000000001",
+    "name": "vector_search",
+    "start_ns": 0,
+    "end_ns": 100000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000004",
+    "span_id": "0000000000000003",
+    "parent_id": "0000000000000001",
+    "name": "reasoning",
+    "start_ns": 100000000,
+    "end_ns": 300000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000004",
+    "span_id": "0000000000000004",
+    "parent_id": "0000000000000001",
+    "name": "database_query",
+    "start_ns": 300000000,
+    "end_ns": 400000000,
+    "attributes": {},
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000004",
+    "span_id": "0000000000000005",
+    "parent_id": "0000000000000001",
+    "name": "tool_execution",
+    "start_ns": 400000000,
+    "end_ns": 500000000,
+    "attributes": {
+     "tool.cache_hit": false
+    },
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000004",
+    "span_id": "0000000000000006",
+    "parent_id": "0000000000000001",
+    "name": "response_generation",
+    "start_ns": 500000000,
+    "end_ns": 900000000,
+    "attributes": {
+     "gen.chunks": 1,
+     "gen.tokens": 30
+    },
+    "events": [],
+    "status": "UNSET"
+   },
+   {
+    "trace_id": "00000000000000000000000000000004",
+    "span_id": "0000000000000001",
+    "parent_id": null,
+    "name": "customer_query",
+    "start_ns": 0,
+    "end_ns": 900000000,
+    "attributes": {
+     "query.type": "missing_documents",
+     "query.length": 55
+    },
+    "events": [],
+    "status": "UNSET"
+   }
+  ]
+ }
+}
