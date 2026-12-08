@@ -1,0 +1,2 @@
+# No third-party dependencies. Standard library only, Python 3.10+.
+# labkit (labs/_kit, repo-local) is used only for the bootstrap, report, and test cells.
