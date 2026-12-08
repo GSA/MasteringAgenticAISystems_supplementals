@@ -1,0 +1,25 @@
+{
+  "articles": [
+    {
+      "id": "A-103",
+      "title": "Requesting a hearing transcript",
+      "category": "appeals",
+      "tags": [
+        "appeals"
+      ],
+      "updated_at": "pending",
+      "body_html": "<p>You can ask for a copy of the recording or transcript from your appeal hearing. Requests are free for parties to the appeal and are usually sent within 10 business days.</p>"
+    },
+    {
+      "id": "A-104",
+      "title": "Updating your tax withholding",
+      "category": "payments",
+      "tags": [
+        "tax"
+      ],
+      "updated_at": "2026-04-01T12:00:00Z",
+      "body_html": "<p>Unemployment benefits are taxable income. You can choose to have 10 percent withheld for federal income tax. Change your choice in ClaimHelp under Payment Options; the change applies to the next payment we issue.</p>"
+    }
+  ],
+  "next_cursor": null
+}

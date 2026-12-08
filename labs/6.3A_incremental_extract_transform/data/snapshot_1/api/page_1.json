@@ -1,0 +1,27 @@
+{
+  "articles": [
+    {
+      "id": "A-101",
+      "title": "Reporting earnings while on a claim",
+      "category": "payments",
+      "tags": [
+        "earnings",
+        "certification"
+      ],
+      "updated_at": "2026-02-10T15:30:00-05:00",
+      "body_html": "<p>Report gross earnings for the week you did the work,\n  not the week you were paid. Enter the amount before taxes&nbsp;and deductions when you file your weekly certification. If you are not sure of the exact amount, give your best estimate and correct it later in ClaimHelp.</p>"
+    },
+    {
+      "id": "A-102",
+      "title": "Returning to work part time",
+      "category": "payments",
+      "tags": [
+        "part-time",
+        "earnings"
+      ],
+      "updated_at": "2026-03-12T09:00:00Z",
+      "body_html": "<p>If you go back to work part time, keep filing weekly certifications. Report your hours and gross earnings each week. We reduce your weekly benefit by part of your earnings, so you may still receive a partial payment.</p><ul><li>Report the job by the end of that week.</li><li>Tell us right away if the job becomes full time.</li></ul>"
+    }
+  ],
+  "next_cursor": "2"
+}

@@ -1,0 +1,15 @@
+{
+  "articles": [
+    {
+      "id": "A-103",
+      "title": "Requesting a hearing transcript",
+      "category": "appeals",
+      "tags": [
+        "appeals"
+      ],
+      "updated_at": "pending",
+      "body_html": "<p>You can ask for a copy of the recording or transcript from your appeal hearing. Requests are free for parties to the appeal and are usually sent within 10 business days.</p>"
+    }
+  ],
+  "next_cursor": null
+}
