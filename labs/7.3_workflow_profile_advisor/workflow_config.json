@@ -1,0 +1,44 @@
+{
+  "llms": {
+    "desk_llm": {"_type": "lab_sim", "usd_per_1k_tokens": 0.002}
+  },
+  "functions": {
+    "classify_question": {"_type": "llm_classifier", "llm_name": "desk_llm"},
+    "lookup_policy": {"_type": "policy_search", "usd_per_call": 0.0005, "volatile": false},
+    "check_status": {"_type": "status_db", "usd_per_call": 0.0, "volatile": true},
+    "draft_reply": {"_type": "llm_writer", "llm_name": "desk_llm"}
+  },
+  "workflow": {
+    "_type": "sequential_pipeline",
+    "steps": [
+      {
+        "id": "classify",
+        "function": "classify_question",
+        "args": {"question": "$question"},
+        "uses": []
+      },
+      {
+        "id": "policy",
+        "function": "lookup_policy",
+        "args": {"topic": "$classify.topic"},
+        "uses": ["classify"]
+      },
+      {
+        "id": "status",
+        "function": "check_status",
+        "args": {"applicant_id": "$applicant_id"},
+        "uses": []
+      },
+      {
+        "id": "reply",
+        "function": "draft_reply",
+        "args": {
+          "question": "$question",
+          "policy": "$policy.policy",
+          "status": "$status.status"
+        },
+        "uses": ["classify", "policy", "status"]
+      }
+    ]
+  }
+}
