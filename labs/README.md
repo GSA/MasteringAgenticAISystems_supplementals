@@ -197,7 +197,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 |---|---|---|---|
 | 10.1 | none | **draft** | Build an inspection-booking dialogue manager that clarifies, confirms before acting, and hands off to a person, see [`labs/10.1_clarifying_dialogue_manager/lab.md`](10.1_clarifying_dialogue_manager/lab.md). Live and Colab runs pending. |
 | 10.2 | none | not started | |
-| 10.3A | none | not started | |
+| 10.3A | none | **draft** | Train a Bradley-Terry reward model on synthetic annotator preferences, flag a careless annotator, and watch true quality peak, then fall, as you optimize harder, see [`labs/10.3A_pairwise_reward_model/lab.md`](10.3A_pairwise_reward_model/lab.md). **AI-labeler pass mark pending maintainer review.** Live and Colab runs pending. |
 | 10.3B | none | not started | |
 | 10.4 | none | not started | |
 | 10.5 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 14 are `not started`. 80 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 13 are `not started`. 81 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
