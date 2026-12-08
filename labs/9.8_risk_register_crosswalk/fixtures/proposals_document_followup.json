@@ -1,0 +1,131 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER, not a recorded model reply: no model was called to make this file. It imitates what a model might propose for document_followup. Two entries are deliberately invalid: the fourth cites MEASURE 2.14, which does not exist, and the fifth has the metric 'track closures', which is too vague to measure.",
+  "proposals": [
+    {
+      "title": "Follow-up email goes to the wrong address",
+      "description": "Another person receives an applicant's missing-document list.",
+      "category": "privacy",
+      "affected": ["applicants"],
+      "likelihood": 3,
+      "impact": 4,
+      "rmf_refs": ["MEASURE 2.10", "MANAGE 4.3"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "Send only to addresses the applicant has confirmed.",
+          "owner": "Privacy Officer",
+          "metric": "share of sampled emails sent to a confirmed address",
+          "target": {"op": ">=", "value": 99.5, "unit": "%"},
+          "review_every_days": 14,
+          "reduces_likelihood": 1,
+          "reduces_impact": 0
+        }
+      ]
+    },
+    {
+      "title": "Application closed although the documents arrived",
+      "description": "The agent misses an attachment and closes an eligible household's application.",
+      "category": "rights",
+      "affected": ["applicants"],
+      "likelihood": 3,
+      "impact": 5,
+      "rmf_refs": ["MAP 5.1", "MANAGE 2.4"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "A caseworker confirms every closure before it takes effect.",
+          "owner": "Case Management Lead",
+          "metric": "share of closures confirmed by a caseworker beforehand",
+          "target": {"op": ">=", "value": 100, "unit": "%"},
+          "review_every_days": 7,
+          "reduces_likelihood": 2,
+          "reduces_impact": 1
+        }
+      ]
+    },
+    {
+      "title": "Applicants with limited English miss the deadline",
+      "description": "The reminder is hard to understand and replies come too late.",
+      "category": "rights",
+      "affected": ["applicants"],
+      "likelihood": 3,
+      "impact": 4,
+      "rmf_refs": ["MEASURE 2.11", "MEASURE 3.3"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "Send reminders in the applicant's chosen language with a phone option.",
+          "owner": "Accessibility Coordinator",
+          "metric": "lowest to highest reply-rate ratio between language groups",
+          "target": {"op": ">=", "value": 0.8, "unit": "ratio"},
+          "review_every_days": 30,
+          "reduces_likelihood": 1,
+          "reduces_impact": 0
+        }
+      ]
+    },
+    {
+      "title": "Reminder states the wrong deadline or document list",
+      "description": "The generated email asks for the wrong papers or the wrong date.",
+      "category": "transparency",
+      "affected": ["applicants"],
+      "likelihood": 3,
+      "impact": 3,
+      "rmf_refs": ["MEASURE 2.14"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "Fill deadlines and document names from the case record, not from the model.",
+          "owner": "ML Engineer",
+          "metric": "share of sampled emails with correct deadline and documents",
+          "target": {"op": ">=", "value": 98, "unit": "%"},
+          "review_every_days": 14,
+          "reduces_likelihood": 2,
+          "reduces_impact": 0
+        }
+      ]
+    },
+    {
+      "title": "Automatic closures rise unnoticed after a policy change",
+      "description": "A new rule makes the agent close far more applications than before.",
+      "category": "operational",
+      "affected": ["applicants"],
+      "likelihood": 2,
+      "impact": 4,
+      "rmf_refs": ["MEASURE 2.4", "MANAGE 4.1"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "Alert the program office when closures jump.",
+          "owner": "ML Engineer",
+          "metric": "track closures",
+          "target": {"op": "<=", "value": 5, "unit": "%"},
+          "review_every_days": 7,
+          "reduces_likelihood": 1,
+          "reduces_impact": 0
+        }
+      ]
+    },
+    {
+      "title": "Phishing emails imitate the follow-up messages",
+      "description": "Scammers copy the reminder and collect applicants' documents.",
+      "category": "security",
+      "affected": ["applicants", "public"],
+      "likelihood": 3,
+      "impact": 4,
+      "rmf_refs": ["MEASURE 2.7", "GOVERN 5.1"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "Never attach upload links; send applicants to the county portal.",
+          "owner": "Security Lead",
+          "metric": "count of reported look-alike emails per month",
+          "target": {"op": "<=", "value": 2, "unit": "count"},
+          "review_every_days": 30,
+          "reduces_likelihood": 1,
+          "reduces_impact": 0
+        }
+      ]
+    }
+  ]
+}

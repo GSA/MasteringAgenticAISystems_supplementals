@@ -1,0 +1,30 @@
+{
+  "likelihood_labels": ["Rare", "Unlikely", "Possible", "Likely", "Almost certain"],
+  "impact_labels": ["Negligible", "Minor", "Moderate", "Major", "Severe"],
+  "bands": [
+    [1, 4, "Low"],
+    [5, 9, "Moderate"],
+    [10, 14, "High"],
+    [15, 25, "Very high"]
+  ],
+  "appetite": {
+    "rights": 4,
+    "safety": 4,
+    "privacy": 6,
+    "security": 6,
+    "transparency": 6,
+    "operational": 9
+  },
+  "affected_groups": ["applicants", "public", "staff", "landlords"],
+  "hard_limit": {
+    "residual_impact": 5,
+    "affected": ["applicants", "public"]
+  },
+  "acceptance_authority": {
+    "Program Director": 9,
+    "AI Governance Board": 25
+  },
+  "comparators": ["<=", ">=", "<", ">"],
+  "measurable_units": ["%", "count", "hours", "days", "minutes", "ratio"],
+  "financial_reserve_usd": 2000000
+}

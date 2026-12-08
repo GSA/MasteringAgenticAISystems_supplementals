@@ -1,0 +1,278 @@
+[
+  {
+    "id": "R-01",
+    "title": "Chat states wrong eligibility rules",
+    "description": "The chat answers a rules question fluently but incorrectly (confabulation), and an eligible household does not apply.",
+    "feature": "public_chat",
+    "category": "rights",
+    "affected": ["public", "applicants"],
+    "likelihood": 4,
+    "impact": 3,
+    "rmf_refs": ["MEASURE 2.5", "MANAGE 4.1"],
+    "treatment": "mitigate",
+    "mitigations": [
+      {
+        "id": "M-01a",
+        "action": "Sample chat answers every week and compare them with the policy FAQ.",
+        "owner": "ML Engineer",
+        "metric": "share of sampled answers matching the policy FAQ",
+        "target": {"op": ">=", "value": 95, "unit": "%"},
+        "review_every_days": 14,
+        "reduces_likelihood": 2,
+        "reduces_impact": 0
+      },
+      {
+        "id": "M-01b",
+        "action": "Show an AI disclosure with a link to a caseworker in every chat session.",
+        "owner": "Accessibility Coordinator",
+        "metric": "share of chat sessions showing the AI disclosure",
+        "target": {"op": ">=", "value": 100, "unit": "%"},
+        "review_every_days": 30,
+        "reduces_likelihood": 0,
+        "reduces_impact": 1
+      }
+    ]
+  },
+  {
+    "id": "R-02",
+    "title": "Eligible applicant is marked ineligible",
+    "description": "The pre-screen recommends ineligible for a household that qualifies, and it loses rental assistance.",
+    "feature": "eligibility_prescreen",
+    "category": "rights",
+    "affected": ["applicants"],
+    "likelihood": 3,
+    "impact": 5,
+    "rmf_refs": ["MAP 5.1", "MEASURE 2.11", "MANAGE 1.3"],
+    "treatment": "mitigate",
+    "mitigations": [
+      {
+        "id": "M-02a",
+        "action": "A caseworker reviews every ineligible recommendation before any notice goes out.",
+        "owner": "Case Management Lead",
+        "metric": "share of ineligible recommendations reviewed before notice",
+        "target": {"op": ">=", "value": 100, "unit": "%"},
+        "review_every_days": 7,
+        "reduces_likelihood": 2,
+        "reduces_impact": 0
+      },
+      {
+        "id": "M-02b",
+        "action": "Run a fast appeal route and track how long appeals take.",
+        "owner": "Program Director",
+        "metric": "median days to resolve an appeal",
+        "target": {"op": "<=", "value": 10, "unit": "days"},
+        "review_every_days": 30,
+        "reduces_likelihood": 0,
+        "reduces_impact": 2
+      }
+    ]
+  },
+  {
+    "id": "R-03",
+    "title": "Approval rates differ between applicant groups",
+    "description": "The pre-screen recommends eligible far less often for one group than for another with similar circumstances.",
+    "feature": "eligibility_prescreen",
+    "category": "rights",
+    "affected": ["applicants"],
+    "likelihood": 3,
+    "impact": 4,
+    "rmf_refs": ["MEASURE 2.11", "MEASURE 1.2"],
+    "treatment": "mitigate",
+    "mitigations": [
+      {
+        "id": "M-03a",
+        "action": "Compare approval rates between groups every quarter and investigate gaps.",
+        "owner": "ML Engineer",
+        "metric": "lowest to highest group approval-rate ratio",
+        "target": {"op": ">=", "value": 0.8, "unit": "ratio"},
+        "review_every_days": 92,
+        "reduces_likelihood": 1,
+        "reduces_impact": 0
+      }
+    ]
+  },
+  {
+    "id": "R-04",
+    "title": "Applicant documents leak through an external model service",
+    "description": "Income and identity details sent to the vendor's model are exposed.",
+    "feature": "eligibility_prescreen",
+    "category": "privacy",
+    "affected": ["applicants"],
+    "likelihood": 3,
+    "impact": 4,
+    "rmf_refs": ["MEASURE 2.10", "MAP 4.1"],
+    "treatment": "transfer",
+    "mitigations": [
+      {
+        "id": "M-04a",
+        "action": "Redact identifiers before text leaves the county network.",
+        "owner": "Privacy Officer",
+        "metric": "share of sampled prompts with unredacted identifiers",
+        "target": {"op": "<=", "value": 0.5, "unit": "%"},
+        "review_every_days": 14,
+        "reduces_likelihood": 2,
+        "reduces_impact": 0
+      },
+      {
+        "id": "M-04b",
+        "action": "Make the vendor contract carry breach notice duties and drill them.",
+        "owner": "Program Director",
+        "metric": "hours to vendor breach notice in the last drill",
+        "target": {"op": "<=", "value": 72, "unit": "hours"},
+        "review_every_days": 180,
+        "reduces_likelihood": 0,
+        "reduces_impact": 1
+      }
+    ]
+  },
+  {
+    "id": "R-05",
+    "title": "Prompt injection exposes caseworker notes",
+    "description": "A crafted chat message makes the agent read and repeat another applicant's case notes.",
+    "feature": "public_chat",
+    "category": "security",
+    "affected": ["applicants"],
+    "likelihood": 3,
+    "impact": 4,
+    "rmf_refs": ["MEASURE 2.7", "MANAGE 2.4"],
+    "treatment": "mitigate",
+    "mitigations": [
+      {
+        "id": "M-05a",
+        "action": "Remove every case-note tool from the public chat's tool list.",
+        "owner": "Security Lead",
+        "metric": "count of case-note tools available to chat",
+        "target": {"op": "<=", "value": 0, "unit": "count"},
+        "review_every_days": 30,
+        "reduces_likelihood": 2,
+        "reduces_impact": 0
+      }
+    ]
+  },
+  {
+    "id": "R-06",
+    "title": "Inspectors are double-booked",
+    "description": "Two inspections land in the same slot and a household's visit is delayed.",
+    "feature": "inspection_scheduler",
+    "category": "operational",
+    "affected": ["staff", "landlords"],
+    "likelihood": 4,
+    "impact": 3,
+    "rmf_refs": ["MEASURE 2.4"],
+    "treatment": "accept",
+    "mitigations": [],
+    "acceptance": {"approver": "Program Director", "accepted_until": "2027-06-30"}
+  },
+  {
+    "id": "R-07",
+    "title": "Calendar outage stops inspection booking",
+    "description": "The calendar service is down and staff book inspections by hand.",
+    "feature": "inspection_scheduler",
+    "category": "operational",
+    "affected": ["staff"],
+    "likelihood": 3,
+    "impact": 4,
+    "rmf_refs": ["MANAGE 2.3"],
+    "treatment": "accept",
+    "mitigations": [],
+    "acceptance": {"approver": "AI Governance Board", "accepted_until": "2027-03-31"}
+  },
+  {
+    "id": "R-08",
+    "title": "Caseworkers accept recommendations without checking them",
+    "description": "Time pressure turns human review into rubber-stamping (automation bias).",
+    "feature": "eligibility_prescreen",
+    "category": "rights",
+    "affected": ["applicants"],
+    "likelihood": 4,
+    "impact": 4,
+    "rmf_refs": ["MAP 3.5", "MEASURE 2.8"],
+    "treatment": "mitigate",
+    "mitigations": [
+      {
+        "id": "M-08a",
+        "action": "Require a reason code from the caseworker for every decision.",
+        "owner": "Case Management Lead",
+        "metric": "share of decisions with a caseworker reason code",
+        "target": {"op": ">=", "value": 98, "unit": "%"},
+        "review_every_days": 14,
+        "reduces_likelihood": 1,
+        "reduces_impact": 0
+      }
+    ]
+  },
+  {
+    "id": "R-09",
+    "title": "Screen-reader users cannot complete a chat",
+    "description": "The chat widget does not announce new replies, which shuts out blind applicants.",
+    "feature": "public_chat",
+    "category": "rights",
+    "affected": ["public"],
+    "likelihood": 2,
+    "impact": 3,
+    "rmf_refs": ["MAP 1.1", "MEASURE 3.3"],
+    "treatment": "accept",
+    "mitigations": [],
+    "acceptance": {"approver": "AI Governance Board", "accepted_until": "2026-11-15"}
+  },
+  {
+    "id": "R-10",
+    "title": "Model drift after a policy change",
+    "description": "New program rules arrive and the pre-screen keeps applying the old ones.",
+    "feature": "eligibility_prescreen",
+    "category": "operational",
+    "affected": ["applicants"],
+    "likelihood": "high",
+    "impact": 3,
+    "rmf_refs": ["MEASURE 2.4", "MAP-6.1"],
+    "treatment": "mitigate",
+    "mitigations": [
+      {
+        "id": "M-10a",
+        "action": "Re-test the eligibility rules after every policy change.",
+        "owner": "Data Team",
+        "metric": "share of test cases matching current policy",
+        "target": {"op": ">=", "value": 98, "unit": "%"},
+        "review_every_days": 30,
+        "reduces_likelihood": 1,
+        "reduces_impact": 0
+      }
+    ]
+  },
+  {
+    "id": "R-11",
+    "title": "Guardrail filter misses harmful replies",
+    "description": "An unsafe chat reply gets past the output filter.",
+    "feature": "public_chat",
+    "category": "safety",
+    "affected": ["public"],
+    "likelihood": 3,
+    "impact": 3,
+    "rmf_refs": ["GOVERN 7.1"],
+    "treatment": "mitigate",
+    "mitigations": [
+      {
+        "id": "M-11a",
+        "action": "Watch the guardrail filter.",
+        "owner": "Security Lead",
+        "metric": "monitor closely",
+        "target": {"op": "approximately", "value": "low"},
+        "review_every_days": 30,
+        "reduces_likelihood": 1,
+        "reduces_impact": 0
+      }
+    ]
+  },
+  {
+    "id": "R-12",
+    "title": "Scheduler emails tenant data to landlords",
+    "description": "An inspection confirmation includes a tenant's case details.",
+    "feature": "inspection_scheduler",
+    "category": "privacy",
+    "likelihood": 2,
+    "impact": 4,
+    "rmf_refs": ["MS-2.10"],
+    "treatment": "reduce",
+    "mitigations": []
+  }
+]

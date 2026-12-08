@@ -1,0 +1,44 @@
+{
+  "system": "HomeAssist",
+  "organisation": "Lakemont County Housing Assistance Office (fictional)",
+  "roles": [
+    "AI Governance Board",
+    "Program Director",
+    "Case Management Lead",
+    "Privacy Officer",
+    "Security Lead",
+    "ML Engineer",
+    "Accessibility Coordinator"
+  ],
+  "features": {
+    "public_chat": {
+      "description": "answers public questions from the program FAQ",
+      "interacts_with_public": true,
+      "generates_content": true,
+      "annex_iii_area": null,
+      "prohibited_practice": false
+    },
+    "eligibility_prescreen": {
+      "description": "recommends eligible, ineligible, or needs-review to a caseworker",
+      "interacts_with_public": false,
+      "generates_content": false,
+      "annex_iii_area": "5(a)",
+      "prohibited_practice": false
+    },
+    "inspection_scheduler": {
+      "description": "books inspector slots in the internal calendar",
+      "interacts_with_public": false,
+      "generates_content": false,
+      "annex_iii_area": null,
+      "prohibited_practice": false
+    },
+    "document_followup": {
+      "description": "emails applicants for missing documents and closes applications with no reply in 30 days",
+      "interacts_with_public": true,
+      "generates_content": true,
+      "annex_iii_area": "5(a)",
+      "prohibited_practice": false,
+      "status": "proposed"
+    }
+  }
+}

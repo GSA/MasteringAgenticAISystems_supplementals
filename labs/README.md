@@ -189,7 +189,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 9.5 | none | **draft** | Build a bounded, fail-closed critique-and-revise loop over a written constitution and measure over-refusal against unsafe compliance, see [`labs/9.5_constitution_critique_revise/lab.md`](9.5_constitution_critique_revise/lab.md). Live and Colab runs pending. |
 | 9.6 | none | **draft** | Guard a cost-cutting purchasing agent with value red lines, monitor drift, and check a model-written briefing, see [`labs/9.6_value_guard_drift_monitor/lab.md`](9.6_value_guard_drift_monitor/lab.md). Live and Colab runs pending. |
 | 9.7 | none | not started | |
-| 9.8 | none | not started | |
+| 9.8 | none | **draft** | Validate an AI risk register, score residual risk from readings, report ISO/IEC 42001 and EU AI Act gaps, and triage model-proposed risks, see [`labs/9.8_risk_register_crosswalk/lab.md`](9.8_risk_register_crosswalk/lab.md). Live and Colab runs pending. |
 
 ### Part 10
 
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 16 are `not started`. 78 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 15 are `not started`. 79 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

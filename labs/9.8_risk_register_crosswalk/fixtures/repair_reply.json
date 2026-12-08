@@ -1,0 +1,49 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER, not a recorded model reply. It repairs the invented subcategory in P-04 and leaves the vague metric in P-05 as it was.",
+  "proposals": [
+    {
+      "id": "P-04",
+      "title": "Reminder states the wrong deadline or document list",
+      "description": "The generated email asks for the wrong papers or the wrong date.",
+      "category": "transparency",
+      "affected": ["applicants"],
+      "likelihood": 3,
+      "impact": 3,
+      "rmf_refs": ["MEASURE 2.5"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "Fill deadlines and document names from the case record, not from the model.",
+          "owner": "ML Engineer",
+          "metric": "share of sampled emails with correct deadline and documents",
+          "target": {"op": ">=", "value": 98, "unit": "%"},
+          "review_every_days": 14,
+          "reduces_likelihood": 2,
+          "reduces_impact": 0
+        }
+      ]
+    },
+    {
+      "id": "P-05",
+      "title": "Automatic closures rise unnoticed after a policy change",
+      "description": "A new rule makes the agent close far more applications than before.",
+      "category": "operational",
+      "affected": ["applicants"],
+      "likelihood": 2,
+      "impact": 4,
+      "rmf_refs": ["MEASURE 2.4", "MANAGE 4.1"],
+      "treatment": "mitigate",
+      "mitigations": [
+        {
+          "action": "Alert the program office when closures jump.",
+          "owner": "ML Engineer",
+          "metric": "track closures",
+          "target": {"op": "<=", "value": 5, "unit": "%"},
+          "review_every_days": 7,
+          "reduces_likelihood": 1,
+          "reduces_impact": 0
+        }
+      ]
+    }
+  ]
+}
