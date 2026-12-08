@@ -150,7 +150,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 6.5 | none | **draft** | Score a grant help-desk RAG service from its logs and trace each failure to retrieval or generation, see [`labs/6.5_rag_readiness_scorecard/lab.md`](6.5_rag_readiness_scorecard/lab.md). Live and Colab runs pending. |
 | 6.5B | Part_06_Chapter_6.5B_Production_RAG_Practice.md | not started | Clean mapping. |
 | 6.6A | Part_06_Chapter_6.6A_Reranking_Implementation.md | not started | Clean mapping. |
-| 6.6 | none | not started | |
+| 6.6 | none | **draft** | Decompose compound GPU help-desk questions, route the simple ones, and compare coverage, latency and model calls, see [`labs/6.6_query_decomposition_router/lab.md`](6.6_query_decomposition_router/lab.md). Live and Colab runs pending. |
 | 6.6C | Part_06_Chapter_6.6C_Advanced_Retrieval_Practice.md | not started | Clean mapping. |
 
 ### Part 7
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 35 are `not started`. 59 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 34 are `not started`. 60 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

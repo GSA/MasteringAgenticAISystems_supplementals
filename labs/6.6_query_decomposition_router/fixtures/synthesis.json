@@ -1,0 +1,5 @@
+{
+  "_note": "Hand-written placeholder replies for the offline tests. Not recorded from any model.",
+  "good": "Kestrel K8 costs $6.40 per GPU hour [1.1] and Osprey O4 costs $2.90 [2.2]; K8 is cheaper per job [4.1].",
+  "bad_ref": "Osprey O4 costs $2.90 [9.9]."
+}
