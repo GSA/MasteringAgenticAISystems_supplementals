@@ -1,0 +1,15 @@
+{
+  "_note": "Hand-written examples for testing the number checker. Not recorded from any model.",
+  "faithful": {
+    "text": "Do not ship v2. It lifted completion to 98% but CSAT fell to 68%, NPS to +5, and effort rose to 4.5; 16.33% of its 'successful' conversations were later escalated. Ship v3. Its 78.2% completion reflects renewal-season traffic: multi-step cases rose to 30%, v3 beat v1 in every segment, and at v1's mix it scores 93.5%.",
+    "expected": []
+  },
+  "unfaithful": {
+    "text": "Do not ship v2. It lifted completion to 98% but CSAT held at 71%, NPS to +5, and effort rose to 4.5; 16.33% of its 'successful' conversations were later escalated. Ship v3. Its 78.2% completion reflects renewal-season traffic: multi-step cases rose to 30%, v3 beat v1 in every segment, and at v1's mix it scores 61%.",
+    "expected": ["71", "61"]
+  },
+  "commas": {
+    "text": "v3 handled 1,000 conversations at 2,780 tokens each.",
+    "expected": []
+  }
+}

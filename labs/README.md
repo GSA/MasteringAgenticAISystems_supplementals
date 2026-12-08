@@ -176,7 +176,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 8.2A | none | **draft** | Classify agent failures, alert on burn rate and gate releases across a synthetic month, including lost telemetry, see [`labs/8.2A_agent_error_budget_monitor/lab.md`](8.2A_agent_error_budget_monitor/lab.md). Live and Colab runs pending. |
 | 8.2B | none | **draft** | Build a circuit breaker, then keep guardrail blocks out of it by routing safety and infrastructure errors separately, see [`labs/8.2B_circuit_breaker/lab.md`](8.2B_circuit_breaker/lab.md). Live and Colab runs pending. The legacy file Part_08_Chapter_8.2B_Labs.md is **superseded** by this reference lab (built from scratch, not derived from the legacy file) and should not be used as a salvage source. |
 | 8.3 | none | **draft** | Price model calls with prompt caching, then build a per-tenant budget guard that forecasts spend, alerts and blocks calls before they run, see [`labs/8.3_token_budget_ledger/lab.md`](8.3_token_budget_ledger/lab.md). Live and Colab runs pending. |
-| 8.4 | none | not started | |
+| 8.4 | none | **draft** | Score three help-line releases on balanced ranges, catching a gamed completion rate and a traffic-mix reversal, see [`labs/8.4_balanced_release_scorecard/lab.md`](8.4_balanced_release_scorecard/lab.md). Live and Colab runs pending. |
 
 ### Part 9
 
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 24 are `not started`. 70 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 23 are `not started`. 71 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

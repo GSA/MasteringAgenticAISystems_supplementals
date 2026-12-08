@@ -1,0 +1,2 @@
+# Standard library only (Python 3.10+).
+# Optional live cell and Layer 2 use labs/_kit (see ../_kit/requirements.txt).
