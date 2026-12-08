@@ -1,0 +1,2 @@
+# No third-party dependencies. Standard library only, Python 3.10+.
+# The optional model cell uses labkit from labs/_kit (repo-local, not installed by pip).
