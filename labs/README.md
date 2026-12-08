@@ -201,7 +201,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 10.3B | none | not started | |
 | 10.4 | none | **draft** | Measure whether human review of an agent actually catches errors, and compare oversight modes, see [`labs/10.4_oversight_mode_scorecard/lab.md`](10.4_oversight_mode_scorecard/lab.md). Live and Colab runs pending. |
 | 10.5 | none | **draft** | Raise, lower and stop a six-agent fleet's autonomy on audit evidence, keep the ledger, and check an AI-drafted brief, see [`labs/10.5_autonomy_level_controller/lab.md`](10.5_autonomy_level_controller/lab.md). Live and Colab runs pending. |
-| 10.6 | none | not started | |
+| 10.6 | none | not started | No separate lab is planned: see labs [10.4](10.4_oversight_mode_scorecard/lab.md) and [10.5](10.5_autonomy_level_controller/lab.md). Drift statistics, the data flywheel, and explanations are not graded. |
 
 ### Summary
 
