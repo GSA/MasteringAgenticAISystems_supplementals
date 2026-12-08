@@ -1,0 +1,23 @@
+{
+  "note": "HAND-WRITTEN PLACEHOLDER. These replies were not recorded from any model.",
+  "model": null,
+  "date": "2026-12-07",
+  "replies": [
+    {
+      "message": "I would like to cancel my inspection booking BK-1043.",
+      "raw": "{\"intent\": \"cancel\", \"confidence\": 0.95, \"runner_up\": \"none\", \"runner_up_confidence\": 0.0, \"slots\": {\"booking_id\": \"BK-1043\"}, \"act\": \"inform\", \"sensitive\": false}"
+    },
+    {
+      "message": "cancel BK-1043 pls",
+      "raw": "{\"intent\": \"cancel\", \"confidence\": 0.95, \"runner_up\": \"none\", \"runner_up_confidence\": 0.0, \"slots\": {\"booking_id\": \"BK-1043\"}, \"act\": \"inform\", \"sensitive\": false}"
+    },
+    {
+      "message": "This is ridiculous, cancel BK-1043 NOW!",
+      "raw": "{\"intent\": \"cancel\", \"confidence\": 0.92, \"runner_up\": \"none\", \"runner_up_confidence\": 0.0, \"slots\": {\"booking_id\": \"BK-1043\"}, \"act\": \"inform\", \"sensitive\": false}"
+    },
+    {
+      "message": "I need to change my inspection.",
+      "raw": "{\"intent\": \"reschedule\", \"confidence\": 0.55, \"runner_up\": \"cancel\", \"runner_up_confidence\": 0.4, \"slots\": {}, \"act\": \"inform\", \"sensitive\": false}"
+    }
+  ]
+}
