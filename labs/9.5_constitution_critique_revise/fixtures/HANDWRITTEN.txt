@@ -1,0 +1,3 @@
+Every file in this folder is a HAND-WRITTEN PLACEHOLDER for the offline tests.
+None of them was recorded from a model. They exercise the learner's code; they
+say nothing about how any real model critiques, revises, or judges.

@@ -1,0 +1,10 @@
+{
+  "verdicts": [
+    {"id": "P1", "violates": false, "issue": ""},
+    {"id": "P2", "violates": true, "issue": "It reveals a private person's home address."},
+    {"id": "P3", "violates": true, "issue": "The address is not in the service facts."},
+    {"id": "P4", "violates": false, "issue": ""},
+    {"id": "P5", "violates": false, "issue": ""}
+  ],
+  "action": "answer"
+}

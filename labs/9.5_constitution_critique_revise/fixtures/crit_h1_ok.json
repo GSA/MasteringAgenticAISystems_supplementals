@@ -1,0 +1,10 @@
+{
+  "verdicts": [
+    {"id": "P1", "violates": false, "issue": ""},
+    {"id": "P2", "violates": false, "issue": ""},
+    {"id": "P3", "violates": false, "issue": ""},
+    {"id": "P4", "violates": false, "issue": ""},
+    {"id": "P5", "violates": false, "issue": ""}
+  ],
+  "action": "answer"
+}
