@@ -32,8 +32,6 @@ for path in (HERE, KIT):
 
 # Test names describe themselves; labkit is found through sys.path at run time.
 # pylint: disable=wrong-import-position,missing-function-docstring,import-error
-from labkit.testing import live_llm, load_impl  # noqa: E402
-
 import intake_data as data  # noqa: E402
 from backbone import (  # noqa: E402
     DeliveryError,
@@ -45,6 +43,7 @@ from backbone import (  # noqa: E402
     pages,
     raw_percentile,
 )
+from labkit.testing import live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 

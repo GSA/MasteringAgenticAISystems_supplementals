@@ -31,12 +31,11 @@ for path in (HERE, KIT):
 
 # Test method names say what they check.
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit.errors import BackendUnavailable  # noqa: E402
-from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
-
 import casefeed as feed  # noqa: E402
 import week_data  # noqa: E402
 from casefeed import T  # noqa: E402
+from labkit.errors import BackendUnavailable  # noqa: E402
+from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 LIVE_CALL_CAP = 10  # 5 alerts x (1 draft + at most 1 repair)

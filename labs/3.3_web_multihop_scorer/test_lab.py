@@ -33,7 +33,6 @@ for path in (HERE, KIT):
 
 # pylint: disable=wrong-import-position
 from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 from portal_site import (  # noqa: E402
     TASKS,
     observed_evidence,

@@ -26,10 +26,9 @@ for path in (HERE, KIT):
 
 # Test names say what each test checks, so the methods carry no docstrings.
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit.testing import load_impl  # noqa: E402
-
 import vectors_data as data  # noqa: E402
 from hnsw_index import HNSWIndex  # noqa: E402
+from labkit.testing import load_impl  # noqa: E402
 from report_tools import built_index  # noqa: E402
 
 mod = load_impl()

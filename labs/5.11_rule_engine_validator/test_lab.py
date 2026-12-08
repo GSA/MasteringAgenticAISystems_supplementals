@@ -33,11 +33,10 @@ for path in (HERE, KIT):
 
 # Test names describe each test, so the tests carry no separate docstrings.
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit import extract_json  # noqa: E402
-from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
-
 import policy_data as data  # noqa: E402
 import rules_kit as kit  # noqa: E402
+from labkit import extract_json  # noqa: E402
+from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 

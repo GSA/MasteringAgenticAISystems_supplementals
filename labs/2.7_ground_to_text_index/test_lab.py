@@ -31,9 +31,8 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import packet  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 ASSETS = {a["asset_id"]: a for a in packet.load_manifest()}

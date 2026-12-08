@@ -34,8 +34,6 @@ for path in (HERE, KIT):
 
 # Test names say what they check; labkit is on the path added above.
 # pylint: disable=wrong-import-position,import-error,missing-function-docstring
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import board_support as support  # noqa: E402
 from fleet_sim import (  # noqa: E402
     FLEET,
@@ -44,6 +42,7 @@ from fleet_sim import (  # noqa: E402
     review_clock,
     week_evidence,
 )
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 

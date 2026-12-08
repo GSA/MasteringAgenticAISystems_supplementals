@@ -34,14 +34,13 @@ for folder in (HERE, KIT):
     if folder not in sys.path:
         sys.path.insert(0, folder)
 
+import planner_parts as parts  # noqa: E402
+import window_env as env  # noqa: E402
 from labkit.testing import (  # noqa: E402  # pylint: disable=import-error
     ScriptedLLM,
     live_llm,
     load_impl,
 )
-
-import planner_parts as parts  # noqa: E402
-import window_env as env  # noqa: E402
 
 mod = load_impl()
 

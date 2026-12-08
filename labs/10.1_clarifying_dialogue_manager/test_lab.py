@@ -30,9 +30,6 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position
-from labkit import extract_json, validate  # noqa: E402
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import dialogue_kit as kit  # noqa: E402
 import guards  # noqa: E402
 import inspect_env as env  # noqa: E402
@@ -44,6 +41,8 @@ from dialogues import (  # noqa: E402
     SIM_GOAL_TEXT,
     VAGUE,
 )
+from labkit import extract_json, validate  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 LIVE_CALL_CAP = 20

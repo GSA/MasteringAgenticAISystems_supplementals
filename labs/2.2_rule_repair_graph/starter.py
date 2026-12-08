@@ -23,7 +23,6 @@ sys.path.insert(
 )
 
 import labkit  # noqa: E402
-
 from fines_env import (  # noqa: E402
     CASES_A,
     HINT_A,

@@ -33,8 +33,6 @@ for path in (HERE, KIT):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-from labkit.testing import live_llm, load_impl  # noqa: E402  # pylint: disable=E0401
-
 import htn_report  # noqa: E402
 from htn_core import (  # noqa: E402
     ISSUE_CODES,
@@ -48,6 +46,7 @@ from htn_core import (  # noqa: E402
     schedule,
     tree_to_dict,
 )
+from labkit.testing import live_llm, load_impl  # noqa: E402  # pylint: disable=E0401
 from summit_domain import (  # noqa: E402
     CATERER_CANCELS,
     CENTER_CLOSED,

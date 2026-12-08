@@ -20,11 +20,11 @@ from typing import Any, Callable, Dict, List, Optional, Sequence, Set, Tuple
 os.environ.setdefault("LANGSMITH_TRACING", "false")
 
 # pylint: disable=wrong-import-position
-import labkit  # noqa: E402
 from langchain_core.messages import AIMessage, HumanMessage, ToolMessage  # noqa: E402
 from langchain_core.tools import BaseTool, tool  # noqa: E402
 from langchain_core.utils.function_calling import convert_to_openai_tool  # noqa: E402
 
+import labkit  # noqa: E402
 from desk_model import render_catalog  # noqa: E402
 
 SYSTEM_PROMPT = (

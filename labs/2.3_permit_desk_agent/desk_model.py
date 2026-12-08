@@ -13,7 +13,6 @@ import json
 import uuid
 from typing import Any, List, Optional, Sequence
 
-import labkit
 from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_core.messages import (
     AIMessage,
@@ -24,6 +23,8 @@ from langchain_core.messages import (
 )
 from langchain_core.outputs import ChatGeneration, ChatResult
 from langchain_core.utils.function_calling import convert_to_openai_tool
+
+import labkit
 
 PROTOCOL = (
     "TOOL PROTOCOL. Reply with exactly one JSON object and nothing else.\n"

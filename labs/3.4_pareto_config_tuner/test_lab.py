@@ -31,10 +31,9 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit.testing import ScriptedLLM, live_enabled, live_llm, load_impl  # noqa: E402
-
 import live_sweep  # noqa: E402
 import sweep_data  # noqa: E402
+from labkit.testing import ScriptedLLM, live_enabled, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 DATA = sweep_data.generate()

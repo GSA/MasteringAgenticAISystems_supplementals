@@ -19,7 +19,6 @@ if _KIT.is_dir() and str(_KIT) not in sys.path:
 # Some of these imports are for your TODOs.
 # pylint: disable=wrong-import-position,unused-import
 import labkit  # noqa: E402,F401
-
 import rails_report  # noqa: E402
 from minirails import (  # noqa: E402,F401
     Rails,

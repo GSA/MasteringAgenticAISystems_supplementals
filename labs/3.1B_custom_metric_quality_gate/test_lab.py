@@ -37,11 +37,10 @@ for path in (HERE, KIT):
 
 # Test names say what they check; docstrings on each would repeat them.
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit import JSONError  # noqa: E402
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import gate_infra  # noqa: E402
 import support_data as data  # noqa: E402
+from labkit import JSONError  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 

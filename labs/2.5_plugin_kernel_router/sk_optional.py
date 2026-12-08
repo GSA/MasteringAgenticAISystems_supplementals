@@ -21,7 +21,6 @@ for _path in (HERE, os.path.join(HERE, "..", "_kit")):
         sys.path.insert(0, _path)
 
 import labkit  # noqa: E402
-
 from permit_desk import (  # noqa: E402
     CLEAR_DESCRIPTIONS,
     PERMITS,

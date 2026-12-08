@@ -31,10 +31,9 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position
-from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
-
 import selection_data as data  # noqa: E402
 import spike  # noqa: E402
+from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 P = data.PROJECTS

@@ -19,7 +19,6 @@ for _path in (HERE, os.path.join(HERE, "..", "_kit")):
         sys.path.insert(0, _path)
 
 import labkit  # noqa: E402
-
 from mini_kernel import (  # noqa: E402
     FILTER_KEYS,
     VARIABLE,

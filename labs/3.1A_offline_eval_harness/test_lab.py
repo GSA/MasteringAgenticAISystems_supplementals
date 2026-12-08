@@ -34,9 +34,8 @@ for path in (HERE, KIT):
 
 # Test names say what they check; docstrings on each would repeat them.
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
-
 import desk_data as data  # noqa: E402
+from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 CASES = mod.load_cases("data/eval_cases.json")

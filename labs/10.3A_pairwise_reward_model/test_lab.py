@@ -37,11 +37,10 @@ for path in (HERE, KIT):
     if path not in sys.path:
         sys.path.insert(0, path)
 
+import pref_data as data  # noqa: E402
 from labkit.errors import BackendError, BackendUnavailable, JSONError  # noqa: E402
 from labkit.jsonutil import json_with_retries  # noqa: E402
 from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
-import pref_data as data  # noqa: E402
 
 mod = load_impl()
 

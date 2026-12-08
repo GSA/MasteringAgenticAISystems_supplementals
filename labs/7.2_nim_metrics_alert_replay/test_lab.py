@@ -32,10 +32,9 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position
-from labkit.testing import load_impl  # noqa: E402
-
 import fleet_data  # noqa: E402
 import promlite  # noqa: E402
+from labkit.testing import load_impl  # noqa: E402
 
 mod = load_impl()
 LATENCY = promlite.LATENCY

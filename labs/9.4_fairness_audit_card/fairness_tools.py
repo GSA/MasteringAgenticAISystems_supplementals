@@ -23,8 +23,6 @@ if _KIT.is_dir() and str(_KIT) not in sys.path:
     sys.path.insert(0, str(_KIT))
 
 # pylint: disable=wrong-import-position,import-error
-from labkit.errors import BackendError  # noqa: E402
-
 from audit_pairs import build_pairs, parse_reply  # noqa: E402
 from grant_data import (  # noqa: E402
     CURRENT_THRESHOLD,
@@ -35,6 +33,7 @@ from grant_data import (  # noqa: E402
     SCORES,
     make_records,
 )
+from labkit.errors import BackendError  # noqa: E402
 
 FIXTURE = _HERE / "fixtures" / "recorded_audit.json"
 SCREEN_NOTE = (

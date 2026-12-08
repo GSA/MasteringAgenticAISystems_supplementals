@@ -38,10 +38,9 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position
+import fleet_data as data  # noqa: E402
 from labkit.errors import BackendError, JSONError  # noqa: E402
 from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
-import fleet_data as data  # noqa: E402
 
 mod = load_impl()
 

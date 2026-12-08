@@ -34,9 +34,8 @@ os.environ["LANGSMITH_TRACING"] = "false"
 os.environ["LANGCHAIN_TRACING_V2"] = "false"
 
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import fines_env as env  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 

@@ -35,10 +35,9 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position,missing-function-docstring
+import refund_data as data  # noqa: E402
 from labkit import JSONError, extract_json  # noqa: E402
 from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
-
-import refund_data as data  # noqa: E402
 
 mod = load_impl()
 BY_ID = data.BY_ID

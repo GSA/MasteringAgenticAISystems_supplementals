@@ -34,10 +34,9 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position,missing-function-docstring
+import spec_env as env  # noqa: E402
 from labkit import BackendUnavailable  # noqa: E402
 from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
-import spec_env as env  # noqa: E402
 
 mod = load_impl()
 

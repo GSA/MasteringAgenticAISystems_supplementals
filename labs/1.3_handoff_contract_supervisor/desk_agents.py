@@ -25,8 +25,6 @@ if _KIT.is_dir() and str(_KIT) not in sys.path:
     sys.path.insert(0, str(_KIT))
 
 # pylint: disable=wrong-import-position,import-error
-from labkit import JSONError, extract_json  # noqa: E402
-
 from desk_data import (  # noqa: E402
     ACCOUNTS,
     AUTHORITY_LIMIT_USD,
@@ -35,6 +33,7 @@ from desk_data import (  # noqa: E402
     KB,
     SENSITIVE_TERMS,
 )
+from labkit import JSONError, extract_json  # noqa: E402
 
 TOPIC_ESCALATION = "ticket.escalation.required"
 

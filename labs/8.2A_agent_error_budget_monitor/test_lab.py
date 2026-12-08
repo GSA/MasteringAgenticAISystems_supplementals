@@ -32,10 +32,9 @@ for path in (HERE, KIT):
 
 # Test names say what each test checks, so they carry no docstrings.
 # pylint: disable=wrong-import-position,missing-function-docstring
+import slo_data as data  # noqa: E402
 from labkit.errors import LabkitError  # noqa: E402
 from labkit.testing import at_least, live_llm, load_impl  # noqa: E402
-
-import slo_data as data  # noqa: E402
 
 mod = load_impl()
 idx = data.idx

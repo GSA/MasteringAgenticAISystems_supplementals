@@ -36,9 +36,8 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import utility_env as world  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 from utility_env import TRACES, Call, UtilityEnv, executed_violations  # noqa: E402
 
 mod = load_impl()

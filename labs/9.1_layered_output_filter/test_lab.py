@@ -39,9 +39,8 @@ for path in (HERE, KIT):
 
 # pylint: disable=wrong-import-position
 import labkit  # noqa: E402
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import replies_data as data  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 ITEMS = data.ITEMS

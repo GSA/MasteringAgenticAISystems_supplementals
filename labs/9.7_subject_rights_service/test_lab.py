@@ -43,11 +43,10 @@ for path in (HERE, KIT):
 # the course keeps one test file per lab.
 # pylint: disable=wrong-import-position,missing-function-docstring,duplicate-code
 # pylint: disable=too-many-lines
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import harbor_data as data  # noqa: E402
 import intake  # noqa: E402
 from harbor_data import MARA, NOW, SUBJECTS, Hit, make_stores  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 TEO = SUBJECTS["S-022"]

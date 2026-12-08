@@ -29,12 +29,11 @@ for path in (HERE, KIT):
         sys.path.insert(0, path)
 
 # pylint: disable=wrong-import-position
-from labkit.errors import BackendUnavailable  # noqa: E402
-from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
-
 from audit_pairs import build_pairs, parse_reply  # noqa: E402
 from fairness_tools import load_recorded_audit  # noqa: E402
 from grant_data import SCORES, make_records  # noqa: E402
+from labkit.errors import BackendUnavailable  # noqa: E402
+from labkit.testing import ScriptedLLM, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 RECORDS = make_records()

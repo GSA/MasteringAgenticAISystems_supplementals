@@ -31,11 +31,10 @@ for path in (HERE, KIT):
 
 # Test method names say what they check.
 # pylint: disable=wrong-import-position,missing-function-docstring
-from labkit import BackendTimeout  # noqa: E402
-from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
-
 import minirails  # noqa: E402
 import parkpass  # noqa: E402
+from labkit import BackendTimeout  # noqa: E402
+from labkit.testing import ScriptedLLM, at_least, live_llm, load_impl  # noqa: E402
 
 mod = load_impl()
 
