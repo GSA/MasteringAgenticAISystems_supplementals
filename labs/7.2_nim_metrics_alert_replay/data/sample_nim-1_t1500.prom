@@ -1,0 +1,26 @@
+# SYNTHETIC scrape made by fleet_data.py for Lab 7.2; not a real system.
+# HELP vllm:request_success_total Finished requests, by finish reason.
+# TYPE vllm:request_success_total counter
+vllm:request_success_total{model_name="synthetic-8b-instruct",engine="0",finished_reason="stop"} 62900.0
+vllm:request_success_total{model_name="synthetic-8b-instruct",engine="0",finished_reason="error"} 100.0
+# HELP vllm:generation_tokens_total Number of generation tokens processed.
+# TYPE vllm:generation_tokens_total counter
+vllm:generation_tokens_total{model_name="synthetic-8b-instruct",engine="0"} 7548000.0
+# HELP vllm:num_requests_waiting Number of requests waiting to be processed.
+# TYPE vllm:num_requests_waiting gauge
+vllm:num_requests_waiting{model_name="synthetic-8b-instruct",engine="0"} 12.0
+# HELP vllm:kv_cache_usage_perc KV-cache usage. 1 means 100 percent usage.
+# TYPE vllm:kv_cache_usage_perc gauge
+vllm:kv_cache_usage_perc{model_name="synthetic-8b-instruct",engine="0"} 0.98
+# HELP vllm:e2e_request_latency_seconds Histogram of e2e request latency in seconds.
+# TYPE vllm:e2e_request_latency_seconds histogram
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="0.25"} 38520.0
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="0.5"} 54954.0
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="1.0"} 59256.0
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="1.5"} 60840.0
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="2.0"} 61452.0
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="3.0"} 62694.0
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="5.0"} 63000.0
+vllm:e2e_request_latency_seconds_bucket{model_name="synthetic-8b-instruct",engine="0",le="+Inf"} 63000.0
+vllm:e2e_request_latency_seconds_sum{model_name="synthetic-8b-instruct",engine="0"} 28800.000
+vllm:e2e_request_latency_seconds_count{model_name="synthetic-8b-instruct",engine="0"} 63000.0

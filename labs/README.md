@@ -160,7 +160,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 7.1A | none | **draft** | Verify speculative-decoding drafts, price the speedup against lost batch size, and measure prompt-lookup acceptance on grounded versus open traffic, see [`labs/7.1A_spec_decode_advisor/lab.md`](7.1A_spec_decode_advisor/lab.md). Live and Colab runs pending. |
 | 7.1B | none | **draft** | Write Colang rails for a parks assistant and trace which requests reach the model, see [`labs/7.1B_colang_rails_engine/lab.md`](7.1B_colang_rails_engine/lab.md). Live and Colab runs pending. |
 | 7.2A | Part_07_Chapter_7.2A_Local_Development.md | not started | Clean mapping. |
-| 7.2 | none | not started | |
+| 7.2 | none | **draft** | Replay an hour of synthetic NIM and GPU scrapes, build reset-safe rates, a bucket P95 and an alert evaluator, and judge which pages were right, see [`labs/7.2_nim_metrics_alert_replay/lab.md`](7.2_nim_metrics_alert_replay/lab.md). Colab run pending. |
 | 7.3 | none | not started | |
 | 7.4 | none | not started | |
 | 7.5 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 32 are `not started`. 62 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 31 are `not started`. 63 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
