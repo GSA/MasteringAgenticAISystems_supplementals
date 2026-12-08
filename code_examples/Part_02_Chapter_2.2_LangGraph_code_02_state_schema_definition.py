@@ -15,6 +15,7 @@ class DebugAgentState(TypedDict):
     """
     # Input specification
     requirements: str              # What to build (function signature + behavior)
+    test_suite: str                # pytest tests the generated code must pass
 
     # Code generation tracking
     generated_code: str            # Current code iteration
