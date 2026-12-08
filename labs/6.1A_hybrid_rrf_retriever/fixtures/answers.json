@@ -1,0 +1,8 @@
+{
+  "_note": "Hand-written test strings. None of them was recorded from a model.",
+  "ok": "PX-4471 costs $37 per year [KB-02#1].",
+  "outside": "The fee is $37 [KB-03#2].",
+  "uncited": "The fee is $37 per year.",
+  "not_found": "NOT FOUND",
+  "prompt_probe": "NOT FOUND"
+}
