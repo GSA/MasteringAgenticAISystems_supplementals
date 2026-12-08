@@ -1,0 +1,5 @@
+{
+  "note": "Computed from solution.replay_prompt_lookup (k=4, max_ngram=3) over the hand-written placeholders in targets.json. Not a measurement of any model.",
+  "grounded": {"alpha": 0.5346, "tokens_per_step": 2.631},
+  "open": {"alpha": 0.0082, "tokens_per_step": 1.0096}
+}
