@@ -145,7 +145,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 6.3A | none | **draft** | Build a nightly stage that cleans five source types, drops duplicates and plans only real changes using content hashes, see [`labs/6.3A_incremental_extract_transform/lab.md`](6.3A_incremental_extract_transform/lab.md). Live and Colab runs pending. |
 | 6.3B | none | **draft** | Make a nightly knowledge-base loader survive crashes, updates, deletes and a malformed chunk, see [`labs/6.3B_crash_safe_loader/lab.md`](6.3B_crash_safe_loader/lab.md). Live and Colab runs pending. |
 | 6.3C | Part_06_Chapter_6.3C_ETL_Practice.md | not started | Clean mapping; richest legacy file in the set. |
-| 6.4 | none | not started | |
+| 6.4 | none | **draft** | Build a fail-closed quality gate for a help-desk knowledge base and show how it changes the agent's answers, see [`labs/6.4_kb_quality_gate/lab.md`](6.4_kb_quality_gate/lab.md). Live and Colab runs pending. |
 | 6.4B | Part_06_Chapter_6.4B_Data_Quality_Practice.md | not started | Clean mapping. |
 | 6.5 | none | not started | |
 | 6.5B | Part_06_Chapter_6.5B_Production_RAG_Practice.md | not started | Clean mapping. |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 37 are `not started`. 57 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 36 are `not started`. 58 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 

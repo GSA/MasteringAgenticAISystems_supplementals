@@ -1,0 +1,33 @@
+{
+  "note": "Hand-written placeholder replies for offline tests. None was recorded from a model.",
+  "replies": [
+    {
+      "name": "raw_G1",
+      "gid": "G1",
+      "text": "The late filing fee is $45 [KB-02].",
+      "has_current": false,
+      "has_stale": true
+    },
+    {
+      "name": "gated_G1",
+      "gid": "G1",
+      "text": "The late filing fee is $60 [KB-01].",
+      "has_current": true,
+      "has_stale": false
+    },
+    {
+      "name": "hedge_G2",
+      "gid": "G2",
+      "text": "You have 60 days [KB-06], though another passage says 30 days [KB-05].",
+      "has_current": true,
+      "has_stale": true
+    },
+    {
+      "name": "hours_G3",
+      "gid": "G3",
+      "text": "The service center is open 8:00 am - 4:30 pm [KB-07].",
+      "has_current": true,
+      "has_stale": false
+    }
+  ]
+}
