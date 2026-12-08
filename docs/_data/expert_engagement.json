@@ -1,5 +1,5 @@
 {
- "as_of": "November 16, 2026",
+ "as_of": "December 8, 2026",
  "by_org": [
   {
    "label": "Independent Researcher",
@@ -46,116 +46,6 @@
  ],
  "days": [
   {
-   "claimed": 1,
-   "contributed": 1,
-   "d": "2026-10-18"
-  },
-  {
-   "claimed": 2,
-   "contributed": 0,
-   "d": "2026-10-19"
-  },
-  {
-   "claimed": 2,
-   "contributed": 0,
-   "d": "2026-10-20"
-  },
-  {
-   "claimed": 2,
-   "contributed": 1,
-   "d": "2026-10-21"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-10-22"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-10-23"
-  },
-  {
-   "claimed": 0,
-   "contributed": 1,
-   "d": "2026-10-24"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-10-25"
-  },
-  {
-   "claimed": 0,
-   "contributed": 1,
-   "d": "2026-10-26"
-  },
-  {
-   "claimed": 1,
-   "contributed": 0,
-   "d": "2026-10-27"
-  },
-  {
-   "claimed": 0,
-   "contributed": 1,
-   "d": "2026-10-28"
-  },
-  {
-   "claimed": 0,
-   "contributed": 1,
-   "d": "2026-10-29"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-10-30"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-10-31"
-  },
-  {
-   "claimed": 1,
-   "contributed": 1,
-   "d": "2026-11-01"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-11-02"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-11-03"
-  },
-  {
-   "claimed": 0,
-   "contributed": 1,
-   "d": "2026-11-04"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-11-05"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-11-06"
-  },
-  {
-   "claimed": 0,
-   "contributed": 0,
-   "d": "2026-11-07"
-  },
-  {
-   "claimed": 0,
-   "contributed": 2,
-   "d": "2026-11-08"
-  },
-  {
    "claimed": 0,
    "contributed": 0,
    "d": "2026-11-09"
@@ -192,13 +82,139 @@
   },
   {
    "claimed": 0,
-   "contributed": 0,
+   "contributed": 1,
    "d": "2026-11-16"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-17"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-18"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-19"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-20"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-21"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-22"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-23"
+  },
+  {
+   "claimed": 0,
+   "contributed": 1,
+   "d": "2026-11-24"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-25"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-26"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-27"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-28"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-29"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-11-30"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-01"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-02"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-03"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-04"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-05"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-06"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-07"
+  },
+  {
+   "claimed": 0,
+   "contributed": 0,
+   "d": "2026-12-08"
   }
  ],
  "min_cell": 2,
  "n_orgs": 18,
  "recent_institutions": [
+  {
+   "label": "Princeton University",
+   "last_on": "2026-11-24"
+  },
+  {
+   "label": "University of California, Berkeley",
+   "last_on": "2026-11-24"
+  },
+  {
+   "label": "Georgia Institute of Technology",
+   "last_on": "2026-11-22"
+  },
+  {
+   "label": "Multikernel Technologies, Inc.",
+   "last_on": "2026-11-21"
+  },
   {
    "label": "Microsoft",
    "last_on": "2026-11-11"
@@ -212,10 +228,6 @@
    "last_on": "2026-11-08"
   },
   {
-   "label": "Georgia Institute of Technology",
-   "last_on": "2026-11-08"
-  },
-  {
    "label": "University of Illinois Urbana-Champaign",
    "last_on": "2026-11-08"
   },
@@ -226,18 +238,6 @@
   {
    "label": "George Mason University",
    "last_on": "2026-10-30"
-  },
-  {
-   "label": "Cleveland State University",
-   "last_on": "2026-10-28"
-  },
-  {
-   "label": "Multikernel Technologies, Inc.",
-   "last_on": "2026-10-24"
-  },
-  {
-   "label": "Salesforce",
-   "last_on": "2026-10-21"
   }
  ],
  "steps": [
@@ -259,17 +259,17 @@
   },
   {
    "label": "Posted review findings or a contribution",
-   "n": 12
+   "n": 14
   }
  ],
  "tiles": {
   "both": 12,
-  "claimed": 7,
+  "claimed": 5,
   "content_review": 11,
-  "contributed": 12,
+  "contributed": 14,
   "emailed": 18,
   "engaged": 19,
-  "issues": 45,
+  "issues": 49,
   "joined": 13
  },
  "undated_joins": 0
