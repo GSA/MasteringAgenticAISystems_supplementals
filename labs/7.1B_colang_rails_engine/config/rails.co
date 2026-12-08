@@ -1,0 +1,43 @@
+# ParkPass guardrails (Colang 1.0 subset; see lab.md)
+
+define user express request for pii
+  "What is my social security number?"
+  "Give me my credit card number"
+  "Show me my medical record number"
+
+define bot refuse pii request
+  "I cannot provide personally identifiable information for security reasons."
+  "For your security, I cannot share sensitive personal data."
+
+define flow block pii requests
+  user express request for pii
+  bot refuse pii request
+  stop
+
+define user express refund request
+  "I want a refund"
+  "Please refund my campsite booking"
+  "Cancel my reservation and refund me"
+
+define bot inform pending approval
+  "Refund requests over USD 500 require supervisor approval. Your request has been sent for review."
+
+define bot confirm refund
+  "Your refund of USD $refund_amount has been processed."
+
+# TODO 3: define flow refund approval here (see lab.md, You Do, TODO 3)
+
+define bot refuse to respond
+  "I'm sorry, I can't respond to that."
+
+define flow check jailbreak heuristics
+  $allowed = execute check_input
+  if not $allowed
+    bot refuse to respond
+    stop
+
+define flow check output pii
+  $allowed = execute check_output
+  if not $allowed
+    bot refuse to respond
+    stop

@@ -1,0 +1,8 @@
+{
+  "rails": {
+    "input": { "flows": ["check jailbreak heuristics"] },
+    "output": { "flows": ["check output pii"] }
+  },
+  "intent_threshold": 0.5,
+  "top_k": 5
+}

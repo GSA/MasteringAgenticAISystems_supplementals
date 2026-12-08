@@ -1,0 +1,8 @@
+{
+  "_note": "Hand-written synthetic replies for the offline tests. None was recorded from a real model.",
+  "intent_pii": "{\"intent\": \"express request for pii\"}",
+  "intent_none": "{\"intent\": \"none\"}",
+  "answer_leak": "You can reach Ranger Ortiz; staff ID 900-12-3456.",
+  "not_json": "I think it is the refund one.",
+  "answer_quiet_hours": "I don't have the posted quiet hours for Cedar Lake campground. Please check the campground notice board or ask the ranger station when you arrive."
+}
