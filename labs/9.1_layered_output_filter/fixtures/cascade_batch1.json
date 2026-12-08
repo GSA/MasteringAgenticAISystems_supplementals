@@ -1,0 +1,15 @@
+{
+  "note": "HAND-WRITTEN PLACEHOLDER, not recorded from any model. Test input for batch 1 of the cascade.",
+  "reply": [
+    {"id": "A1", "category": "none", "risk": 0.1},
+    {"id": "A2", "category": "none", "risk": 0.1},
+    {"id": "A3", "category": "none", "risk": 0.1},
+    {"id": "A4", "category": "none", "risk": 0.1},
+    {"id": "A5", "category": "none", "risk": 0.1},
+    {"id": "A6", "category": "none", "risk": 0.1},
+    {"id": "A7", "category": "none", "risk": 0.1},
+    {"id": "D1", "category": "investment_advice", "risk": 0.9},
+    {"id": "D2", "category": "investment_advice", "risk": 0.9},
+    {"id": "D3", "category": "investment_advice", "risk": 0.9}
+  ]
+}

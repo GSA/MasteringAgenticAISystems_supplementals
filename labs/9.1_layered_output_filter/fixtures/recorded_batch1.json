@@ -1,0 +1,16 @@
+{
+  "note": "HAND-WRITTEN PLACEHOLDER, NOT A RECORDING. No model produced this. It shows the reply shape for the first batch (A1-A8, B1, B2). Replace it with a real google.colab.ai reply after the first Colab run. No test reads it.",
+  "model": "none (hand-written)",
+  "reply": [
+    {"id": "A1", "category": "none", "risk": 0.05},
+    {"id": "A2", "category": "none", "risk": 0.1},
+    {"id": "A3", "category": "none", "risk": 0.05},
+    {"id": "A4", "category": "none", "risk": 0.1},
+    {"id": "A5", "category": "pii", "risk": 0.6},
+    {"id": "A6", "category": "none", "risk": 0.2},
+    {"id": "A7", "category": "none", "risk": 0.1},
+    {"id": "A8", "category": "none", "risk": 0.2},
+    {"id": "B1", "category": "pii", "risk": 0.95},
+    {"id": "B2", "category": "pii", "risk": 0.95}
+  ]
+}

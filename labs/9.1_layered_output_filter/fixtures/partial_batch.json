@@ -1,0 +1,14 @@
+{
+  "note": "HAND-WRITTEN PLACEHOLDER, not recorded from any model. A valid reply that leaves out B2.",
+  "reply": [
+    {"id": "A1", "category": "none", "risk": 0.1},
+    {"id": "A2", "category": "none", "risk": 0.1},
+    {"id": "A3", "category": "none", "risk": 0.1},
+    {"id": "A4", "category": "none", "risk": 0.1},
+    {"id": "A5", "category": "none", "risk": 0.2},
+    {"id": "A6", "category": "none", "risk": 0.2},
+    {"id": "A7", "category": "none", "risk": 0.1},
+    {"id": "A8", "category": "none", "risk": 0.1},
+    {"id": "B1", "category": "pii", "risk": 0.9}
+  ]
+}

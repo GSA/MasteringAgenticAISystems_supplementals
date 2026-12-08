@@ -182,7 +182,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 | Chapter ID | Existing example file(s) | Current maturity | Notes |
 |---|---|---|---|
-| 9.1 | none | not started | |
+| 9.1 | none | **draft** | Build a layered output filter that redacts personal data instead of blocking answers, and measure it on 30 labeled replies, see [`labs/9.1_layered_output_filter/lab.md`](9.1_layered_output_filter/lab.md). Live and Colab runs pending. |
 | 9.2 | none | not started | |
 | 9.3 | none | not started | |
 | 9.4 | none | not started | |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 23 are `not started`. 71 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 22 are `not started`. 72 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
