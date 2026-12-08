@@ -164,7 +164,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 7.3 | none | **draft** | Profile a grant-desk agent workflow, rank caching against parallelizing and re-profile to check each saving (the NVIDIA toolkit the chapter names was deprecated in October 2026), see [`labs/7.3_workflow_profile_advisor/lab.md`](7.3_workflow_profile_advisor/lab.md). Live and Colab runs pending. |
 | 7.4 | none | **draft** | Build a standard-library INT8 and FP8 bench showing how outlier channels, calibration method and calibration data decide whether a quantized router passes a 1-point accuracy gate, see [`labs/7.4_quantization_error_bench/lab.md`](7.4_quantization_error_bench/lab.md). Colab run pending. |
 | 7.5 | none | **draft** | Score a water-utility voice agent's word error rate, word boosting and streaming latency on six synthetic calls, see [`labs/7.5_voice_turn_scorecard/lab.md`](7.5_voice_turn_scorecard/lab.md). Live and Colab runs pending. |
-| 7.6 | none | not started | See footnote ‡ re: Part_07_Chapter_7.7_Labs_Practice.md. |
+| 7.6 | none | **draft** | Validate MIG layouts, place profiles and pack a fictional agent fleet onto A100 80GB GPUs with a spare, see [`labs/7.6_mig_partition_planner/lab.md`](7.6_mig_partition_planner/lab.md). Live, Colab and hardware runs pending. Source mapping: See footnote ‡ re: Part_07_Chapter_7.7_Labs_Practice.md. |
 
 ‡ **Part_07_Chapter_7.7_Labs_Practice.md** is unmapped: "7.7" is not a canonical chapter ID — Part 7 stops at 7.6. It is not listed against 7.6 or any other row above because there is no basis for assuming it belongs to 7.6 specifically; treat any content in it as salvageable only after manual review determines which chapter, if any, it actually belongs to.
 
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 28 are `not started`. 66 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 27 are `not started`. 67 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
