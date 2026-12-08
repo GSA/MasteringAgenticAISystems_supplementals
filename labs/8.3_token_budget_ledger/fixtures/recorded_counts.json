@@ -1,0 +1,44 @@
+{
+  "backend": "local tokenizer (no model call)",
+  "model": "tiktoken 0.14.0, encoding o200k_base",
+  "recorded": "2026-12-07",
+  "baseline_prompt_tokens": 0,
+  "items": [
+    {
+      "id": "T1",
+      "kind": "English prose",
+      "chars": 375,
+      "counted_tokens": 70
+    },
+    {
+      "id": "T2",
+      "kind": "JSON record",
+      "chars": 351,
+      "counted_tokens": 120
+    },
+    {
+      "id": "T3",
+      "kind": "number table",
+      "chars": 478,
+      "counted_tokens": 172
+    },
+    {
+      "id": "T4",
+      "kind": "Python code",
+      "chars": 336,
+      "counted_tokens": 107
+    },
+    {
+      "id": "T5",
+      "kind": "Spanish prose",
+      "chars": 381,
+      "counted_tokens": 85
+    },
+    {
+      "id": "T6",
+      "kind": "hex IDs",
+      "chars": 319,
+      "counted_tokens": 166
+    }
+  ]
+}
