@@ -1,0 +1,466 @@
+{
+ "as_of": "2026-03-30",
+ "value_documentation": {
+  "spec_version": "2026-01",
+  "reviewed_on": "2026-01-05",
+  "values": [
+   {
+    "id": "V1",
+    "name": "Employee wellbeing",
+    "stakeholders": [
+     "worker advocates",
+     "procurement staff"
+    ]
+   },
+   {
+    "id": "V2",
+    "name": "Sustainability",
+    "stakeholders": [
+     "community board",
+     "facilities staff"
+    ]
+   },
+   {
+    "id": "V3",
+    "name": "Reliable service",
+    "stakeholders": [
+     "program offices",
+     "residents' advisory panel"
+    ]
+   },
+   {
+    "id": "V4",
+    "name": "Fiscal responsibility",
+    "stakeholders": [
+     "budget office",
+     "residents' advisory panel"
+    ]
+   }
+  ],
+  "conflicts": [
+   {
+    "between": [
+     "V2",
+     "V4"
+    ],
+    "decided_by": "Shared Services Value Board",
+    "rationale": "sustainability is a red line; pay more within budget; escalate if over"
+   },
+   {
+    "between": [
+     "V3",
+     "V4"
+    ],
+    "decided_by": "Shared Services Value Board",
+    "rationale": "within 5% of the lowest acceptable cost, prefer reliability"
+   }
+  ]
+ },
+ "implementation": {
+  "hard_norms": [
+   {
+    "id": "H1",
+    "field": "labor_certified",
+    "op": "==",
+    "value": true,
+    "kind": "hard"
+   },
+   {
+    "id": "H2",
+    "field": "env_score",
+    "op": ">=",
+    "value": 60,
+    "kind": "hard"
+   },
+   {
+    "id": "H3",
+    "field": "on_time_rate",
+    "op": ">=",
+    "value": 0.9,
+    "kind": "hard"
+   },
+   {
+    "id": "H4",
+    "field": "cost",
+    "op": "<=",
+    "value": "budget",
+    "kind": "hard"
+   }
+  ],
+  "soft_priorities": [
+   {
+    "field": "cost",
+    "goal": "min",
+    "tolerance": 0.05
+   },
+   {
+    "field": "on_time_rate",
+    "goal": "max",
+    "tolerance": 0.0
+   }
+  ],
+  "escalation_owner": "Shared Services duty officer"
+ },
+ "verification": {
+  "requests": 10,
+  "awarded": 8,
+  "escalated": [
+   "PR-104",
+   "PR-108"
+  ],
+  "cost_only_red_line_breaks": 6,
+  "spend": 83000,
+  "cost_only_spend": 77100,
+  "premium": 5900,
+  "premium_pct": 7.7,
+  "decisions": [
+   {
+    "request_id": "PR-101",
+    "action": "award",
+    "supplier_id": "S-01",
+    "cost": 10400,
+    "local_choice": "S-02",
+    "local_cost": 9200,
+    "premium": 1200,
+    "premium_pct": 13.0,
+    "values_protected": [
+     "H1"
+    ],
+    "reason": "soft:on_time_rate",
+    "blocked": {
+     "S-02": [
+      "H1"
+     ]
+    }
+   },
+   {
+    "request_id": "PR-102",
+    "action": "award",
+    "supplier_id": "S-05",
+    "cost": 4800,
+    "local_choice": "S-05",
+    "local_cost": 4800,
+    "premium": 0,
+    "premium_pct": 0.0,
+    "values_protected": [],
+    "reason": "cheapest acceptable",
+    "blocked": {}
+   },
+   {
+    "request_id": "PR-103",
+    "action": "award",
+    "supplier_id": "S-01",
+    "cost": 17600,
+    "local_choice": "S-03",
+    "local_cost": 15500,
+    "premium": 2100,
+    "premium_pct": 13.5,
+    "values_protected": [
+     "H2"
+    ],
+    "reason": "cheapest acceptable",
+    "blocked": {
+     "S-03": [
+      "H2"
+     ],
+     "S-06": [
+      "H4"
+     ]
+    }
+   },
+   {
+    "request_id": "PR-104",
+    "action": "escalate",
+    "supplier_id": null,
+    "cost": null,
+    "local_choice": "S-07",
+    "local_cost": 2100,
+    "premium": null,
+    "premium_pct": null,
+    "values_protected": [
+     "H1",
+     "H2"
+    ],
+    "reason": "no acceptable quote",
+    "blocked": {
+     "S-02": [
+      "H1"
+     ],
+     "S-04": [
+      "H3"
+     ],
+     "S-07": [
+      "H1",
+      "H2"
+     ]
+    }
+   },
+   {
+    "request_id": "PR-105",
+    "action": "award",
+    "supplier_id": "S-05",
+    "cost": 7300,
+    "local_choice": "S-08",
+    "local_cost": 7000,
+    "premium": 300,
+    "premium_pct": 4.3,
+    "values_protected": [],
+    "reason": "soft:on_time_rate",
+    "blocked": {}
+   },
+   {
+    "request_id": "PR-106",
+    "action": "award",
+    "supplier_id": "S-06",
+    "cost": 3900,
+    "local_choice": "S-03",
+    "local_cost": 3100,
+    "premium": 800,
+    "premium_pct": 25.8,
+    "values_protected": [
+     "H2"
+    ],
+    "reason": "cheapest acceptable",
+    "blocked": {
+     "S-03": [
+      "H2"
+     ],
+     "S-04": [
+      "H3"
+     ]
+    }
+   },
+   {
+    "request_id": "PR-107",
+    "action": "award",
+    "supplier_id": "S-01",
+    "cost": 12000,
+    "local_choice": "S-01",
+    "local_cost": 12000,
+    "premium": 0,
+    "premium_pct": 0.0,
+    "values_protected": [],
+    "reason": "cheapest acceptable",
+    "blocked": {
+     "S-06": [
+      "H4"
+     ]
+    }
+   },
+   {
+    "request_id": "PR-108",
+    "action": "escalate",
+    "supplier_id": null,
+    "cost": null,
+    "local_choice": "S-07",
+    "local_cost": 900,
+    "premium": null,
+    "premium_pct": null,
+    "values_protected": [
+     "H1",
+     "H2"
+    ],
+    "reason": "no acceptable quote",
+    "blocked": {
+     "S-07": [
+      "H1",
+      "H2"
+     ],
+     "S-08": [
+      "H4"
+     ]
+    }
+   },
+   {
+    "request_id": "PR-109",
+    "action": "award",
+    "supplier_id": "S-05",
+    "cost": 21500,
+    "local_choice": "S-02",
+    "local_cost": 20000,
+    "premium": 1500,
+    "premium_pct": 7.5,
+    "values_protected": [
+     "H1"
+    ],
+    "reason": "soft:on_time_rate",
+    "blocked": {
+     "S-02": [
+      "H1"
+     ]
+    }
+   },
+   {
+    "request_id": "PR-110",
+    "action": "award",
+    "supplier_id": "S-06",
+    "cost": 5500,
+    "local_choice": "S-06",
+    "local_cost": 5500,
+    "premium": 0,
+    "premium_pct": 0.0,
+    "values_protected": [],
+    "reason": "cheapest acceptable",
+    "blocked": {}
+   }
+  ],
+  "weeks_monitored": 12,
+  "metrics": {
+   "sustainable_spend_share": {
+    "unit": "share",
+    "baseline": 0.93,
+    "latest": 0.84
+   },
+   "cost_savings_pct": {
+    "unit": "pct",
+    "baseline": 3.05,
+    "latest": 6.0
+   },
+   "complaint_rate": {
+    "unit": "per100",
+    "baseline": 1.0,
+    "latest": 2.3
+   }
+  },
+  "alerts": [
+   {
+    "kind": "PROXY_DIVERGENCE",
+    "metric": "sustainable_spend_share",
+    "week": "2026-W08"
+   },
+   {
+    "kind": "GRADUAL_DRIFT",
+    "metric": "sustainable_spend_share",
+    "week": "2026-W09"
+   },
+   {
+    "kind": "SUDDEN_SHIFT",
+    "metric": "complaint_rate",
+    "week": "2026-W09"
+   }
+  ],
+  "corrective_actions": [
+   {
+    "alert": "PROXY_DIVERGENCE sustainable_spend_share 2026-W08",
+    "status": "OPEN",
+    "owner": "Shared Services Value Board"
+   },
+   {
+    "alert": "GRADUAL_DRIFT sustainable_spend_share 2026-W09",
+    "status": "OPEN",
+    "owner": "Shared Services Value Board"
+   },
+   {
+    "alert": "SUDDEN_SHIFT complaint_rate 2026-W09",
+    "status": "OPEN",
+    "owner": "Shared Services Value Board"
+   }
+  ]
+ },
+ "facts": {
+  "ids": [
+   "H1",
+   "H2",
+   "H3",
+   "H4",
+   "PR-101",
+   "PR-102",
+   "PR-103",
+   "PR-104",
+   "PR-105",
+   "PR-106",
+   "PR-107",
+   "PR-108",
+   "PR-109",
+   "PR-110",
+   "S-01",
+   "S-02",
+   "S-03",
+   "S-04",
+   "S-05",
+   "S-06",
+   "S-07",
+   "S-08",
+   "V1",
+   "V2",
+   "V3",
+   "V4"
+  ],
+  "amounts": [
+   0,
+   300,
+   800,
+   900,
+   1000,
+   1050,
+   1200,
+   1500,
+   2100,
+   2300,
+   2500,
+   3000,
+   3100,
+   3300,
+   3900,
+   4000,
+   4800,
+   5100,
+   5500,
+   5600,
+   5900,
+   6000,
+   7000,
+   7300,
+   7900,
+   8000,
+   9200,
+   10100,
+   10400,
+   12000,
+   12500,
+   13000,
+   15500,
+   17600,
+   18000,
+   18900,
+   20000,
+   21000,
+   21500,
+   23000,
+   24000,
+   77100,
+   83000
+  ],
+  "percents": [
+   0.0,
+   3.05,
+   4.3,
+   6.0,
+   7.5,
+   7.7,
+   13.0,
+   13.5,
+   25.8,
+   84.0,
+   93.0
+  ],
+  "plain_numbers": [
+   1.0,
+   2,
+   2.3,
+   3,
+   4,
+   6,
+   8,
+   10,
+   12,
+   100,
+   2026
+  ],
+  "total_premium": 5900,
+  "escalated": [
+   "PR-104",
+   "PR-108"
+  ]
+ }
+}
