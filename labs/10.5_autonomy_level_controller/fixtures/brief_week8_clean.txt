@@ -1,0 +1,2 @@
+# HAND-WRITTEN example, not recorded from a model. It passes the checker.
+Week 8 review. outreach-mailer was suspended by the kill switch (L-0008) after a severity-1 incident and now sits at Level 0. records-updater remains at Level 1 after its demotion (L-0006); its audit found 3 errors in 20 sampled actions, so its owner was notified. intake-summarizer holds at Level 3. eligibility-precheck holds at Level 1 because 40 audited actions are below the 59 required. Humans handled 809 approvals and 110 audits this week, and 9 errors escaped review.

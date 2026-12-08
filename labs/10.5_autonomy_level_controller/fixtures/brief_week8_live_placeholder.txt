@@ -1,0 +1,10 @@
+# HAND-WRITTEN PLACEHOLDER, NOT recorded from a model. Replace it with a trimmed
+# clean reply from a real colab_ai run when the lab is piloted.
+This week people handled 809 approvals and ran 110 audits, and 9 errors escaped review.
+The kill switch suspended outreach-mailer, which now sits at Level 0 (L-0008).
+The board had declined an earlier promotion for outreach-mailer (L-0005).
+records-updater remains at Level 1; its audit found 3 errors in 20 actions (15.0%).
+The earlier demotion of records-updater to L1 (L-0006) stands.
+intake-summarizer holds at Level 3, acting alone up to $1,000, and refund-issuer holds at Level 2.
+eligibility-precheck holds at Level 1 with 40 audited actions against 59 required.
+procurement-orderer remains at Level 1.
