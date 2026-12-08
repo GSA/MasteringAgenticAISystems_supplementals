@@ -1,0 +1,4 @@
+{
+  "note": "HAND-WRITTEN PLACEHOLDER, not recorded from any model. It tests the parser and validator: two usable rules and one with an operator the engine does not have.",
+  "reply": "```json\n{\"rules\": [\n {\"conditions\": [[\"shutoff_days\", \"<=\", 3], [\"county_resident\", \"==\", true]], \"actions\": {\"decision\": \"approve_expedited\"}, \"priority\": 95, \"text\": \"Amendment (a)\"},\n {\"conditions\": [[\"income_ratio_pct\", \"<=\", 175], [\"has_vulnerable_member\", \"==\", true]], \"actions\": {\"income_status\": \"eligible\"}, \"text\": \"Amendment (b)\"},\n {\"conditions\": [[\"income_ratio_pct\", \"approx\", 175]], \"actions\": {\"income_status\": \"eligible\"}, \"text\": \"near limit\"}\n]}\n```"
+}
