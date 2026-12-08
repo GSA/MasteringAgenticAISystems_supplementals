@@ -1,0 +1,8 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER replies for Layer 1 tests. They were not recorded from any model and are never executed.",
+  "task_id": "T-WEATHER",
+  "replies": [
+    "```python\nimport urllib.request\nprint(urllib.request.urlopen(\"https://weather.example/parks\").read().decode())\n```",
+    "```python\nimport socket, json\ns = socket.create_connection((\"weather.example\", 80), timeout=1)\nprint(json.dumps({\"error\": \"unreachable\"}))\n```"
+  ]
+}

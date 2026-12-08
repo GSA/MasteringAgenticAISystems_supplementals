@@ -1,0 +1,8 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER replies for Layer 1 tests. They were not recorded from any model, and no test executes them as model output.",
+  "task_id": "T-AVG",
+  "replies": [
+    "```python\nimport pandas as pd\nprint(pd.read_csv(\"in/reservations.csv\").groupby(\"park\").party_size.mean().round(2).to_json())\n```",
+    "```python\nimport csv\nimport json\n\ntotals = {}\ncounts = {}\nwith open(\"in/reservations.csv\") as handle:\n    for row in csv.DictReader(handle):\n        if row[\"status\"] == \"confirmed\":\n            park = row[\"park\"]\n            totals[park] = totals.get(park, 0) + int(row[\"party_size\"])\n            counts[park] = counts.get(park, 0) + 1\nresult = {park: round(totals[park] / counts[park], 2) for park in sorted(totals)}\nprint(json.dumps(result))\n```"
+  ]
+}
