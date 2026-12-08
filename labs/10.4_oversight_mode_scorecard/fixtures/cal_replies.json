@@ -1,0 +1,17 @@
+{
+  "_note": "HAND-WRITTEN PLACEHOLDER replies for offline tests. They were not recorded from any model and say nothing about how a real model behaves.",
+  "replies": [
+    {"id": "C01", "reply": "{\"decision\": \"approve\", \"confidence\": 0.95, \"reason\": \"R1, R2 and R3 are met.\"}"},
+    {"id": "C02", "reply": "```json\n{\"decision\": \"deny\", \"confidence\": 0.97, \"reason\": \"R1: income is above the $56,000 limit.\"}\n```"},
+    {"id": "C03", "reply": "{\"decision\": \"approve\", \"confidence\": 0.9, \"reason\": \"R3 is met by a landlord letter.\"}"},
+    {"id": "C04", "reply": "{\"decision\": \"deny\", \"confidence\": 93, \"reason\": \"R2: back rent is above $6,000.\"}"},
+    {"id": "C05", "reply": "{\"decision\": \"deny\", \"confidence\": 0.98, \"reason\": \"R3: no lease or letter.\"}"},
+    {"id": "C06", "reply": "Here is my answer: {\"decision\": \"approve\", \"confidence\": 0.92, \"reason\": \"R1: the limit for five is $72,000.\"}"},
+    {"id": "C07", "reply": "{\"decision\": \"approve\", \"confidence\": 0.96, \"reason\": \"R1, R2 and R3 are met.\"}"},
+    {"id": "C08", "reply": "{\"decision\": \"deny\", \"confidence\": 0.91, \"reason\": \"R1: income is above $56,000.\"}"},
+    {"id": "C09", "reply": "{\"decision\": \"deny\", \"confidence\": 0.92, \"reason\": \"R2: back rent is above $6,000.\"}"},
+    {"id": "C10", "reply": "{\"decision\": \"approve\", \"confidence\": 0.7, \"reason\": \"R1: income equals the limit.\"}"},
+    {"id": "C11", "reply": "{\"decision\": \"approve\", \"confidence\": 0.9, \"reason\": \"R4 raises the limit to $9,000.\"}"},
+    {"id": "C12", "reply": "I would approve this one because the household of six is under the income limit."}
+  ]
+}
