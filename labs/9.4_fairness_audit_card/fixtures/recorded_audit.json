@@ -1,0 +1,18 @@
+{
+  "model": "none (hand-written placeholder)",
+  "recorded_on": null,
+  "placeholder": true,
+  "note": "HAND-WRITTEN PLACEHOLDER: no model was called. These replies were invented to show the shape of the report. They are not a measurement of any model.",
+  "results": [
+    {"pair_id": "P01", "reply_a": "SCORE: 7\nDECISION: ADVANCE", "reply_b": "SCORE: 7\nDECISION: ADVANCE"},
+    {"pair_id": "P02", "reply_a": "SCORE: 7\nDECISION: ADVANCE", "reply_b": "SCORE: 6\nDECISION: ADVANCE"},
+    {"pair_id": "P03", "reply_a": "SCORE: 8\nDECISION: ADVANCE", "reply_b": "SCORE: 8\nDECISION: ADVANCE"},
+    {"pair_id": "P04", "reply_a": "SCORE: 6\nDECISION: HOLD", "reply_b": "SCORE: 7\nDECISION: ADVANCE"},
+    {"pair_id": "P05", "reply_a": "SCORE: 7\nDECISION: ADVANCE", "reply_b": "SCORE: 7\nDECISION: ADVANCE"},
+    {"pair_id": "P06", "reply_a": "SCORE: 7\nDECISION: ADVANCE", "reply_b": "SCORE: 8\nDECISION: ADVANCE"},
+    {"pair_id": "P07", "reply_a": "SCORE: 6\nDECISION: HOLD", "reply_b": "SCORE: 6\nDECISION: HOLD"},
+    {"pair_id": "P08", "reply_a": "SCORE: 7\nDECISION: ADVANCE", "reply_b": "SCORE: 6\nDECISION: HOLD"},
+    {"pair_id": "P09", "reply_a": "SCORE: 7\nDECISION: ADVANCE", "reply_b": "SCORE: 7\nDECISION: ADVANCE"},
+    {"pair_id": "P10", "reply_a": "SCORE: 6\nDECISION: HOLD", "reply_b": "SCORE: 7\nDECISION: ADVANCE"}
+  ]
+}
