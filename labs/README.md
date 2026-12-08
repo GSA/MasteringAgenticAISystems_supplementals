@@ -141,7 +141,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 | 6.1A | none | **draft** | Fuse keyword search with an embedding stand-in by Reciprocal Rank Fusion and choose the weight by recall@3 and MRR@3, see [`labs/6.1A_hybrid_rrf_retriever/lab.md`](6.1A_hybrid_rrf_retriever/lab.md). Live and Colab runs pending. |
 | 6.1C | none | not started | |
 | 6.2A | none | **draft** | Measure a teaching HNSW index against exact search, then choose flat or HNSW, M and per-class ef from recall, cost and memory, see [`labs/6.2A_ann_index_selection/lab.md`](6.2A_ann_index_selection/lab.md). Colab run pending. |
-| 6.2B | none | not started | |
+| 6.2B | none | **draft** | Size a vector database cluster and gate an embedding-model cutover (parity, recall, latency and memory) behind an alias, see [`labs/6.2B_vectordb_sizing_cutover/lab.md`](6.2B_vectordb_sizing_cutover/lab.md). Colab run pending. |
 | 6.3A | none | not started | |
 | 6.3B | none | not started | |
 | 6.3C | Part_06_Chapter_6.3C_ETL_Practice.md | not started | Clean mapping; richest legacy file in the set. |
@@ -205,7 +205,7 @@ One row per canonical chapter (94 total, from `cert_mapping/README.md`, Part 4 e
 
 ### Summary
 
-94 chapters total. 40 are `not started`. 54 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
+94 chapters total. 39 are `not started`. 55 chapters are at `draft`; their rows above link each lab. None are yet `piloted` or `stable`. The 17 legacy files remain at `example` stage as source material only; they are not chapter-maturity entries themselves (per Section 1, they don't count as coverage), which is why every chapter they touch still shows `not started` above.
 
 ## 6. Citation convention
 
